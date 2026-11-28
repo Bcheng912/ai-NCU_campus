@@ -47,7 +47,7 @@ export default function ChatPanel({ messages, loading, onSend, onFocus, onClear 
           <div className="rounded-2xl bg-white p-4 text-sm text-slate-700 shadow-sm ring-1 ring-slate-200">
             <p className="font-semibold text-slate-900">嗨！我是中央大學的校園 AI 助理 👋</p>
             <p className="mt-1">用一句話描述你想做的事，我會查詢校園資料、整理辦理步驟，並在地圖上標出地點。</p>
-            <p className="mt-2 text-xs text-amber-700">目前為 MVP 原型：部分資料已依官方文件查證，每則回覆都會標示查證狀態；辦理前請以官方最新公告為準。</p>
+            <p className="mt-2 text-xs text-amber-700">每則回覆都會標示資料的查證狀態；辦理前請以官方最新公告為準。</p>
             <div className="mt-3 flex flex-wrap gap-2">
               {SUGGESTIONS.map((s) => (
                 <button
