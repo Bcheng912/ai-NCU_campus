@@ -126,7 +126,13 @@ def test_building_code_lookup():
     assert data.find_building("依仁堂")["id"] == "yireng_hall"  # building still wins over its bus stop
     assert data.find_building("教研大樓地下停車場")["id"] == "parking_tr"
     assert data.find_building("教研大樓")["id"] == "teaching_research"
-    assert sum(1 for b in data.buildings if b["category"] == "交通") == 12
+    assert sum(1 for b in data.buildings if b["category"] == "交通") == 28  # + 3 YouBike + 13 OLOO
+    rr = Retriever(data.documents)
+    assert rr.search("校內哪裡可以借 YouBike")[0]["doc"]["id"] == "kb_bike_scooter"
+    assert rr.search("電動滑板車站在哪")[0]["doc"]["id"] == "kb_bike_scooter"
+    kb = data.document_by_id["kb_bike_scooter"]
+    assert "13 處" in kb["content"] and "中正圖書館旁" not in kb["content"]
+    assert data.building_by_id["yb_library"]["data_status"] == "verified"
     # building photos from Wikimedia Commons must carry attribution
     with_photos = [b for b in data.buildings if b.get("photos")]
     assert len(with_photos) >= 20

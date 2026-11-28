@@ -1715,6 +1715,55 @@
       "source_url": "https://www.ncu.edu.tw/p/412-1000-88.php?Lang=zh-tw",
       "last_verified": "2026-11-28",
       "data_status": "verified"
+    },
+    {
+      "id": "kb_bike_scooter",
+      "title": "校內 YouBike 與 OLOO 共享滑板車",
+      "category": "info",
+      "service": "共享運具",
+      "keywords": [
+        "YouBike",
+        "Ubike",
+        "ubike",
+        "微笑單車",
+        "公共腳踏車",
+        "共享單車",
+        "借腳踏車",
+        "OLOO",
+        "oloo",
+        "滑板車",
+        "電動滑板車",
+        "共享滑板車",
+        "租車",
+        "借車",
+        "還車"
+      ],
+      "office": "總務處",
+      "building_id": null,
+      "related_building_ids": [
+        "yb_library",
+        "yb_yireng",
+        "yb_sports",
+        "oloo_songguo",
+        "oloo_zhidao",
+        "oloo_intl_dorm",
+        "oloo_dorm_f1",
+        "oloo_library",
+        "oloo_songyuan",
+        "oloo_sports",
+        "oloo_advanced",
+        "oloo_dorm9",
+        "oloo_gen_edu",
+        "oloo_civil_lab",
+        "oloo_badminton",
+        "oloo_science_classroom"
+      ],
+      "content": "依中央大學官網〈Youbike與共享滑板車〉：桃園 YouBike 在校內設有三站——前門「中央大學圖書館」（圖書館前，62 個車位）、後門「中央大學依仁堂」（松苑餐廳前方廣場，61 個車位）、「中大國民運動中心」（35 個車位），教職員生與民眾都可騎乘（車位數依 YouBike 官方資料）。校園共享滑板車 OLOO 在校內設有 14 處站點、配置 70 部滑板車，可在不同站點借還。依官方〈校園導覽圖〉（2025-12）可辨識出 13 處 OLOO 站點圖示（官網寫 14 處，另 1 處在圖上未能辨識）：松果餐廳旁、志道樓旁、國際學舍旁、女1舍旁、總圖書館前、松苑餐廳前、國民運動中心、前瞻科技研究中心旁、男九舍旁、綜教館前、大型力學實驗館旁、羽球館旁、理學院教學館旁。即時車輛數請看 YouBike App 與 oloo App。",
+      "steps": [],
+      "source_name": "中央大學〈Youbike與共享滑板車〉；〈校園導覽圖〉（2025-12）；YouBike 官方站點資料",
+      "source_url": "https://www.ncu.edu.tw/p/412-1000-333.php?Lang=zh-tw",
+      "last_verified": "2026-11-28",
+      "data_status": "verified"
     }
   ]
 }
