@@ -182,6 +182,8 @@ cd backend; $env:RUN_LLM_TESTS='1'; python -m pytest -q
 
 ## 6-1. 部署到 Render（固定網址）
 
+**目前網址：https://ncu-campus-ai.onrender.com**（GitHub：Bcheng912/ai-NCU_campus，推送到 main 即自動重新部署）
+
 已備好 `Dockerfile`（先建置前端，再用 FastAPI 提供網頁與 API）與 `render.yaml`（Render Blueprint）。
 
 1. 雙擊執行 `.tools\make_upload.ps1`（右鍵 → 用 PowerShell 執行），產生 `上傳到GitHub\` 資料夾。腳本會檢查裡面沒有 `.env` 和 API Key。
