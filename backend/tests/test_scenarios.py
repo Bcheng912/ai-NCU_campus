@@ -134,6 +134,14 @@ def test_life_places_lookup():
     assert r.search("羽球場怎麼預約")[0]["doc"]["id"] == "kb_sports_booking"
     assert r.search("預約沒去會怎樣")[0]["doc"]["id"] == "kb_sports_booking"
     assert data.building_by_id["sports_center"]["links"][0]["url"].startswith("https://ncusportscenter.17fit.com/")
+    booking = run_mock_agent(ChatRequest(message="羽球場要怎麼預約？"))
+    assert booking.intent == "task_guide" and len(booking.steps) == 5
+
+
+def test_knowledge_steps_schema():
+    for d in get_data().documents:
+        for s in d.get("steps", []):
+            assert isinstance(s, dict) and {"title", "description"} <= s.keys(), d["id"]
     assert r.search("哪裡可以影印")[0]["doc"]["id"] == "kb_campus_shops"
 
 
