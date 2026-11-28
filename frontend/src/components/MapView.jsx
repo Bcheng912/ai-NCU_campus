@@ -3,6 +3,8 @@ import L from 'leaflet'
 import { MapContainer, Marker, TileLayer, Tooltip, useMap, useMapEvents } from 'react-leaflet'
 
 const CAMPUS_CENTER = [24.9690, 121.1925]
+// Campus outline (west tip at the weather station to the front gate on 中大路), from the 總務處 campus map.
+const CAMPUS_BOUNDS = L.latLngBounds([24.9628, 121.1830], [24.9752, 121.1990])
 const LABEL_ZOOM = 18 // below this, only highlighted buildings keep a permanent label
 
 export const CATEGORY_COLORS = {
@@ -55,6 +57,22 @@ function MapController({ focus }) {
   return null
 }
 
+// Never let the view zoom out past the whole campus, on any screen size.
+function CampusLimit() {
+  const map = useMap()
+  useEffect(() => {
+    const apply = () => {
+      const minZoom = map.getBoundsZoom(CAMPUS_BOUNDS)
+      map.setMinZoom(minZoom)
+      if (map.getZoom() < minZoom) map.setZoom(minZoom)
+    }
+    apply()
+    map.on('resize', apply)
+    return () => map.off('resize', apply)
+  }, [map])
+  return null
+}
+
 function ZoomWatcher({ onZoom }) {
   const map = useMapEvents({ zoomend: () => onZoom(map.getZoom()) })
   return null
@@ -75,7 +93,14 @@ export default function MapView({ buildings, highlightedIds, selectedId, focus, 
 
   return (
     <div className="relative h-full w-full">
-      <MapContainer center={CAMPUS_CENTER} zoom={16} className="h-full w-full" zoomControl={false}>
+      <MapContainer
+        center={CAMPUS_CENTER}
+        zoom={16}
+        className="h-full w-full"
+        zoomControl={false}
+        maxBounds={CAMPUS_BOUNDS}
+        maxBoundsViscosity={1.0}
+      >
         <TileLayer
           attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
           url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png"
@@ -102,6 +127,7 @@ export default function MapView({ buildings, highlightedIds, selectedId, focus, 
             </Marker>
           )
         })}
+        <CampusLimit />
         <MapController focus={focus} />
         <ZoomWatcher onZoom={setZoom} />
       </MapContainer>
