@@ -161,7 +161,7 @@ def recommend_campus_place(purpose: str, requirements: list[str] | None = None) 
         "requirements": [REQUIREMENT_LABELS[r] for r in reqs],
         "found": bool(candidates),
         "candidates": candidates,
-        "note": "空間屬性皆為示範資料、未經實地確認，且沒有即時空位資訊；回覆時必須說明。",
+        "note": "空間屬性已實地確認（attribute_status: verified），值為未知的屬性要照實說明；沒有即時空位資訊，回覆時必須說明。",
     }
 
 
@@ -224,7 +224,7 @@ TOOL_DEFINITIONS: list[dict[str, Any]] = [
     },
     {
         "name": "recommend_campus_place",
-        "description": "只用於推薦讀書、自習、小組討論、休息的空間（可加條件：安靜、插座、可討論、可飲食、晚上開得晚）。屬性多為未查證資料，無即時空位。找餐廳、商店、郵局、運動場館或處室，請改用 search_campus_info。",
+        "description": "只用於推薦讀書、自習、小組討論、休息的空間（可加條件：安靜、插座、可討論、可飲食、晚上開得晚）。屬性已實地確認，但無即時空位。找餐廳、商店、郵局、運動場館或處室，請改用 search_campus_info。",
         "strict": True,
         "input_schema": {
             "type": "object",

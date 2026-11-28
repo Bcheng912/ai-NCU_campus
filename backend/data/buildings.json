@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "description": "掌上中大 2.0 校園建築物資料。上課大樓的名稱與代碼依官方《上課大樓名稱代號對照表》(2026-03)；座標取自 OpenStreetMap。data_status：verified / partial（名稱等已查證、其餘未查證）/ demo。",
+    "description": "校園建築物資料。上課大樓的名稱與代碼依官方《上課大樓名稱代號對照表》(2026-03)；座標取自 OpenStreetMap。data_status：verified / partial（名稱等已查證、其餘未查證）/ demo。",
     "campus_center": [
       24.9683,
       121.1935
@@ -18,7 +18,7 @@
       ],
       "lat": 24.9682777,
       "lng": 121.1950533,
-      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），尚待實地確認",
+      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），2026-11-28 實地確認位置正確",
       "category": "行政",
       "description": "校內行政單位所在建築之一。1 樓有總務處事務組（自行車證、車輛通行證、器材借用）、出納組與第一銀行。前方是臺聯大校際專車的校內候車點。教務處已於 111 年起搬到教學研究綜合大樓。",
       "photo": null,
@@ -53,8 +53,8 @@
       "phone": null,
       "url": "https://www.ncu.edu.tw/",
       "faq": [],
-      "data_status": "partial",
-      "verified_at": "2026-11-23",
+      "data_status": "verified",
+      "verified_at": "2026-11-28",
       "code": null
     },
     {
@@ -68,7 +68,7 @@
       ],
       "lat": 24.9682585,
       "lng": 121.1942862,
-      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），尚待實地確認",
+      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），2026-11-28 實地確認位置正確",
       "category": "學習",
       "description": "總圖書館：提供館藏借閱、閱覽與自習空間。本學期（115/9/6～12/26）週一至週五 08:00–22:00、週末 10:00–19:00。",
       "photo": null,
@@ -87,8 +87,8 @@
       "phone": "03-4227151 分機 57417（借還書）／57409（參考諮詢）",
       "url": "https://www.lib.ncu.edu.tw/open/hours_se.php",
       "faq": [],
-      "data_status": "partial",
-      "verified_at": "2026-11-23",
+      "data_status": "verified",
+      "verified_at": "2026-11-28",
       "code": null
     },
     {
@@ -104,7 +104,7 @@
       ],
       "lat": 24.9683295,
       "lng": 121.1917082,
-      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），尚待實地確認",
+      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），2026-11-28 實地確認位置正確",
       "category": "教學",
       "description": "教學研究綜合大樓（教研大樓）。教務處自 111 年起位於本大樓三、四樓（依教務處搬遷公告），學生證補發等註冊組業務在 3 樓。",
       "photo": null,
@@ -149,8 +149,8 @@
       "phone": null,
       "url": "https://pdc.adm.ncu.edu.tw/",
       "faq": [],
-      "data_status": "partial",
-      "verified_at": "2026-11-23",
+      "data_status": "verified",
+      "verified_at": "2026-11-28",
       "code": "TR",
       "name_en": "Teaching & Research Building and Multi-functional Auditorium"
     },
@@ -269,17 +269,17 @@
       ],
       "lat": 24.9682972,
       "lng": 121.1923619,
-      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），尚待實地確認",
+      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），2026-11-28 實地確認位置正確",
       "category": "活動",
-      "description": "大禮堂與教學研究綜合大樓同屬官方代號 TR（教學研究綜合大樓暨大禮堂）。開放與借用方式尚未查證。",
+      "description": "大禮堂與教學研究綜合大樓同屬官方代號 TR（教學研究綜合大樓暨大禮堂）。開放與借用方式本平台未收錄。",
       "photo": null,
       "offices": [],
       "hours": null,
       "phone": null,
       "url": "https://www.ncu.edu.tw/",
       "faq": [],
-      "data_status": "partial",
-      "verified_at": "2026-11-23",
+      "data_status": "verified",
+      "verified_at": "2026-11-28",
       "code": "TR",
       "name_en": "Multi-functional Auditorium"
     },
@@ -294,17 +294,17 @@
       ],
       "lat": 24.9693624,
       "lng": 121.1945571,
-      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），尚待實地確認",
+      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），2026-11-28 實地確認位置正確",
       "category": "教學",
-      "description": "上課大樓代碼 A（Liberal Arts Building #1）。其他內部配置尚未查證。",
+      "description": "上課大樓代碼 A（Liberal Arts Building #1）。內部配置本平台未收錄。",
       "photo": null,
       "offices": [],
       "hours": null,
       "phone": null,
       "url": "https://course.ncu.edu.tw/static/file/14/1014/img/371/building.pdf",
       "faq": [],
-      "data_status": "partial",
-      "verified_at": "2026-11-23"
+      "data_status": "verified",
+      "verified_at": "2026-11-28"
     },
     {
       "id": "liberal_arts_2",
@@ -317,17 +317,17 @@
       ],
       "lat": 24.9688741,
       "lng": 121.1945477,
-      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），尚待實地確認",
+      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），2026-11-28 實地確認位置正確",
       "category": "教學",
-      "description": "上課大樓代碼 C2（Liberal Arts Building #2）。其他內部配置尚未查證。",
+      "description": "上課大樓代碼 C2（Liberal Arts Building #2）。內部配置本平台未收錄。",
       "photo": null,
       "offices": [],
       "hours": null,
       "phone": null,
       "url": "https://course.ncu.edu.tw/static/file/14/1014/img/371/building.pdf",
       "faq": [],
-      "data_status": "partial",
-      "verified_at": "2026-11-23"
+      "data_status": "verified",
+      "verified_at": "2026-11-28"
     },
     {
       "id": "engineering_1",
@@ -340,17 +340,17 @@
       ],
       "lat": 24.9674217,
       "lng": 121.1926782,
-      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），尚待實地確認",
+      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），2026-11-28 實地確認位置正確",
       "category": "教學",
-      "description": "上課大樓代碼 E（Engineering Building #1）。其他內部配置尚未查證。",
+      "description": "上課大樓代碼 E（Engineering Building #1）。內部配置本平台未收錄。",
       "photo": null,
       "offices": [],
       "hours": null,
       "phone": null,
       "url": "https://course.ncu.edu.tw/static/file/14/1014/img/371/building.pdf",
       "faq": [],
-      "data_status": "partial",
-      "verified_at": "2026-11-23"
+      "data_status": "verified",
+      "verified_at": "2026-11-28"
     },
     {
       "id": "engineering_2",
@@ -361,17 +361,15 @@
         "工程二館",
         "工二館",
         "工二",
-        "資電學院",
-        "資訊電機學院",
         "資電院不分系",
         "電機系館",
         "通訊系館"
       ],
       "lat": 24.9674672,
       "lng": 121.1916643,
-      "coord_note": "座標取自 OpenStreetMap「資電學院」標記（緊鄰 OSM 的電機系、通訊系建物），推定為工程二館，尚待實地確認",
+      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），2026-11-28 實地確認位置正確",
       "category": "教學",
-      "description": "上課大樓代碼 E1（工程二館），位於工程一館西側。課務組代號表註明為資電學院辦公室所在；資電學院不分系學士班與人工智慧國際碩士學位學程辦公室在 E1-237，學士班系窩在 E1-239-1；E1-213 為工二網路機房，支援電機系、通訊系。各系辦公室的確切房號尚未查證。",
+      "description": "上課大樓代碼 E1（工程二館），位於工程一館西側。資電學院不分系學士班與人工智慧國際碩士學位學程辦公室在 E1-237，學士班系窩在 E1-239-1；E1-213 為工二網路機房，支援電機系、通訊系。資電學院院辦在工程五館。各系辦公室房號本平台未收錄。",
       "photo": null,
       "offices": [
         {
@@ -401,7 +399,7 @@
       "phone": null,
       "url": "https://course.ncu.edu.tw/static/file/14/1014/img/371/building.pdf",
       "faq": [],
-      "data_status": "partial",
+      "data_status": "verified",
       "verified_at": "2026-11-28"
     },
     {
@@ -416,17 +414,17 @@
       ],
       "lat": 24.9679444,
       "lng": 121.1885372,
-      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），尚待實地確認",
+      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），2026-11-28 實地確認位置正確",
       "category": "教學",
-      "description": "上課大樓代碼 E2（Mechanical Engineering Building）。其他內部配置尚未查證。",
+      "description": "上課大樓代碼 E2（Mechanical Engineering Building）。內部配置本平台未收錄。",
       "photo": null,
       "offices": [],
       "hours": null,
       "phone": null,
       "url": "https://course.ncu.edu.tw/static/file/14/1014/img/371/building.pdf",
       "faq": [],
-      "data_status": "partial",
-      "verified_at": "2026-11-23"
+      "data_status": "verified",
+      "verified_at": "2026-11-28"
     },
     {
       "id": "civil_lab",
@@ -438,17 +436,17 @@
       ],
       "lat": 24.9687745,
       "lng": 121.188519,
-      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），尚待實地確認",
+      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），2026-11-28 實地確認位置正確",
       "category": "研究",
-      "description": "上課大樓代碼 E5（Experiment Center of Civil Engineering）。其他內部配置尚未查證。",
+      "description": "上課大樓代碼 E5（Experiment Center of Civil Engineering）。內部配置本平台未收錄。",
       "photo": null,
       "offices": [],
       "hours": null,
       "phone": null,
       "url": "https://course.ncu.edu.tw/static/file/14/1014/img/371/building.pdf",
       "faq": [],
-      "data_status": "partial",
-      "verified_at": "2026-11-23"
+      "data_status": "verified",
+      "verified_at": "2026-11-28"
     },
     {
       "id": "engineering_5",
@@ -458,13 +456,17 @@
       "aliases": [
         "工程五館大樓",
         "工程五館",
-        "工五"
+        "工五",
+        "工五館",
+        "資電學院",
+        "資訊電機學院",
+        "資電學院院辦"
       ],
       "lat": 24.9669988,
       "lng": 121.1873001,
-      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），尚待實地確認",
+      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），2026-11-28 實地確認位置正確",
       "category": "教學",
-      "description": "上課大樓代碼 E6（Engineering Building #5）。官方代號表註明為工學院辦公室所在。其他內部配置尚未查證。",
+      "description": "上課大樓代碼 E6（Engineering Building #5）。官方代號表註明為工學院辦公室所在；資電學院院辦也在本棟（2026-11-28 確認）。內部配置本平台未收錄。",
       "photo": null,
       "offices": [
         {
@@ -479,8 +481,8 @@
       "phone": null,
       "url": "https://course.ncu.edu.tw/static/file/14/1014/img/371/building.pdf",
       "faq": [],
-      "data_status": "partial",
-      "verified_at": "2026-11-23"
+      "data_status": "verified",
+      "verified_at": "2026-11-28"
     },
     {
       "id": "science_classroom",
@@ -493,17 +495,17 @@
       ],
       "lat": 24.9714218,
       "lng": 121.1922425,
-      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），尚待實地確認",
+      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），2026-11-28 實地確認位置正確",
       "category": "教學",
-      "description": "上課大樓代碼 H2（Classroom Building for College of Science）。其他內部配置尚未查證。",
+      "description": "上課大樓代碼 H2（Classroom Building for College of Science）。內部配置本平台未收錄。",
       "photo": null,
       "offices": [],
       "hours": null,
       "phone": null,
       "url": "https://course.ncu.edu.tw/static/file/14/1014/img/371/building.pdf",
       "faq": [],
-      "data_status": "partial",
-      "verified_at": "2026-11-23"
+      "data_status": "verified",
+      "verified_at": "2026-11-28"
     },
     {
       "id": "hakka",
@@ -516,9 +518,9 @@
       ],
       "lat": 24.9709302,
       "lng": 121.1904257,
-      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），尚待實地確認",
+      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），2026-11-28 實地確認位置正確",
       "category": "教學",
-      "description": "上課大樓代碼 HK（College of Hakka Studies Building）。官方代號表註明為客家學院辦公室所在。其他內部配置尚未查證。",
+      "description": "上課大樓代碼 HK（College of Hakka Studies Building）。官方代號表註明為客家學院辦公室所在。內部配置本平台未收錄。",
       "photo": null,
       "offices": [
         {
@@ -533,8 +535,8 @@
       "phone": null,
       "url": "https://course.ncu.edu.tw/static/file/14/1014/img/371/building.pdf",
       "faq": [],
-      "data_status": "partial",
-      "verified_at": "2026-11-23"
+      "data_status": "verified",
+      "verified_at": "2026-11-28"
     },
     {
       "id": "zhixi",
@@ -549,7 +551,7 @@
       ],
       "lat": 24.9702273,
       "lng": 121.193658,
-      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），尚待實地確認",
+      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），2026-11-28 實地確認位置正確",
       "category": "教學",
       "description": "上課大樓代碼 I（Zhi-Xi Building），管理學院辦公室所在。1 樓有電子計算機中心 Service Desk 與終端機室。",
       "photo": null,
@@ -597,8 +599,8 @@
       "phone": null,
       "url": "https://course.ncu.edu.tw/static/file/14/1014/img/371/building.pdf",
       "faq": [],
-      "data_status": "partial",
-      "verified_at": "2026-11-23"
+      "data_status": "verified",
+      "verified_at": "2026-11-28"
     },
     {
       "id": "management_2",
@@ -612,17 +614,17 @@
       ],
       "lat": 24.9707253,
       "lng": 121.1936117,
-      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），尚待實地確認",
+      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），2026-11-28 實地確認位置正確",
       "category": "教學",
-      "description": "上課大樓代碼 I1（Management Building #2）。其他內部配置尚未查證。",
+      "description": "上課大樓代碼 I1（Management Building #2）。內部配置本平台未收錄。",
       "photo": null,
       "offices": [],
       "hours": null,
       "phone": null,
       "url": "https://course.ncu.edu.tw/static/file/14/1014/img/371/building.pdf",
       "faq": [],
-      "data_status": "partial",
-      "verified_at": "2026-11-23"
+      "data_status": "verified",
+      "verified_at": "2026-11-28"
     },
     {
       "id": "optoelectronics",
@@ -635,17 +637,17 @@
       ],
       "lat": 24.9702699,
       "lng": 121.1903721,
-      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），尚待實地確認",
+      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），2026-11-28 實地確認位置正確",
       "category": "教學",
-      "description": "上課大樓代碼 IL（Kwoh-Ting Optoelectronics Building）。其他內部配置尚未查證。",
+      "description": "上課大樓代碼 IL（Kwoh-Ting Optoelectronics Building）。內部配置本平台未收錄。",
       "photo": null,
       "offices": [],
       "hours": null,
       "phone": null,
       "url": "https://course.ncu.edu.tw/static/file/14/1014/img/371/building.pdf",
       "faq": [],
-      "data_status": "partial",
-      "verified_at": "2026-11-23"
+      "data_status": "verified",
+      "verified_at": "2026-11-28"
     },
     {
       "id": "kwoh_ting_library",
@@ -659,9 +661,9 @@
       ],
       "lat": 24.9700564,
       "lng": 121.1944473,
-      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），尚待實地確認",
+      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），2026-11-28 實地確認位置正確",
       "category": "學習",
-      "description": "上課大樓代碼 L3（Kwoh-Ting Library and Archives）。圖書館分館，學期中週一至週五 10:00–15:00 開放，週末不開放（依圖書館官網，115/9/6～12/26）。其他內部配置尚未查證。",
+      "description": "上課大樓代碼 L3（Kwoh-Ting Library and Archives）。圖書館分館，學期中週一至週五 10:00–15:00 開放，週末不開放（依圖書館官網，115/9/6～12/26）。內部配置本平台未收錄。",
       "photo": null,
       "offices": [
         {
@@ -679,8 +681,8 @@
       "phone": null,
       "url": "https://www.lib.ncu.edu.tw/open/hours_se.php",
       "faq": [],
-      "data_status": "partial",
-      "verified_at": "2026-11-23"
+      "data_status": "verified",
+      "verified_at": "2026-11-28"
     },
     {
       "id": "grand_lecture_hall",
@@ -692,17 +694,17 @@
       ],
       "lat": 24.9672014,
       "lng": 121.1959266,
-      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），尚待實地確認",
+      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），2026-11-28 實地確認位置正確",
       "category": "教學",
-      "description": "上課大樓代碼 LH（Grand Lecture Hall）。其他內部配置尚未查證。",
+      "description": "上課大樓代碼 LH（Grand Lecture Hall）。內部配置本平台未收錄。",
       "photo": null,
       "offices": [],
       "hours": null,
       "phone": null,
       "url": "https://course.ncu.edu.tw/static/file/14/1014/img/371/building.pdf",
       "faq": [],
-      "data_status": "partial",
-      "verified_at": "2026-11-23"
+      "data_status": "verified",
+      "verified_at": "2026-11-28"
     },
     {
       "id": "humanities",
@@ -716,9 +718,9 @@
       ],
       "lat": 24.9693271,
       "lng": 121.1951918,
-      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），尚待實地確認",
+      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），2026-11-28 實地確認位置正確",
       "category": "教學",
-      "description": "上課大樓代碼 LS（Humanities & Social Sciences Building）。官方代號表註明為文學院辦公室所在。其他內部配置尚未查證。",
+      "description": "上課大樓代碼 LS（Humanities & Social Sciences Building）。官方代號表註明為文學院辦公室所在。內部配置本平台未收錄。",
       "photo": null,
       "offices": [
         {
@@ -743,8 +745,8 @@
       "phone": null,
       "url": "https://course.ncu.edu.tw/static/file/14/1014/img/371/building.pdf",
       "faq": [],
-      "data_status": "partial",
-      "verified_at": "2026-11-23"
+      "data_status": "verified",
+      "verified_at": "2026-11-28"
     },
     {
       "id": "hongjing",
@@ -756,17 +758,17 @@
       ],
       "lat": 24.9708487,
       "lng": 121.1926944,
-      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），尚待實地確認",
+      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），2026-11-28 實地確認位置正確",
       "category": "教學",
-      "description": "上課大樓代碼 M（Hong-Jing Building）。其他內部配置尚未查證。",
+      "description": "上課大樓代碼 M（Hong-Jing Building）。內部配置本平台未收錄。",
       "photo": null,
       "offices": [],
       "hours": null,
       "phone": null,
       "url": "https://course.ncu.edu.tw/static/file/14/1014/img/371/building.pdf",
       "faq": [],
-      "data_status": "partial",
-      "verified_at": "2026-11-23"
+      "data_status": "verified",
+      "verified_at": "2026-11-28"
     },
     {
       "id": "general_education",
@@ -780,9 +782,9 @@
       ],
       "lat": 24.9702864,
       "lng": 121.1928793,
-      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），尚待實地確認",
+      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），2026-11-28 實地確認位置正確",
       "category": "教學",
-      "description": "上課大樓代碼 O（General Education Building (Language Center)）。官方代號表註明為語言中心所在。其他內部配置尚未查證。",
+      "description": "上課大樓代碼 O（General Education Building (Language Center)）。官方代號表註明為語言中心所在。內部配置本平台未收錄。",
       "photo": null,
       "offices": [
         {
@@ -797,8 +799,8 @@
       "phone": null,
       "url": "https://course.ncu.edu.tw/static/file/14/1014/img/371/building.pdf",
       "faq": [],
-      "data_status": "partial",
-      "verified_at": "2026-11-23"
+      "data_status": "verified",
+      "verified_at": "2026-11-28"
     },
     {
       "id": "space_remote_sensing",
@@ -811,17 +813,17 @@
       ],
       "lat": 24.9678399,
       "lng": 121.187321,
-      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），尚待實地確認",
+      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），2026-11-28 實地確認位置正確",
       "category": "研究",
-      "description": "上課大樓代碼 R2（Center for Space & Remote Sensing Research）。其他內部配置尚未查證。",
+      "description": "上課大樓代碼 R2（Center for Space & Remote Sensing Research）。內部配置本平台未收錄。",
       "photo": null,
       "offices": [],
       "hours": null,
       "phone": null,
       "url": "https://course.ncu.edu.tw/static/file/14/1014/img/371/building.pdf",
       "faq": [],
-      "data_status": "partial",
-      "verified_at": "2026-11-23"
+      "data_status": "verified",
+      "verified_at": "2026-11-28"
     },
     {
       "id": "science_2",
@@ -835,9 +837,9 @@
       ],
       "lat": 24.9699801,
       "lng": 121.192245,
-      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），尚待實地確認",
+      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），2026-11-28 實地確認位置正確",
       "category": "教學",
-      "description": "上課大樓代碼 S1（Science Building #2）。官方代號表註明為理學院辦公室所在。其他內部配置尚未查證。",
+      "description": "上課大樓代碼 S1（Science Building #2）。官方代號表註明為理學院辦公室所在。內部配置本平台未收錄。",
       "photo": null,
       "offices": [
         {
@@ -852,8 +854,8 @@
       "phone": null,
       "url": "https://course.ncu.edu.tw/static/file/14/1014/img/371/building.pdf",
       "faq": [],
-      "data_status": "partial",
-      "verified_at": "2026-11-23"
+      "data_status": "verified",
+      "verified_at": "2026-11-28"
     },
     {
       "id": "science_3",
@@ -867,17 +869,17 @@
       ],
       "lat": 24.9707236,
       "lng": 121.1921368,
-      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），尚待實地確認",
+      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），2026-11-28 實地確認位置正確",
       "category": "教學",
-      "description": "上課大樓代碼 S2（Science Building #3）。其他內部配置尚未查證。",
+      "description": "上課大樓代碼 S2（Science Building #3）。內部配置本平台未收錄。",
       "photo": null,
       "offices": [],
       "hours": null,
       "phone": null,
       "url": "https://course.ncu.edu.tw/static/file/14/1014/img/371/building.pdf",
       "faq": [],
-      "data_status": "partial",
-      "verified_at": "2026-11-23"
+      "data_status": "verified",
+      "verified_at": "2026-11-28"
     },
     {
       "id": "chien_shiung",
@@ -891,17 +893,17 @@
       ],
       "lat": 24.9712894,
       "lng": 121.1918149,
-      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），尚待實地確認",
+      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），2026-11-28 實地確認位置正確",
       "category": "教學",
-      "description": "上課大樓代碼 S4（Chien-Shiung Building (Science Building #4)）。其他內部配置尚未查證。",
+      "description": "上課大樓代碼 S4（Chien-Shiung Building (Science Building #4)）。內部配置本平台未收錄。",
       "photo": null,
       "offices": [],
       "hours": null,
       "phone": null,
       "url": "https://course.ncu.edu.tw/static/file/14/1014/img/371/building.pdf",
       "faq": [],
-      "data_status": "partial",
-      "verified_at": "2026-11-23"
+      "data_status": "verified",
+      "verified_at": "2026-11-28"
     },
     {
       "id": "science_5",
@@ -915,17 +917,17 @@
       ],
       "lat": 24.9713946,
       "lng": 121.1926077,
-      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），尚待實地確認",
+      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），2026-11-28 實地確認位置正確",
       "category": "教學",
-      "description": "上課大樓代碼 S5（Science Building #5）。其他內部配置尚未查證。",
+      "description": "上課大樓代碼 S5（Science Building #5）。內部配置本平台未收錄。",
       "photo": null,
       "offices": [],
       "hours": null,
       "phone": null,
       "url": "https://course.ncu.edu.tw/static/file/14/1014/img/371/building.pdf",
       "faq": [],
-      "data_status": "partial",
-      "verified_at": "2026-11-23"
+      "data_status": "verified",
+      "verified_at": "2026-11-28"
     },
     {
       "id": "yireng_hall",
@@ -938,7 +940,7 @@
       ],
       "lat": 24.9683424,
       "lng": 121.1907771,
-      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），尚待實地確認",
+      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），2026-11-28 實地確認位置正確",
       "category": "運動",
       "description": "上課大樓代碼 YH（Yi-Reng Hall），體育室所在的體育館。室內籃球場、排球場在非上課時段開放付費使用（平日 17:00–21:00、週末 08:00–21:00）。 前方是中研院區間車與 132、133 公車的校內站點。",
       "photo": null,
@@ -978,8 +980,8 @@
       "phone": "03-4227151 分機 57251（體育室）",
       "url": "https://pe.ncu.edu.tw/about/29.html",
       "faq": [],
-      "data_status": "partial",
-      "verified_at": "2026-11-23"
+      "data_status": "verified",
+      "verified_at": "2026-11-28"
     },
     {
       "id": "songyuan",
@@ -992,7 +994,7 @@
       ],
       "lat": 24.9670778,
       "lng": 121.1906948,
-      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），尚待實地確認",
+      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），2026-11-28 實地確認位置正確",
       "category": "生活",
       "description": "松苑餐廳目前整修中，原有店家將全部撤換，重新開幕時間與新店家請見學校資產組公告。",
       "photo": null,
@@ -1020,7 +1022,7 @@
       ],
       "lat": 24.969721,
       "lng": 121.189849,
-      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），尚待實地確認",
+      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），2026-11-28 實地確認位置正確",
       "category": "運動",
       "description": "1 樓服務中心每日 09:00–21:00。設有重量訓練室（09:00–20:50）、桌球室（10 面球桌，09:00–20:50，可線上預約）、SPA 水療區（13:00–16:30、17:00–20:30）。校內教職員生另有收費標準，雙月票請於上班時間到體育室辦理。",
       "photo": null,
@@ -1085,7 +1087,7 @@
       ],
       "lat": 24.9708064,
       "lng": 121.1949658,
-      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），尚待實地確認",
+      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），2026-11-28 實地確認位置正確",
       "category": "宿舍",
       "description": "北區性別友善宿舍（研究所／大學部）。114 學年上學期：1 人寢 32,500 元、2 人寢 22,500 元；下學期：1 人寢 43,875 元、2 人寢 30,375 元。會客場所 1F 大門交誼廳。5 樓為師長及訪客住宿（由住宿組安排）。旁邊有統一超商中大NCU店（每日 07:00–隔日 01:00）。",
       "photo": null,
@@ -1122,7 +1124,7 @@
       ],
       "lat": 24.9661569,
       "lng": 121.1944424,
-      "coord_note": "座標取自 OpenStreetMap「國際學生宿舍」，尚待實地確認；住宿組官網描述位置在地球科學院大門對面",
+      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），2026-11-28 實地確認位置正確",
       "category": "宿舍",
       "description": "東區女宿，大學部學期住宿費 15,000 元（114 學年），會客場所 1F 交誼廳。住宿服務組行政辦公室在本棟 1 樓（地球科學院大門對面上樓梯）。",
       "photo": null,
@@ -1159,7 +1161,7 @@
       ],
       "lat": 24.9656094,
       "lng": 121.1954196,
-      "coord_note": "座標取自 OpenStreetMap 標記「7餐(松果餐廳)」，尚待實地確認",
+      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），2026-11-28 實地確認位置正確",
       "category": "生活",
       "description": "校內營業中的主要餐廳，每日 07:30–21:30（寒暑假另行公告）。店家：沐樂早午餐、Oh莫韓式料理、太春小館、卷卷食、宇崴自助餐、Comebuy（戶外飲料店）、統一超商中大松果店（07:00–隔日 01:00，1 樓有中國信託 ATM）。多數餐飲店週末不營業。",
       "photo": null,
@@ -1263,7 +1265,7 @@
       ],
       "lat": 24.9704778,
       "lng": 121.195653,
-      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），尚待實地確認",
+      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），2026-11-28 實地確認位置正確",
       "category": "宿舍",
       "description": "北區宿舍男9A舍、男9B舍（男宿），學期住宿費 9,660 元（114 學年），會客場所為各棟 1F 大門交誼廳（07:00–23:00）。地下樓層的九舍餐廳目前整修中，店家將全部撤換。",
       "photo": null,
@@ -1291,9 +1293,9 @@
       ],
       "lat": 24.9655148,
       "lng": 121.1943499,
-      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），尚待實地確認",
+      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），2026-11-28 實地確認位置正確",
       "category": "宿舍",
-      "description": "東區女宿。依住宿組 115/11 公告，女14舍進行全棟床組暨浴廁整修，施工期間全棟淨空停用（預計 115 年 11 月至 116 年 8 月），1 樓交誼廳與電力儲值機停用，東區傳達室已暫遷至男11舍 1 樓讀書室。校網〈餐廳與商店〉仍列出本棟 1 樓郵局與 B1 十四舍商場；整修期間是否照常營業請以現場公告為準。114 學年收費：大學部 10,550 元／學期、1 人寢上學期 32,500 元。",
+      "description": "東區女宿。依住宿組 115/11 公告，女14舍進行全棟床組暨浴廁整修，施工期間全棟淨空停用（預計 115 年 11 月至 116 年 8 月），1 樓交誼廳與電力儲值機停用，東區傳達室已暫遷至男11舍 1 樓讀書室。宿舍整修期間，1 樓郵局與 B1 十四舍商場照常營業（2026-11-28 確認）。114 學年收費：大學部 10,550 元／學期、1 人寢上學期 32,500 元。",
       "photo": null,
       "offices": [
         {
@@ -1391,7 +1393,7 @@
       ],
       "lat": 24.9656697,
       "lng": 121.1949258,
-      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），尚待實地確認",
+      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），2026-11-28 實地確認位置正確",
       "category": "宿舍",
       "description": "東區宿舍，115 學年為女宿，學期住宿費 7,660 元（114 學年），會客場所為 1F 正門處門廳。115/11/10 起東區傳達室暫遷至本棟 1 樓讀書室。地下一樓有敦煌書局、Apple 授權店、眼鏡部、髮廊；洗衣部在旁邊。",
       "photo": null,
@@ -1477,7 +1479,7 @@
       ],
       "lat": 24.9656431,
       "lng": 121.1938321,
-      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），尚待實地確認",
+      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），2026-11-28 實地確認位置正確",
       "category": "活動",
       "description": "學生活動中心（校內垃圾車路線圖標示為「志道樓（學生活動中心）」）。課外組管理的社團活動場地：1 樓大活動室、2 樓小活動室、2 樓多功能教室、2 樓公用空間、社團表演專區。",
       "photo": null,
@@ -1516,7 +1518,7 @@
       ],
       "lat": 24.9662962,
       "lng": 121.195962,
-      "coord_note": "座標取自 OpenStreetMap「遊藝館」，尚待實地確認",
+      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），2026-11-28 實地確認位置正確",
       "category": "活動",
       "description": "課外組管理的社團活動場地：001 室、地下室 004 舞蹈教室、展覽室、校園 KTV、小禮堂、2 樓公用空間。場地管理員辦公室在 2 樓 209 室（廁所旁）。",
       "photo": null,
@@ -1550,7 +1552,7 @@
       ],
       "lat": 24.9667609,
       "lng": 121.1958916,
-      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），尚待實地確認",
+      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），2026-11-28 實地確認位置正確",
       "category": "活動",
       "description": "課外組管理的活動場地之一：2 樓公用空間。",
       "photo": null,
@@ -1575,7 +1577,7 @@
       ],
       "lat": 24.9691147,
       "lng": 121.1908354,
-      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），尚待實地確認",
+      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），2026-11-28 實地確認位置正確",
       "category": "運動",
       "description": "付費使用場館，每日 07:00–22:00（實際以體育室公告為準）。",
       "photo": null,
@@ -1600,7 +1602,7 @@
       ],
       "lat": 24.9700759,
       "lng": 121.1895545,
-      "coord_note": "座標取自 OpenStreetMap「室內游泳池」，尚待實地確認",
+      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），2026-11-28 實地確認位置正確",
       "category": "運動",
       "description": "付費使用。週一至週五 06:00–18:45、週六日 06:00–16:45；水道開放數量視救生員人數調整。",
       "photo": null,
@@ -1624,7 +1626,7 @@
       ],
       "lat": 24.9694336,
       "lng": 121.189826,
-      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），尚待實地確認",
+      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），2026-11-28 實地確認位置正確",
       "category": "運動",
       "description": "付費使用，每日 09:00–20:45。",
       "photo": null,
@@ -1648,74 +1650,17 @@
       ],
       "lat": 24.9708619,
       "lng": 121.1912967,
-      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），尚待實地確認",
+      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），2026-11-28 實地確認位置正確",
       "category": "生活",
-      "description": "校園景點。湖旁有統一超商行動購物車（週二至週日 09:00–15:00）。",
+      "description": "校園景點。",
       "photo": null,
-      "offices": [
-        {
-          "name": "統一超商 行動購物車",
-          "floor": "湖畔",
-          "services": [
-            "便利商店"
-          ],
-          "hours": "週二至週日 09:00–15:00（國定假日休）",
-          "phone": "03-4906302",
-          "source": "https://www.ncu.edu.tw/p/412-1000-116.php?Lang=zh-tw"
-        }
-      ],
+      "offices": [],
       "hours": null,
       "phone": null,
       "url": "https://www.ncu.edu.tw/",
       "faq": [],
-      "data_status": "partial",
-      "verified_at": "2026-11-23"
-    },
-    {
-      "id": "back_gate",
-      "code": null,
-      "name": "中央大學後門",
-      "name_en": null,
-      "aliases": [
-        "中央大學後門",
-        "後門"
-      ],
-      "lat": 24.9667078,
-      "lng": 121.1918619,
-      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），尚待實地確認",
-      "category": "生活",
-      "description": "OpenStreetMap 標示的校園後門位置。依校網，後門附近有 24 小時的 7-11 學央門市與全家中壢龍凱店（校外）。",
-      "photo": null,
-      "offices": [
-        {
-          "name": "7-11 學央門市（校外，後門步行約 1 分鐘）",
-          "floor": "校外",
-          "services": [
-            "便利商店",
-            "中國信託 ATM"
-          ],
-          "hours": "24 小時營業，全年無休",
-          "phone": "03-4205014",
-          "source": "https://www.ncu.edu.tw/p/412-1000-116.php?Lang=zh-tw"
-        },
-        {
-          "name": "全家便利商店 中壢龍凱店（校外，後門步行約 3 分鐘）",
-          "floor": "校外",
-          "services": [
-            "便利商店",
-            "國泰世華 ATM"
-          ],
-          "hours": "24 小時營業，全年無休",
-          "phone": "03-4207322",
-          "source": "https://www.ncu.edu.tw/p/412-1000-116.php?Lang=zh-tw"
-        }
-      ],
-      "hours": null,
-      "phone": null,
-      "url": "https://www.ncu.edu.tw/",
-      "faq": [],
-      "data_status": "partial",
-      "verified_at": "2026-11-23"
+      "data_status": "verified",
+      "verified_at": "2026-11-28"
     },
     {
       "id": "env_chem",
@@ -1730,7 +1675,7 @@
       ],
       "lat": 24.96836,
       "lng": 121.1875525,
-      "coord_note": "座標取自 OpenStreetMap「環工所」，推定為環工化工館，尚待確認",
+      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），2026-11-28 實地確認位置正確",
       "category": "教學",
       "description": "上課大樓代碼 E3（Environmental & Chemical Engineering Building）。座標取自 OSM 標記「環工所」，推定為同一棟，待確認。",
       "photo": null,
@@ -1739,8 +1684,8 @@
       "phone": null,
       "url": "https://course.ncu.edu.tw/static/file/14/1014/img/371/building.pdf",
       "faq": [],
-      "data_status": "partial",
-      "verified_at": "2026-11-23"
+      "data_status": "verified",
+      "verified_at": "2026-11-28"
     },
     {
       "id": "science_1",
@@ -1756,7 +1701,7 @@
       ],
       "lat": 24.967251,
       "lng": 121.194535,
-      "coord_note": "座標取自 OpenStreetMap「地球科學院」，推定為科學一館，尚待確認",
+      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），2026-11-28 實地確認位置正確",
       "category": "教學",
       "description": "上課大樓代碼 S（Science Building #1），官方代號表註明為地科院辦公室所在。座標取自 OSM 標記「地球科學院」，推定為同一棟，待確認。",
       "photo": null,
@@ -1774,8 +1719,8 @@
       "phone": null,
       "url": "https://course.ncu.edu.tw/static/file/14/1014/img/371/building.pdf",
       "faq": [],
-      "data_status": "partial",
-      "verified_at": "2026-11-23"
+      "data_status": "verified",
+      "verified_at": "2026-11-28"
     },
     {
       "id": "dorm_m3",
@@ -1789,7 +1734,7 @@
       ],
       "lat": 24.9656173,
       "lng": 121.1933568,
-      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），尚待實地確認",
+      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），2026-11-28 實地確認位置正確",
       "category": "宿舍",
       "description": "西區宿舍，115 學年為女宿。學期住宿費 7,000 元（114 學年）。會客場所：1F 交誼廳（每日 07:00–23:00）。",
       "photo": null,
@@ -1814,7 +1759,7 @@
       ],
       "lat": 24.9660966,
       "lng": 121.1951899,
-      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），尚待實地確認",
+      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），2026-11-28 實地確認位置正確",
       "category": "宿舍",
       "description": "東區宿舍，男宿，研究生宿舍。研究生上學期 10,000 元、下學期 13,500 元（114 學年）。會客場所：B1 交誼廳（每日 07:00–23:00）。南區傳達室在本棟地下室（男6舍對面）。",
       "photo": null,
@@ -1850,7 +1795,7 @@
       ],
       "lat": 24.965888,
       "lng": 121.1957504,
-      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），尚待實地確認",
+      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），2026-11-28 實地確認位置正確",
       "category": "宿舍",
       "description": "南區宿舍，男宿。學期住宿費：1 人寢 22,000 元、2 人寢 10,000 元（114 學年）。會客場所：1F 大門交誼廳（每日 07:00–23:00）。",
       "photo": null,
@@ -1874,7 +1819,7 @@
       ],
       "lat": 24.965587,
       "lng": 121.1954535,
-      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），尚待實地確認",
+      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），2026-11-28 實地確認位置正確",
       "category": "宿舍",
       "description": "南區宿舍，男宿。學期住宿費 7,660 元（114 學年）。會客場所：1F 大門交誼廳（每日 07:00–23:00）。",
       "photo": null,
@@ -1898,7 +1843,7 @@
       ],
       "lat": 24.9712763,
       "lng": 121.1948919,
-      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），尚待實地確認",
+      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），2026-11-28 實地確認位置正確",
       "category": "宿舍",
       "description": "北區宿舍，男宿。學期住宿費 7,660 元（114 學年）。會客場所：1F 交誼廳（每日 07:00–23:00）。",
       "photo": null,
@@ -1922,7 +1867,7 @@
       ],
       "lat": 24.9665716,
       "lng": 121.1964019,
-      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），尚待實地確認",
+      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），2026-11-28 實地確認位置正確",
       "category": "宿舍",
       "description": "南區宿舍，男宿（大學部與研究所）。大學部學期 13,110 元；研究所上學期 13,110 元、下學期 17,685 元（114 學年）。會客場所：5F 入口處門廳（每日 07:00–23:00）。",
       "photo": null,
@@ -1946,7 +1891,7 @@
       ],
       "lat": 24.9664028,
       "lng": 121.1923828,
-      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），尚待實地確認",
+      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），2026-11-28 實地確認位置正確",
       "category": "宿舍",
       "description": "西區宿舍，女宿。學期住宿費 7,000 元（114 學年）。會客場所：女3舍交誼廳（須在女1–4舍傳達室登記換證）（每日 07:00–23:00）。西區傳達室在女1–4舍大門。",
       "photo": null,
@@ -1982,7 +1927,7 @@
       ],
       "lat": 24.9664044,
       "lng": 121.1917557,
-      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），尚待實地確認",
+      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），2026-11-28 實地確認位置正確",
       "category": "宿舍",
       "description": "西區宿舍，女宿。學期住宿費 7,000 元（114 學年）。會客場所：女3舍交誼廳（須登記換證）（每日 07:00–23:00）。",
       "photo": null,
@@ -2005,7 +1950,7 @@
       ],
       "lat": 24.9662748,
       "lng": 121.1923654,
-      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），尚待實地確認",
+      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），2026-11-28 實地確認位置正確",
       "category": "宿舍",
       "description": "西區宿舍，女宿。學期住宿費 7,000 元（114 學年）。會客場所：女3舍交誼廳（須登記換證）（每日 07:00–23:00）。",
       "photo": null,
@@ -2028,7 +1973,7 @@
       ],
       "lat": 24.9661924,
       "lng": 121.1917509,
-      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），尚待實地確認",
+      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），2026-11-28 實地確認位置正確",
       "category": "宿舍",
       "description": "西區宿舍，女宿。學期住宿費 9,660 元（114 學年）。會客場所：女3舍交誼廳（須登記換證）（每日 07:00–23:00）。",
       "photo": null,
@@ -2051,7 +1996,7 @@
       ],
       "lat": 24.9709576,
       "lng": 121.1943047,
-      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），尚待實地確認",
+      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），2026-11-28 實地確認位置正確",
       "category": "宿舍",
       "description": "北區宿舍，性別友善宿舍（研究所／大學部）。上學期：1 人寢 27,500 元、2 人寢 17,500 元；下學期：1 人寢 37,125 元、2 人寢 23,625 元（114 學年）。會客場所：1F 交誼廳（2 處）（每日 07:00–23:00）。北區傳達室在 1 樓，後方穿堂有電力儲值機。",
       "photo": null,

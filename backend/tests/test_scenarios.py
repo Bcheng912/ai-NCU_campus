@@ -1,4 +1,4 @@
-﻿"""MVP 驗收情境測試（企劃書 柒、二）。
+"""MVP 驗收情境測試（企劃書 柒、二）。
 
 預設以離線示範 Agent 執行，不需要 API Key、不花費 token：
     cd backend && python -m pytest -q
@@ -98,6 +98,9 @@ def test_building_code_lookup():
     assert data.find_building("工程二館在哪")["id"] == "engineering_2"
     assert data.find_building("E1-237 辦公室")["id"] == "engineering_2"
     assert data.find_building("工程一館")["id"] == "engineering_1"
+    assert data.find_building("資電學院院辦在哪")["id"] == "engineering_5"  # confirmed on site 2026-11-28
+    assert "back_gate" not in data.building_by_id
+    assert all(b["data_status"] == "verified" for b in data.buildings)
     assert len(data.buildings) >= 20
 
 
@@ -204,7 +207,7 @@ def test_1_admin_service_query(agent):
     assert any(l.building_id == "teaching_research" for l in r.locations)
     sid = next(s for s in r.sources if s.id == "kb_student_id_replacement")
     assert sid.data_status == "verified"
-    assert r.status == "needs_verification" and r.data_notice  # partially verified data is still flagged
+    assert r.status == "ok"  # every cited source and location verified (2026-11-28)
 
 
 @pytest.mark.parametrize("agent", AGENTS)

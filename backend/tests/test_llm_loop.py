@@ -49,7 +49,7 @@ def test_tool_loop_and_structured_response(monkeypatch):
     r, fake = run_with(script, monkeypatch)
     assert r.intent == "task_guide"
     assert [l.building_id for l in r.locations] == ["administration"]  # hallucinated id dropped
-    assert len(r.steps) >= 4 and r.status == "needs_verification"
+    assert len(r.steps) >= 4 and r.status == "ok"  # all cited data verified since 2026-11-28
     assert [t.name for t in r.tool_calls] == ["search_campus_info"]
     # second request must carry the tool_result for t1
     last_user = fake.messages.calls[1]["messages"][-1]

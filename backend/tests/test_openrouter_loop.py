@@ -41,7 +41,7 @@ def test_openrouter_tool_loop(monkeypatch):
     r, sent = run_with(script, monkeypatch)
     assert r.mode == "openrouter" and r.intent == "task_guide"
     assert [l.building_id for l in r.locations] == ["administration"]
-    assert len(r.steps) >= 4 and r.status == "needs_verification"
+    assert len(r.steps) >= 4 and r.status == "ok"  # all cited data verified since 2026-11-28
     second = sent[1]
     assert second[0]["role"] == "system"
     assert second[-2]["tool_calls"][0]["id"] == "c1" and "reasoning_details" in second[-2]

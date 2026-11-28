@@ -105,7 +105,7 @@ def run_mock_agent(req: ChatRequest, mode: str = "mock") -> ChatResponse:
             if c["unmet_requirements"]:
                 detail.append("可能不符合：" + "、".join(c["unmet_requirements"]))
             lines.append(f"{i}. {c['name']}（{c['building_name']}）" + (f" — {'；'.join(detail)}" if detail else ""))
-        lines.append("提醒：空間屬性為示範資料、未經實地確認，也沒有即時空位資訊。")
+        lines.append("提醒：空間屬性已實地確認，但沒有即時空位資訊，現場狀況可能不同。")
         follow = None if reqs else "您比較在意安靜、插座，還是可以討論？"
         return build_response(
             intent="place_recommendation", answer="\n".join(lines), location_ids=[],

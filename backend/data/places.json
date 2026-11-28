@@ -1,12 +1,12 @@
 {
   "_meta": {
-    "description": "情境式空間推薦用資料。attributes 中每個屬性皆為示範值（attribute_status: demo），未經實地確認。AI 不得宣稱這些屬性已獲確認，也沒有即時空位資訊。",
+    "description": "情境式空間推薦用資料。attributes 已於 2026-11-28 由使用者實地確認（attribute_status: verified）；值為 unknown 的屬性仍未確認。沒有即時空位資訊。",
     "schema_version": 1
   },
   "places": [
     {
       "id": "place_library_reading",
-      "name": "總圖書館閱覽區（示範）",
+      "name": "總圖書館閱覽區",
       "building_id": "library",
       "purposes": [
         "讀書",
@@ -15,17 +15,17 @@
       ],
       "attributes": {
         "quiet": true,
-        "outlets": "unknown",
+        "outlets": true,
         "group_discussion": false,
         "food_allowed": false,
         "open_late": false
       },
-      "note": "圖書館閱覽區通常較安靜；總圖學期中平日開到 22:00、週末 19:00（已查證），插座數量尚未確認。",
-      "attribute_status": "demo"
+      "note": "閱覽區安靜；1 樓靠窗座位有插座，獨立研究室也有。總圖學期中平日開到 22:00、週末 19:00。",
+      "attribute_status": "verified"
     },
     {
       "id": "place_library_group_room",
-      "name": "總圖書館討論空間（示範，是否存在待確認）",
+      "name": "總圖書館討論空間",
       "building_id": "library",
       "purposes": [
         "小組討論",
@@ -38,27 +38,8 @@
         "food_allowed": false,
         "open_late": false
       },
-      "note": "是否提供討論室及預約方式尚未確認，請查詢圖書館官方網站。",
-      "attribute_status": "demo"
-    },
-    {
-      "id": "place_teaching_research_lounge",
-      "name": "教學研究綜合大樓公共區域（示範）",
-      "building_id": "teaching_research",
-      "purposes": [
-        "讀書",
-        "休息",
-        "小組討論"
-      ],
-      "attributes": {
-        "quiet": false,
-        "outlets": "unknown",
-        "group_discussion": true,
-        "food_allowed": "unknown",
-        "open_late": "unknown"
-      },
-      "note": "公共座位可能有人流，安靜程度與插座皆未確認。",
-      "attribute_status": "demo"
+      "note": "總圖有討論空間，不可飲食；預約方式請查詢圖書館官網。",
+      "attribute_status": "verified"
     },
     {
       "id": "place_kshu_center",
@@ -70,14 +51,14 @@
         "熬夜讀書"
       ],
       "attributes": {
-        "quiet": "unknown",
-        "outlets": "unknown",
-        "group_discussion": "unknown",
-        "food_allowed": "unknown",
+        "quiet": true,
+        "outlets": true,
+        "group_discussion": false,
+        "food_allowed": false,
         "open_late": true
       },
-      "note": "每日 08:00–23:00，期末考週（12/5–12/26）24 小時開放，須刷卡入館（開放時間已查證；座位與設備未查證）。",
-      "attribute_status": "partial"
+      "note": "安靜、有插座，不可討論、不可飲食。每日 08:00–23:00，期末考週（12/5–12/26）24 小時開放，須刷卡入館。",
+      "attribute_status": "verified"
     }
   ]
 }
