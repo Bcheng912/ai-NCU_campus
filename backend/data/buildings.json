@@ -1,0 +1,2028 @@
+{
+  "_meta": {
+    "description": "掌上中大 2.0 校園建築物資料。上課大樓的名稱與代碼依官方《上課大樓名稱代號對照表》(2026-03)；座標取自 OpenStreetMap。data_status：verified / partial（名稱等已查證、其餘未查證）/ demo。",
+    "campus_center": [
+      24.9683,
+      121.1935
+    ],
+    "schema_version": 1
+  },
+  "buildings": [
+    {
+      "id": "administration",
+      "name": "行政大樓",
+      "aliases": [
+        "行政大樓",
+        "行政中心",
+        "行政樓"
+      ],
+      "lat": 24.9682777,
+      "lng": 121.1950533,
+      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），尚待實地確認",
+      "category": "行政",
+      "description": "校內行政單位所在建築之一。1 樓有總務處事務組（自行車證、車輛通行證、器材借用）、出納組與第一銀行。前方是臺聯大校際專車的校內候車點。教務處已於 111 年起搬到教學研究綜合大樓。",
+      "photo": null,
+      "offices": [
+        {
+          "name": "總務處事務組",
+          "floor": "1F",
+          "services": [
+            "自行車證（分機 57309）",
+            "車輛通行證",
+            "社團器材借用（週一、三、五上午）",
+            "校園交通",
+            "戶外草坪租借",
+            "廢棄物管理"
+          ],
+          "hours": null,
+          "phone": "03-4227151 分機 57311（組長）、57309（自行車證／通行證／器材）",
+          "source": "https://www.oga.ncu.edu.tw/34fba40c/people/aa820ec7"
+        },
+        {
+          "name": "總務處出納組",
+          "floor": "1F",
+          "services": [
+            "場地借用等各項繳費"
+          ],
+          "hours": null,
+          "phone": null,
+          "source": "https://club.adm.ncu.edu.tw/qa"
+        }
+      ],
+      "hours": null,
+      "phone": null,
+      "url": "https://www.ncu.edu.tw/",
+      "faq": [],
+      "data_status": "partial",
+      "verified_at": "2026-11-23",
+      "code": null
+    },
+    {
+      "id": "library",
+      "name": "總圖書館",
+      "aliases": [
+        "總圖書館",
+        "總圖",
+        "圖書館",
+        "中大圖書館"
+      ],
+      "lat": 24.9682585,
+      "lng": 121.1942862,
+      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），尚待實地確認",
+      "category": "學習",
+      "description": "總圖書館：提供館藏借閱、閱覽與自習空間。本學期（115/9/6～12/26）週一至週五 08:00–22:00、週末 10:00–19:00。",
+      "photo": null,
+      "offices": [
+        {
+          "name": "流通服務（借還書）",
+          "floor": "待確認",
+          "services": [
+            "圖書借還：週一至週五 08:30–21:00，週末 10:30–18:00"
+          ],
+          "hours": "週一至週五 08:30–21:00；週末 10:30–18:00",
+          "phone": "03-4227151 分機 57417"
+        }
+      ],
+      "hours": "學期中 週一至週五 08:00–22:00；週六、週日 10:00–19:00（115/9/6～115/12/26）",
+      "phone": "03-4227151 分機 57417（借還書）／57409（參考諮詢）",
+      "url": "https://www.lib.ncu.edu.tw/open/hours_se.php",
+      "faq": [],
+      "data_status": "partial",
+      "verified_at": "2026-11-23",
+      "code": null
+    },
+    {
+      "id": "teaching_research",
+      "name": "教學研究綜合大樓",
+      "aliases": [
+        "教學研究綜合大樓",
+        "教研大樓",
+        "教學研究大樓",
+        "綜合大樓",
+        "國際處",
+        "國際事務處"
+      ],
+      "lat": 24.9683295,
+      "lng": 121.1917082,
+      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），尚待實地確認",
+      "category": "教學",
+      "description": "教學研究綜合大樓（教研大樓）。教務處自 111 年起位於本大樓三、四樓（依教務處搬遷公告），學生證補發等註冊組業務在 3 樓。",
+      "photo": null,
+      "offices": [
+        {
+          "name": "教務處註冊組",
+          "floor": "3F",
+          "services": [
+            "學生證掛失與補換發",
+            "學籍與成績證明",
+            "雙主修、輔系、學分學程申請辦理",
+            "學分學程證書"
+          ],
+          "hours": null,
+          "phone": "03-4227151 分機 57115～57118、57122～57125"
+        },
+        {
+          "name": "國際事務處",
+          "floor": "1F",
+          "services": [
+            "國際學生事務",
+            "出國交換"
+          ],
+          "hours": "週一至週五 09:00–17:00",
+          "phone": "03-4254945（國際學生事務）、03-4254959（國際交流合作）",
+          "source": "https://www.oia.ncu.edu.tw/tw/（官網憑證異常，依搜尋摘要，未直接讀取）"
+        },
+        {
+          "name": "教務處課務組",
+          "floor": "3F",
+          "services": [
+            "選課",
+            "學分學程資訊",
+            "微學程"
+          ],
+          "hours": null,
+          "phone": null,
+          "source": "https://course.ncu.edu.tw/"
+        }
+      ],
+      "hours": null,
+      "phone": null,
+      "url": "https://pdc.adm.ncu.edu.tw/",
+      "faq": [],
+      "data_status": "partial",
+      "verified_at": "2026-11-23",
+      "code": "TR",
+      "name_en": "Teaching & Research Building and Multi-functional Auditorium"
+    },
+    {
+      "id": "zhongzheng",
+      "code": null,
+      "name": "中正圖書館（第二行政中心）",
+      "name_en": "Chung-Cheng Library (2nd Administration Center)",
+      "aliases": [
+        "中正圖書館",
+        "舊圖",
+        "第二行政中心",
+        "學務處",
+        "K書中心"
+      ],
+      "lat": 24.968443,
+      "lng": 121.193568,
+      "coord_note": "座標取自學務處官網內嵌地圖，與 OpenStreetMap「第二行政中心」位置一致",
+      "category": "行政",
+      "description": "俗稱「舊圖」，現為第二行政中心。學務處處本部與職涯發展中心在 2 樓；生活輔導組、課外活動組、衛生保健組、諮商輔導中心在 1 樓。館內也有 K書中心（每日 08:00–23:00，期末考週 24 小時，須刷卡）。",
+      "photo": null,
+      "offices": [
+        {
+          "name": "學務處（處本部）",
+          "floor": "2F",
+          "services": [
+            "學生事務綜合業務",
+            "學生申訴",
+            "性別平等教育"
+          ],
+          "hours": null,
+          "phone": "03-4227151 分機 57200",
+          "source": "https://osa.ncu.edu.tw/about"
+        },
+        {
+          "name": "職涯發展中心",
+          "floor": "2F",
+          "services": [
+            "職涯諮詢",
+            "校園徵才"
+          ],
+          "hours": null,
+          "phone": "03-4267126、03-4226324",
+          "source": "https://careercenter.ncu.edu.tw/"
+        },
+        {
+          "name": "生活輔導組／校安中心",
+          "floor": "1F（北門）",
+          "services": [
+            "校園安全",
+            "遺失物招領",
+            "外宿資訊",
+            "生活輔導"
+          ],
+          "hours": null,
+          "phone": "分機 57220–57224；校安中心 57212",
+          "source": "https://military.ncu.edu.tw/location.php"
+        },
+        {
+          "name": "課外活動組",
+          "floor": "1F",
+          "services": [
+            "社團輔導",
+            "活動場地借用"
+          ],
+          "hours": null,
+          "phone": "分機 57231–57234",
+          "source": "https://club.adm.ncu.edu.tw/qa"
+        },
+        {
+          "name": "衛生保健組",
+          "floor": "1F",
+          "services": [
+            "健康服務",
+            "校園衛生"
+          ],
+          "hours": null,
+          "phone": "03-4227151 分機 57270、03-2804814",
+          "source": "https://health.ncu.edu.tw/zh"
+        },
+        {
+          "name": "諮商輔導中心",
+          "floor": "1F",
+          "services": [
+            "心理諮商",
+            "資源教室"
+          ],
+          "hours": "週一至週五 09:00–17:00",
+          "phone": "行政 57261、57262；晤談 57263、57264；社工師 57265",
+          "source": "https://love.adm.ncu.edu.tw/NCU_counsel/"
+        },
+        {
+          "name": "K書中心",
+          "floor": "待確認",
+          "services": [
+            "自習"
+          ],
+          "hours": "每日 08:00–23:00；期末考週（12/5–12/26）24 小時",
+          "phone": null,
+          "source": "https://www.lib.ncu.edu.tw/open/hours_se.php"
+        }
+      ],
+      "hours": null,
+      "phone": "03-4227151 分機 57200（學務處）",
+      "url": "https://osa.ncu.edu.tw/",
+      "faq": [],
+      "data_status": "verified",
+      "verified_at": "2026-11-23"
+    },
+    {
+      "id": "auditorium",
+      "name": "大禮堂",
+      "aliases": [
+        "大禮堂",
+        "禮堂"
+      ],
+      "lat": 24.9682972,
+      "lng": 121.1923619,
+      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），尚待實地確認",
+      "category": "活動",
+      "description": "大禮堂與教學研究綜合大樓同屬官方代號 TR（教學研究綜合大樓暨大禮堂）。開放與借用方式尚未查證。",
+      "photo": null,
+      "offices": [],
+      "hours": null,
+      "phone": null,
+      "url": "https://www.ncu.edu.tw/",
+      "faq": [],
+      "data_status": "partial",
+      "verified_at": "2026-11-23",
+      "code": "TR",
+      "name_en": "Multi-functional Auditorium"
+    },
+    {
+      "id": "liberal_arts_1",
+      "code": "A",
+      "name": "文學一館",
+      "name_en": "Liberal Arts Building #1",
+      "aliases": [
+        "文學一館",
+        "文一"
+      ],
+      "lat": 24.9693624,
+      "lng": 121.1945571,
+      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），尚待實地確認",
+      "category": "教學",
+      "description": "上課大樓代碼 A（Liberal Arts Building #1）。其他內部配置尚未查證。",
+      "photo": null,
+      "offices": [],
+      "hours": null,
+      "phone": null,
+      "url": "https://course.ncu.edu.tw/static/file/14/1014/img/371/building.pdf",
+      "faq": [],
+      "data_status": "partial",
+      "verified_at": "2026-11-23"
+    },
+    {
+      "id": "liberal_arts_2",
+      "code": "C2",
+      "name": "文學二館",
+      "name_en": "Liberal Arts Building #2",
+      "aliases": [
+        "文學二館",
+        "文二"
+      ],
+      "lat": 24.9688741,
+      "lng": 121.1945477,
+      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），尚待實地確認",
+      "category": "教學",
+      "description": "上課大樓代碼 C2（Liberal Arts Building #2）。其他內部配置尚未查證。",
+      "photo": null,
+      "offices": [],
+      "hours": null,
+      "phone": null,
+      "url": "https://course.ncu.edu.tw/static/file/14/1014/img/371/building.pdf",
+      "faq": [],
+      "data_status": "partial",
+      "verified_at": "2026-11-23"
+    },
+    {
+      "id": "engineering_1",
+      "code": "E",
+      "name": "工程一館",
+      "name_en": "Engineering Building #1",
+      "aliases": [
+        "工程一館",
+        "工一"
+      ],
+      "lat": 24.9674217,
+      "lng": 121.1926782,
+      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），尚待實地確認",
+      "category": "教學",
+      "description": "上課大樓代碼 E（Engineering Building #1）。其他內部配置尚未查證。",
+      "photo": null,
+      "offices": [],
+      "hours": null,
+      "phone": null,
+      "url": "https://course.ncu.edu.tw/static/file/14/1014/img/371/building.pdf",
+      "faq": [],
+      "data_status": "partial",
+      "verified_at": "2026-11-23"
+    },
+    {
+      "id": "mechanical",
+      "code": "E2",
+      "name": "機械館",
+      "name_en": "Mechanical Engineering Building",
+      "aliases": [
+        "機械館",
+        "工程三館",
+        "工三"
+      ],
+      "lat": 24.9679444,
+      "lng": 121.1885372,
+      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），尚待實地確認",
+      "category": "教學",
+      "description": "上課大樓代碼 E2（Mechanical Engineering Building）。其他內部配置尚未查證。",
+      "photo": null,
+      "offices": [],
+      "hours": null,
+      "phone": null,
+      "url": "https://course.ncu.edu.tw/static/file/14/1014/img/371/building.pdf",
+      "faq": [],
+      "data_status": "partial",
+      "verified_at": "2026-11-23"
+    },
+    {
+      "id": "civil_lab",
+      "code": "E5",
+      "name": "大型力學實驗室",
+      "name_en": "Experiment Center of Civil Engineering",
+      "aliases": [
+        "大型力學實驗室"
+      ],
+      "lat": 24.9687745,
+      "lng": 121.188519,
+      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），尚待實地確認",
+      "category": "研究",
+      "description": "上課大樓代碼 E5（Experiment Center of Civil Engineering）。其他內部配置尚未查證。",
+      "photo": null,
+      "offices": [],
+      "hours": null,
+      "phone": null,
+      "url": "https://course.ncu.edu.tw/static/file/14/1014/img/371/building.pdf",
+      "faq": [],
+      "data_status": "partial",
+      "verified_at": "2026-11-23"
+    },
+    {
+      "id": "engineering_5",
+      "code": "E6",
+      "name": "工程五館大樓",
+      "name_en": "Engineering Building #5",
+      "aliases": [
+        "工程五館大樓",
+        "工程五館",
+        "工五"
+      ],
+      "lat": 24.9669988,
+      "lng": 121.1873001,
+      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），尚待實地確認",
+      "category": "教學",
+      "description": "上課大樓代碼 E6（Engineering Building #5）。官方代號表註明為工學院辦公室所在。其他內部配置尚未查證。",
+      "photo": null,
+      "offices": [
+        {
+          "name": "工學院辦公室",
+          "floor": "待確認",
+          "services": [],
+          "hours": null,
+          "phone": null
+        }
+      ],
+      "hours": null,
+      "phone": null,
+      "url": "https://course.ncu.edu.tw/static/file/14/1014/img/371/building.pdf",
+      "faq": [],
+      "data_status": "partial",
+      "verified_at": "2026-11-23"
+    },
+    {
+      "id": "science_classroom",
+      "code": "H2",
+      "name": "理學院教學館",
+      "name_en": "Classroom Building for College of Science",
+      "aliases": [
+        "理學院教學館",
+        "普化實驗大樓"
+      ],
+      "lat": 24.9714218,
+      "lng": 121.1922425,
+      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），尚待實地確認",
+      "category": "教學",
+      "description": "上課大樓代碼 H2（Classroom Building for College of Science）。其他內部配置尚未查證。",
+      "photo": null,
+      "offices": [],
+      "hours": null,
+      "phone": null,
+      "url": "https://course.ncu.edu.tw/static/file/14/1014/img/371/building.pdf",
+      "faq": [],
+      "data_status": "partial",
+      "verified_at": "2026-11-23"
+    },
+    {
+      "id": "hakka",
+      "code": "HK",
+      "name": "客家學院大樓",
+      "name_en": "College of Hakka Studies Building",
+      "aliases": [
+        "客家學院大樓",
+        "客家學院"
+      ],
+      "lat": 24.9709302,
+      "lng": 121.1904257,
+      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），尚待實地確認",
+      "category": "教學",
+      "description": "上課大樓代碼 HK（College of Hakka Studies Building）。官方代號表註明為客家學院辦公室所在。其他內部配置尚未查證。",
+      "photo": null,
+      "offices": [
+        {
+          "name": "客家學院辦公室",
+          "floor": "待確認",
+          "services": [],
+          "hours": null,
+          "phone": null
+        }
+      ],
+      "hours": null,
+      "phone": null,
+      "url": "https://course.ncu.edu.tw/static/file/14/1014/img/371/building.pdf",
+      "faq": [],
+      "data_status": "partial",
+      "verified_at": "2026-11-23"
+    },
+    {
+      "id": "zhixi",
+      "code": "I",
+      "name": "志希館",
+      "name_en": "Zhi-Xi Building",
+      "aliases": [
+        "志希館",
+        "電算中心",
+        "計算機中心",
+        "計中"
+      ],
+      "lat": 24.9702273,
+      "lng": 121.193658,
+      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），尚待實地確認",
+      "category": "教學",
+      "description": "上課大樓代碼 I（Zhi-Xi Building），管理學院辦公室所在。1 樓有電子計算機中心 Service Desk 與終端機室。",
+      "photo": null,
+      "offices": [
+        {
+          "name": "管理學院辦公室",
+          "floor": "待確認",
+          "services": [],
+          "hours": null,
+          "phone": null
+        },
+        {
+          "name": "電子計算機中心 Service Desk",
+          "floor": "1F",
+          "services": [
+            "帳號與網路問題",
+            "宿網問題"
+          ],
+          "hours": "週一至週五 08:00–17:00",
+          "phone": "03-4227151 分機 57555、57566",
+          "source": "https://www.cc.ncu.edu.tw/p/412-1033-146.php"
+        },
+        {
+          "name": "電算中心終端機室",
+          "floor": "1F",
+          "services": [
+            "電腦使用"
+          ],
+          "hours": "學期間週一至週五 08:00–22:00；寒暑假 08:00–17:00",
+          "phone": null,
+          "source": "https://www.cc.ncu.edu.tw/p/412-1033-146.php"
+        },
+        {
+          "name": "小木屋鬆餅（志希館前）",
+          "floor": "戶外",
+          "services": [
+            "鬆餅、茶飲"
+          ],
+          "hours": "週一至週五 09:30–18:30；週末 09:00–18:30（寒暑假另行公告）",
+          "phone": "03-4265215、分機 57384",
+          "source": "https://www.ncu.edu.tw/p/412-1000-116.php?Lang=zh-tw"
+        }
+      ],
+      "hours": null,
+      "phone": null,
+      "url": "https://course.ncu.edu.tw/static/file/14/1014/img/371/building.pdf",
+      "faq": [],
+      "data_status": "partial",
+      "verified_at": "2026-11-23"
+    },
+    {
+      "id": "management_2",
+      "code": "I1",
+      "name": "管理二館",
+      "name_en": "Management Building #2",
+      "aliases": [
+        "管理二館",
+        "管理學院二館",
+        "管二"
+      ],
+      "lat": 24.9707253,
+      "lng": 121.1936117,
+      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），尚待實地確認",
+      "category": "教學",
+      "description": "上課大樓代碼 I1（Management Building #2）。其他內部配置尚未查證。",
+      "photo": null,
+      "offices": [],
+      "hours": null,
+      "phone": null,
+      "url": "https://course.ncu.edu.tw/static/file/14/1014/img/371/building.pdf",
+      "faq": [],
+      "data_status": "partial",
+      "verified_at": "2026-11-23"
+    },
+    {
+      "id": "optoelectronics",
+      "code": "IL",
+      "name": "國鼎光電大樓",
+      "name_en": "Kwoh-Ting Optoelectronics Building",
+      "aliases": [
+        "國鼎光電大樓",
+        "光電大樓"
+      ],
+      "lat": 24.9702699,
+      "lng": 121.1903721,
+      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），尚待實地確認",
+      "category": "教學",
+      "description": "上課大樓代碼 IL（Kwoh-Ting Optoelectronics Building）。其他內部配置尚未查證。",
+      "photo": null,
+      "offices": [],
+      "hours": null,
+      "phone": null,
+      "url": "https://course.ncu.edu.tw/static/file/14/1014/img/371/building.pdf",
+      "faq": [],
+      "data_status": "partial",
+      "verified_at": "2026-11-23"
+    },
+    {
+      "id": "kwoh_ting_library",
+      "code": "L3",
+      "name": "國鼎圖書資料館",
+      "name_en": "Kwoh-Ting Library and Archives",
+      "aliases": [
+        "國鼎圖書資料館",
+        "國鼎分館",
+        "國鼎圖書館"
+      ],
+      "lat": 24.9700564,
+      "lng": 121.1944473,
+      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），尚待實地確認",
+      "category": "學習",
+      "description": "上課大樓代碼 L3（Kwoh-Ting Library and Archives）。圖書館分館，學期中週一至週五 10:00–15:00 開放，週末不開放（依圖書館官網，115/9/6～12/26）。其他內部配置尚未查證。",
+      "photo": null,
+      "offices": [
+        {
+          "name": "台聯大系統辦公室",
+          "floor": "2F",
+          "services": [
+            "臺聯大校際專車"
+          ],
+          "hours": null,
+          "phone": "03-4227151 分機 34757",
+          "source": "https://www.oga.ncu.edu.tw/34fba40c/questions/cf63c09c"
+        }
+      ],
+      "hours": "學期中 週一至週五 10:00–15:00",
+      "phone": null,
+      "url": "https://www.lib.ncu.edu.tw/open/hours_se.php",
+      "faq": [],
+      "data_status": "partial",
+      "verified_at": "2026-11-23"
+    },
+    {
+      "id": "grand_lecture_hall",
+      "code": "LH",
+      "name": "大講堂",
+      "name_en": "Grand Lecture Hall",
+      "aliases": [
+        "大講堂"
+      ],
+      "lat": 24.9672014,
+      "lng": 121.1959266,
+      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），尚待實地確認",
+      "category": "教學",
+      "description": "上課大樓代碼 LH（Grand Lecture Hall）。其他內部配置尚未查證。",
+      "photo": null,
+      "offices": [],
+      "hours": null,
+      "phone": null,
+      "url": "https://course.ncu.edu.tw/static/file/14/1014/img/371/building.pdf",
+      "faq": [],
+      "data_status": "partial",
+      "verified_at": "2026-11-23"
+    },
+    {
+      "id": "humanities",
+      "code": "LS",
+      "name": "人文社會科學大樓",
+      "name_en": "Humanities & Social Sciences Building",
+      "aliases": [
+        "人文社會科學大樓",
+        "人社大樓",
+        "路易莎"
+      ],
+      "lat": 24.9693271,
+      "lng": 121.1951918,
+      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），尚待實地確認",
+      "category": "教學",
+      "description": "上課大樓代碼 LS（Humanities & Social Sciences Building）。官方代號表註明為文學院辦公室所在。其他內部配置尚未查證。",
+      "photo": null,
+      "offices": [
+        {
+          "name": "文學院辦公室",
+          "floor": "待確認",
+          "services": [],
+          "hours": null,
+          "phone": null
+        },
+        {
+          "name": "路易莎咖啡",
+          "floor": "1F",
+          "services": [
+            "咖啡、輕食、蛋糕"
+          ],
+          "hours": "週一至週五 08:00–17:30（寒暑假另行公告）",
+          "phone": "03-2807613",
+          "source": "https://www.ncu.edu.tw/p/412-1000-116.php?Lang=zh-tw"
+        }
+      ],
+      "hours": null,
+      "phone": null,
+      "url": "https://course.ncu.edu.tw/static/file/14/1014/img/371/building.pdf",
+      "faq": [],
+      "data_status": "partial",
+      "verified_at": "2026-11-23"
+    },
+    {
+      "id": "hongjing",
+      "code": "M",
+      "name": "鴻經館",
+      "name_en": "Hong-Jing Building",
+      "aliases": [
+        "鴻經館"
+      ],
+      "lat": 24.9708487,
+      "lng": 121.1926944,
+      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），尚待實地確認",
+      "category": "教學",
+      "description": "上課大樓代碼 M（Hong-Jing Building）。其他內部配置尚未查證。",
+      "photo": null,
+      "offices": [],
+      "hours": null,
+      "phone": null,
+      "url": "https://course.ncu.edu.tw/static/file/14/1014/img/371/building.pdf",
+      "faq": [],
+      "data_status": "partial",
+      "verified_at": "2026-11-23"
+    },
+    {
+      "id": "general_education",
+      "code": "O",
+      "name": "綜教館",
+      "name_en": "General Education Building (Language Center)",
+      "aliases": [
+        "綜教館",
+        "語言中心",
+        "綜合教學館"
+      ],
+      "lat": 24.9702864,
+      "lng": 121.1928793,
+      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），尚待實地確認",
+      "category": "教學",
+      "description": "上課大樓代碼 O（General Education Building (Language Center)）。官方代號表註明為語言中心所在。其他內部配置尚未查證。",
+      "photo": null,
+      "offices": [
+        {
+          "name": "語言中心",
+          "floor": "待確認",
+          "services": [],
+          "hours": null,
+          "phone": null
+        }
+      ],
+      "hours": null,
+      "phone": null,
+      "url": "https://course.ncu.edu.tw/static/file/14/1014/img/371/building.pdf",
+      "faq": [],
+      "data_status": "partial",
+      "verified_at": "2026-11-23"
+    },
+    {
+      "id": "space_remote_sensing",
+      "code": "R2",
+      "name": "太空及遙測研究中心",
+      "name_en": "Center for Space & Remote Sensing Research",
+      "aliases": [
+        "太空及遙測研究中心",
+        "太遙中心"
+      ],
+      "lat": 24.9678399,
+      "lng": 121.187321,
+      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），尚待實地確認",
+      "category": "研究",
+      "description": "上課大樓代碼 R2（Center for Space & Remote Sensing Research）。其他內部配置尚未查證。",
+      "photo": null,
+      "offices": [],
+      "hours": null,
+      "phone": null,
+      "url": "https://course.ncu.edu.tw/static/file/14/1014/img/371/building.pdf",
+      "faq": [],
+      "data_status": "partial",
+      "verified_at": "2026-11-23"
+    },
+    {
+      "id": "science_2",
+      "code": "S1",
+      "name": "科學二館",
+      "name_en": "Science Building #2",
+      "aliases": [
+        "科學二館",
+        "科二",
+        "理學院大樓"
+      ],
+      "lat": 24.9699801,
+      "lng": 121.192245,
+      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），尚待實地確認",
+      "category": "教學",
+      "description": "上課大樓代碼 S1（Science Building #2）。官方代號表註明為理學院辦公室所在。其他內部配置尚未查證。",
+      "photo": null,
+      "offices": [
+        {
+          "name": "理學院辦公室",
+          "floor": "待確認",
+          "services": [],
+          "hours": null,
+          "phone": null
+        }
+      ],
+      "hours": null,
+      "phone": null,
+      "url": "https://course.ncu.edu.tw/static/file/14/1014/img/371/building.pdf",
+      "faq": [],
+      "data_status": "partial",
+      "verified_at": "2026-11-23"
+    },
+    {
+      "id": "science_3",
+      "code": "S2",
+      "name": "科學三館",
+      "name_en": "Science Building #3",
+      "aliases": [
+        "科學三館",
+        "科三",
+        "科三館"
+      ],
+      "lat": 24.9707236,
+      "lng": 121.1921368,
+      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），尚待實地確認",
+      "category": "教學",
+      "description": "上課大樓代碼 S2（Science Building #3）。其他內部配置尚未查證。",
+      "photo": null,
+      "offices": [],
+      "hours": null,
+      "phone": null,
+      "url": "https://course.ncu.edu.tw/static/file/14/1014/img/371/building.pdf",
+      "faq": [],
+      "data_status": "partial",
+      "verified_at": "2026-11-23"
+    },
+    {
+      "id": "chien_shiung",
+      "code": "S4",
+      "name": "健雄館",
+      "name_en": "Chien-Shiung Building (Science Building #4)",
+      "aliases": [
+        "健雄館",
+        "科學四館",
+        "科四"
+      ],
+      "lat": 24.9712894,
+      "lng": 121.1918149,
+      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），尚待實地確認",
+      "category": "教學",
+      "description": "上課大樓代碼 S4（Chien-Shiung Building (Science Building #4)）。其他內部配置尚未查證。",
+      "photo": null,
+      "offices": [],
+      "hours": null,
+      "phone": null,
+      "url": "https://course.ncu.edu.tw/static/file/14/1014/img/371/building.pdf",
+      "faq": [],
+      "data_status": "partial",
+      "verified_at": "2026-11-23"
+    },
+    {
+      "id": "science_5",
+      "code": "S5",
+      "name": "科學五館",
+      "name_en": "Science Building #5",
+      "aliases": [
+        "科學五館",
+        "科五",
+        "科五館"
+      ],
+      "lat": 24.9713946,
+      "lng": 121.1926077,
+      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），尚待實地確認",
+      "category": "教學",
+      "description": "上課大樓代碼 S5（Science Building #5）。其他內部配置尚未查證。",
+      "photo": null,
+      "offices": [],
+      "hours": null,
+      "phone": null,
+      "url": "https://course.ncu.edu.tw/static/file/14/1014/img/371/building.pdf",
+      "faq": [],
+      "data_status": "partial",
+      "verified_at": "2026-11-23"
+    },
+    {
+      "id": "yireng_hall",
+      "code": "YH",
+      "name": "依仁堂",
+      "name_en": "Yi-Reng Hall (Office of Physical Education)",
+      "aliases": [
+        "依仁堂",
+        "體育館"
+      ],
+      "lat": 24.9683424,
+      "lng": 121.1907771,
+      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），尚待實地確認",
+      "category": "運動",
+      "description": "上課大樓代碼 YH（Yi-Reng Hall），體育室所在的體育館。室內籃球場、排球場在非上課時段開放付費使用（平日 17:00–21:00、週末 08:00–21:00）。 前方是中研院區間車與 132、133 公車的校內站點。",
+      "photo": null,
+      "offices": [
+        {
+          "name": "體育室",
+          "floor": "待確認",
+          "services": [
+            "場館管理",
+            "雙月票辦理（上班時間）"
+          ],
+          "hours": "週一至週五 08:30–11:30、13:00–16:30（雙月票）",
+          "phone": "03-4227151 分機 57251"
+        },
+        {
+          "name": "依仁堂籃球場",
+          "floor": "室內",
+          "services": [
+            "籃球"
+          ],
+          "hours": "週一至週五 17:00–21:00；週末 08:00–21:00",
+          "phone": null,
+          "source": "https://pe.ncu.edu.tw/about/29.html"
+        },
+        {
+          "name": "依仁堂排球場",
+          "floor": "室內",
+          "services": [
+            "排球"
+          ],
+          "hours": "週一至週五 17:00–21:00；週末 08:00–21:00",
+          "phone": null,
+          "source": "https://pe.ncu.edu.tw/about/29.html"
+        }
+      ],
+      "hours": null,
+      "phone": "03-4227151 分機 57251（體育室）",
+      "url": "https://pe.ncu.edu.tw/about/29.html",
+      "faq": [],
+      "data_status": "partial",
+      "verified_at": "2026-11-23"
+    },
+    {
+      "id": "songyuan",
+      "code": null,
+      "name": "松苑餐廳",
+      "name_en": null,
+      "aliases": [
+        "松苑餐廳",
+        "松苑"
+      ],
+      "lat": 24.9670778,
+      "lng": 121.1906948,
+      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），尚待實地確認",
+      "category": "生活",
+      "description": "松苑餐廳目前整修中，原有店家將全部撤換，重新開幕時間與新店家請見學校資產組公告。",
+      "photo": null,
+      "offices": [],
+      "hours": "整修中",
+      "phone": null,
+      "url": "https://www.ncu.edu.tw/p/412-1000-116.php?Lang=zh-tw",
+      "faq": [],
+      "data_status": "verified",
+      "verified_at": "2026-11-23"
+    },
+    {
+      "id": "sports_center",
+      "code": null,
+      "name": "中大國民運動中心",
+      "name_en": "NCU Sports Center",
+      "aliases": [
+        "中大國民運動中心",
+        "國民運動中心",
+        "運動中心",
+        "健身房",
+        "重訓室",
+        "SPA",
+        "桌球"
+      ],
+      "lat": 24.969721,
+      "lng": 121.189849,
+      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），尚待實地確認",
+      "category": "運動",
+      "description": "1 樓服務中心每日 09:00–21:00。設有重量訓練室（09:00–20:50）、桌球室（10 面球桌，09:00–20:50，可線上預約）、SPA 水療區（13:00–16:30、17:00–20:30）。校內教職員生另有收費標準，雙月票請於上班時間到體育室辦理。",
+      "photo": null,
+      "offices": [
+        {
+          "name": "服務中心",
+          "floor": "1F",
+          "services": [
+            "購票",
+            "置物櫃（需押證件）"
+          ],
+          "hours": "每日 09:00–21:00",
+          "phone": "分機 57481",
+          "source": "https://pe.ncu.edu.tw/about/63.html"
+        },
+        {
+          "name": "重量訓練室",
+          "floor": "待確認",
+          "services": [
+            "有氧與重量訓練器材"
+          ],
+          "hours": "每日 09:00–20:50",
+          "phone": null,
+          "source": "https://pe.ncu.edu.tw/about/29.html"
+        },
+        {
+          "name": "桌球室",
+          "floor": "1F",
+          "services": [
+            "10 面比賽級球桌"
+          ],
+          "hours": "每日 09:00–20:50",
+          "phone": null,
+          "source": "https://pe.ncu.edu.tw/about/29.html"
+        },
+        {
+          "name": "SPA 水療區",
+          "floor": "待確認",
+          "services": [
+            "冷熱池、蒸氣室、烤箱"
+          ],
+          "hours": "每日 13:00–16:30、17:00–20:30",
+          "phone": null,
+          "source": "https://pe.ncu.edu.tw/about/29.html"
+        }
+      ],
+      "hours": "每日 09:00–21:00（服務中心）",
+      "phone": "03-4227151 分機 57481",
+      "url": "https://pe.ncu.edu.tw/about/63.html",
+      "faq": [],
+      "data_status": "verified",
+      "verified_at": "2026-11-23"
+    },
+    {
+      "id": "ncu_hotel",
+      "code": null,
+      "name": "中大會館",
+      "name_en": "NCU Guest House",
+      "aliases": [
+        "中大會館",
+        "會館"
+      ],
+      "lat": 24.9708064,
+      "lng": 121.1949658,
+      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），尚待實地確認",
+      "category": "宿舍",
+      "description": "北區性別友善宿舍（研究所／大學部）。114 學年上學期：1 人寢 32,500 元、2 人寢 22,500 元；下學期：1 人寢 43,875 元、2 人寢 30,375 元。會客場所 1F 大門交誼廳。5 樓為師長及訪客住宿（由住宿組安排）。旁邊有統一超商中大NCU店（每日 07:00–隔日 01:00）。",
+      "photo": null,
+      "offices": [
+        {
+          "name": "統一超商 中大NCU店（中大會館旁）",
+          "floor": "戶外／旁邊",
+          "services": [
+            "便利商店"
+          ],
+          "hours": "每日 07:00–隔日 01:00（寒暑假另行公告）",
+          "phone": "03-4228224",
+          "source": "https://www.ncu.edu.tw/p/412-1000-116.php?Lang=zh-tw"
+        }
+      ],
+      "hours": null,
+      "phone": null,
+      "url": "https://shsd.ncu.edu.tw/Dormitory",
+      "faq": [],
+      "data_status": "verified",
+      "verified_at": "2026-11-23"
+    },
+    {
+      "id": "intl_dorm",
+      "code": null,
+      "name": "國際學舍",
+      "name_en": "International Student Dormitory",
+      "aliases": [
+        "國際學舍",
+        "國際學生宿舍",
+        "住宿服務組",
+        "住服組",
+        "宿服組"
+      ],
+      "lat": 24.9661569,
+      "lng": 121.1944424,
+      "coord_note": "座標取自 OpenStreetMap「國際學生宿舍」，尚待實地確認；住宿組官網描述位置在地球科學院大門對面",
+      "category": "宿舍",
+      "description": "東區女宿，大學部學期住宿費 15,000 元（114 學年），會客場所 1F 交誼廳。住宿服務組行政辦公室在本棟 1 樓（地球科學院大門對面上樓梯）。",
+      "photo": null,
+      "offices": [
+        {
+          "name": "住宿服務組",
+          "floor": "1F",
+          "services": [
+            "宿舍申請與管理",
+            "住宿行政諮詢"
+          ],
+          "hours": null,
+          "phone": "03-4263926",
+          "source": "https://shsd.ncu.edu.tw/Home/About"
+        }
+      ],
+      "hours": null,
+      "phone": "03-4263926（住宿行政諮詢）",
+      "url": "https://shsd.ncu.edu.tw/",
+      "faq": [],
+      "data_status": "verified",
+      "verified_at": "2026-11-23"
+    },
+    {
+      "id": "songguo_dining",
+      "code": null,
+      "name": "松果餐廳（7餐）",
+      "name_en": null,
+      "aliases": [
+        "松果餐廳（7餐）",
+        "松果餐廳",
+        "7餐",
+        "七餐"
+      ],
+      "lat": 24.9656094,
+      "lng": 121.1954196,
+      "coord_note": "座標取自 OpenStreetMap 標記「7餐(松果餐廳)」，尚待實地確認",
+      "category": "生活",
+      "description": "校內營業中的主要餐廳，每日 07:30–21:30（寒暑假另行公告）。店家：沐樂早午餐、Oh莫韓式料理、太春小館、卷卷食、宇崴自助餐、Comebuy（戶外飲料店）、統一超商中大松果店（07:00–隔日 01:00，1 樓有中國信託 ATM）。多數餐飲店週末不營業。",
+      "photo": null,
+      "offices": [
+        {
+          "name": "沐樂早午餐",
+          "floor": "待確認",
+          "services": [
+            "早午餐、義大利麵"
+          ],
+          "hours": "週一至週五 06:30–13:30",
+          "phone": "03-4906302",
+          "source": "https://www.oga.ncu.edu.tw/2e319283/news/daeb8e93"
+        },
+        {
+          "name": "Oh莫韓式料理",
+          "floor": "待確認",
+          "services": [
+            "韓式料理"
+          ],
+          "hours": "週一至週五 11:00–14:00、16:00–19:00",
+          "phone": "0923-972228",
+          "source": "https://www.oga.ncu.edu.tw/2e319283/news/daeb8e93"
+        },
+        {
+          "name": "太春小館",
+          "floor": "待確認",
+          "services": [
+            "飯類、麵食、水餃"
+          ],
+          "hours": "週一至週五 11:00–14:00、16:00–19:00",
+          "phone": "0973-365535",
+          "source": "https://www.oga.ncu.edu.tw/2e319283/news/daeb8e93"
+        },
+        {
+          "name": "卷卷食",
+          "floor": "待確認",
+          "services": [
+            "海苔飯捲、輕食"
+          ],
+          "hours": "週一至週五 11:00–14:00、16:00–19:00",
+          "phone": null,
+          "source": "https://www.oga.ncu.edu.tw/2e319283/news/daeb8e93"
+        },
+        {
+          "name": "宇崴自助餐",
+          "floor": "待確認",
+          "services": [
+            "自助餐、快餐、方便素"
+          ],
+          "hours": "週一至週五 11:00–13:30、17:00–19:00",
+          "phone": "0910-132155",
+          "source": "https://www.oga.ncu.edu.tw/2e319283/news/daeb8e93"
+        },
+        {
+          "name": "Comebuy（戶外飲料店）",
+          "floor": "戶外",
+          "services": [
+            "飲料"
+          ],
+          "hours": "週一至週五 11:00–19:00",
+          "phone": "0975-778665",
+          "source": "https://www.oga.ncu.edu.tw/2e319283/news/daeb8e93"
+        },
+        {
+          "name": "統一超商 中大松果店",
+          "floor": "1F",
+          "services": [
+            "便利商店",
+            "中國信託 ATM"
+          ],
+          "hours": "每日 07:00–隔日 01:00（寒暑假另行公告）",
+          "phone": "03-4906302",
+          "source": "https://www.ncu.edu.tw/p/412-1000-116.php?Lang=zh-tw"
+        }
+      ],
+      "hours": "每日 07:30–21:30（寒暑假另行公告）",
+      "phone": null,
+      "url": "https://www.ncu.edu.tw/p/412-1000-116.php?Lang=zh-tw",
+      "faq": [],
+      "data_status": "verified",
+      "verified_at": "2026-11-23"
+    },
+    {
+      "id": "dorm9",
+      "code": null,
+      "name": "男九舍／九舍餐廳",
+      "name_en": null,
+      "aliases": [
+        "男九舍／九舍餐廳",
+        "九舍餐廳",
+        "第九餐廳",
+        "九餐",
+        "9餐",
+        "男九舍",
+        "九舍",
+        "男9A舍",
+        "男9B舍",
+        "9A舍",
+        "9B舍"
+      ],
+      "lat": 24.9704778,
+      "lng": 121.195653,
+      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），尚待實地確認",
+      "category": "宿舍",
+      "description": "北區宿舍男9A舍、男9B舍（男宿），學期住宿費 9,660 元（114 學年），會客場所為各棟 1F 大門交誼廳（07:00–23:00）。地下樓層的九舍餐廳目前整修中，店家將全部撤換。",
+      "photo": null,
+      "offices": [],
+      "hours": "九舍餐廳整修中",
+      "phone": null,
+      "url": "https://www.ncu.edu.tw/p/412-1000-116.php?Lang=zh-tw",
+      "faq": [],
+      "data_status": "verified",
+      "verified_at": "2026-11-23"
+    },
+    {
+      "id": "dorm14",
+      "code": null,
+      "name": "女十四舍",
+      "name_en": null,
+      "aliases": [
+        "女十四舍",
+        "女十四舍",
+        "女14舍",
+        "14舍",
+        "十四舍",
+        "中大郵局",
+        "郵局"
+      ],
+      "lat": 24.9655148,
+      "lng": 121.1943499,
+      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），尚待實地確認",
+      "category": "宿舍",
+      "description": "東區女宿。依住宿組 115/11 公告，女14舍進行全棟床組暨浴廁整修，施工期間全棟淨空停用（預計 115 年 11 月至 116 年 8 月），1 樓交誼廳與電力儲值機停用，東區傳達室已暫遷至男11舍 1 樓讀書室。校網〈餐廳與商店〉仍列出本棟 1 樓郵局與 B1 十四舍商場；整修期間是否照常營業請以現場公告為準。114 學年收費：大學部 10,550 元／學期、1 人寢上學期 32,500 元。",
+      "photo": null,
+      "offices": [
+        {
+          "name": "中央大學郵局（桃園53支）",
+          "floor": "1F",
+          "services": [
+            "儲匯、郵政、ATM"
+          ],
+          "hours": "週一至週五 08:30–17:00",
+          "phone": "03-4902528、分機 57395",
+          "source": "https://www.ncu.edu.tw/p/412-1000-116.php?Lang=zh-tw"
+        },
+        {
+          "name": "蛋餅酥酥",
+          "floor": "B1",
+          "services": [
+            "早午餐"
+          ],
+          "hours": "週一至週五 07:30–13:30；週末 08:00–12:30",
+          "phone": null,
+          "source": "https://www.oga.ncu.edu.tw/2e319283/news/daeb8e93"
+        },
+        {
+          "name": "直火盒子",
+          "floor": "B1",
+          "services": [
+            "健康餐盒"
+          ],
+          "hours": "週一至週五 11:00–14:00、16:30–19:00",
+          "phone": "0978-826737",
+          "source": "https://www.oga.ncu.edu.tw/2e319283/news/daeb8e93"
+        },
+        {
+          "name": "統一超商 中大智能店（無人店）",
+          "floor": "B1",
+          "services": [
+            "便利商店"
+          ],
+          "hours": "24 小時營業",
+          "phone": "03-4906302",
+          "source": "https://www.ncu.edu.tw/p/412-1000-116.php?Lang=zh-tw"
+        },
+        {
+          "name": "龍誠快速影印",
+          "floor": "B1",
+          "services": [
+            "影印、輸出"
+          ],
+          "hours": "週一至週四 08:30–18:00；週五 08:30–17:00（寒暑假另行公告）",
+          "phone": "03-2806017",
+          "source": "https://www.ncu.edu.tw/p/412-1000-116.php?Lang=zh-tw"
+        },
+        {
+          "name": "五八一生活館",
+          "floor": "B1",
+          "services": [
+            "生活百貨"
+          ],
+          "hours": "每日 11:00–20:00（寒暑假另行公告）",
+          "phone": "03-4205427",
+          "source": "https://www.ncu.edu.tw/p/412-1000-116.php?Lang=zh-tw"
+        },
+        {
+          "name": "路加科技（OLOO 共享滑板車）",
+          "floor": "B1",
+          "services": [
+            "共享滑板車"
+          ],
+          "hours": "每日 10:30–16:30",
+          "phone": "03-5165776",
+          "source": "https://www.oga.ncu.edu.tw/2e319283/news/daeb8e93"
+        }
+      ],
+      "hours": "十四舍商場 每日 07:30–21:30（寒暑假另行公告）",
+      "phone": null,
+      "url": "https://www.ncu.edu.tw/p/412-1000-116.php?Lang=zh-tw",
+      "faq": [],
+      "data_status": "verified",
+      "verified_at": "2026-11-23"
+    },
+    {
+      "id": "dorm11",
+      "code": null,
+      "name": "男十一舍",
+      "name_en": null,
+      "aliases": [
+        "男十一舍",
+        "11舍",
+        "十一舍",
+        "敦煌書局",
+        "書局",
+        "中大書坊",
+        "Apple",
+        "東區傳達室"
+      ],
+      "lat": 24.9656697,
+      "lng": 121.1949258,
+      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），尚待實地確認",
+      "category": "宿舍",
+      "description": "東區宿舍，115 學年為女宿，學期住宿費 7,660 元（114 學年），會客場所為 1F 正門處門廳。115/11/10 起東區傳達室暫遷至本棟 1 樓讀書室。地下一樓有敦煌書局、Apple 授權店、眼鏡部、髮廊；洗衣部在旁邊。",
+      "photo": null,
+      "offices": [
+        {
+          "name": "東區傳達室（115/11/10 起暫遷此處）",
+          "floor": "1F 讀書室",
+          "services": [
+            "宿舍門禁與安全",
+            "女14舍、國際學舍、男11舍、男5舍"
+          ],
+          "hours": "24 小時專線",
+          "phone": "0919-019864（分機 57291）",
+          "source": "https://shsd.ncu.edu.tw/News/Detail/8143"
+        },
+        {
+          "name": "敦煌書局中央營業所（中大書坊）",
+          "floor": "B1",
+          "services": [
+            "中外文圖書、文具禮品、電腦周邊、中大紀念品（持證件有折扣）"
+          ],
+          "hours": "週一至週五 09:00–18:00（寒暑假另行公告）",
+          "phone": "03-4201339、分機 57393",
+          "source": "https://www.ncu.edu.tw/p/412-1000-116.php?Lang=zh-tw"
+        },
+        {
+          "name": "Straight A Apple 授權校園店",
+          "floor": "B1（敦煌書局內）",
+          "services": [
+            "電腦、手機、平板與周邊（Apple 教育優惠）"
+          ],
+          "hours": "週一至週五 10:00–18:00（寒暑假另行公告）",
+          "phone": "03-4206829",
+          "source": "https://www.ncu.edu.tw/p/412-1000-116.php?Lang=zh-tw"
+        },
+        {
+          "name": "中大眼鏡部",
+          "floor": "B1",
+          "services": [
+            "驗光、配鏡"
+          ],
+          "hours": "週一至週五 10:00–19:00；週日 11:00–18:00（寒暑假另行公告）",
+          "phone": "03-4278666、分機 57390",
+          "source": "https://www.ncu.edu.tw/p/412-1000-116.php?Lang=zh-tw"
+        },
+        {
+          "name": "印象髮廊",
+          "floor": "B1",
+          "services": [
+            "剪、燙、染髮"
+          ],
+          "hours": "週一、二、四、五、六 10:00–18:00（寒暑假另行公告）",
+          "phone": "03-4203391、分機 57386",
+          "source": "https://www.ncu.edu.tw/p/412-1000-116.php?Lang=zh-tw"
+        },
+        {
+          "name": "中大洗衣部",
+          "floor": "男11舍旁",
+          "services": [
+            "乾洗"
+          ],
+          "hours": "週一至週五 15:30–17:30（寒暑假另行公告）",
+          "phone": "0905-678-366、分機 58154",
+          "source": "https://www.ncu.edu.tw/p/412-1000-116.php?Lang=zh-tw"
+        }
+      ],
+      "hours": null,
+      "phone": null,
+      "url": "https://www.ncu.edu.tw/p/412-1000-116.php?Lang=zh-tw",
+      "faq": [],
+      "data_status": "verified",
+      "verified_at": "2026-11-23"
+    },
+    {
+      "id": "zhidao",
+      "code": null,
+      "name": "志道樓",
+      "name_en": null,
+      "aliases": [
+        "志道樓",
+        "學生活動中心",
+        "活動中心"
+      ],
+      "lat": 24.9656431,
+      "lng": 121.1938321,
+      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），尚待實地確認",
+      "category": "活動",
+      "description": "學生活動中心（校內垃圾車路線圖標示為「志道樓（學生活動中心）」）。課外組管理的社團活動場地：1 樓大活動室、2 樓小活動室、2 樓多功能教室、2 樓公用空間、社團表演專區。",
+      "photo": null,
+      "offices": [
+        {
+          "name": "課外組活動場地",
+          "floor": "1F–2F",
+          "services": [
+            "大活動室",
+            "小活動室",
+            "多功能教室",
+            "社團表演專區"
+          ],
+          "hours": null,
+          "phone": null,
+          "source": "https://club.adm.ncu.edu.tw/"
+        }
+      ],
+      "hours": null,
+      "phone": null,
+      "url": "https://club.adm.ncu.edu.tw/",
+      "faq": [],
+      "data_status": "verified",
+      "verified_at": "2026-11-23"
+    },
+    {
+      "id": "youyi",
+      "code": null,
+      "name": "游藝館",
+      "name_en": null,
+      "aliases": [
+        "游藝館",
+        "游藝館",
+        "遊藝館",
+        "校園KTV"
+      ],
+      "lat": 24.9662962,
+      "lng": 121.195962,
+      "coord_note": "座標取自 OpenStreetMap「遊藝館」，尚待實地確認",
+      "category": "活動",
+      "description": "課外組管理的社團活動場地：001 室、地下室 004 舞蹈教室、展覽室、校園 KTV、小禮堂、2 樓公用空間。場地管理員辦公室在 2 樓 209 室（廁所旁）。",
+      "photo": null,
+      "offices": [
+        {
+          "name": "課外組場地管理員",
+          "floor": "2F 209",
+          "services": [
+            "場地借用與管理"
+          ],
+          "hours": null,
+          "phone": null,
+          "source": "https://club.adm.ncu.edu.tw/qa"
+        }
+      ],
+      "hours": null,
+      "phone": null,
+      "url": "https://club.adm.ncu.edu.tw/",
+      "faq": [],
+      "data_status": "verified",
+      "verified_at": "2026-11-23"
+    },
+    {
+      "id": "jude",
+      "code": null,
+      "name": "據德樓",
+      "name_en": null,
+      "aliases": [
+        "據德樓",
+        "據德樓"
+      ],
+      "lat": 24.9667609,
+      "lng": 121.1958916,
+      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），尚待實地確認",
+      "category": "活動",
+      "description": "課外組管理的活動場地之一：2 樓公用空間。",
+      "photo": null,
+      "offices": [],
+      "hours": null,
+      "phone": null,
+      "url": "https://club.adm.ncu.edu.tw/",
+      "faq": [],
+      "data_status": "verified",
+      "verified_at": "2026-11-23"
+    },
+    {
+      "id": "badminton",
+      "code": null,
+      "name": "羽球館",
+      "name_en": null,
+      "aliases": [
+        "羽球館",
+        "羽球館",
+        "羽毛球館",
+        "羽球"
+      ],
+      "lat": 24.9691147,
+      "lng": 121.1908354,
+      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），尚待實地確認",
+      "category": "運動",
+      "description": "付費使用場館，每日 07:00–22:00（實際以體育室公告為準）。",
+      "photo": null,
+      "offices": [],
+      "hours": "每日 07:00–22:00",
+      "phone": "03-4227151 分機 57249",
+      "url": "https://pe.ncu.edu.tw/about/29.html",
+      "faq": [],
+      "data_status": "verified",
+      "verified_at": "2026-11-23"
+    },
+    {
+      "id": "pool",
+      "code": null,
+      "name": "室內游泳池",
+      "name_en": null,
+      "aliases": [
+        "室內游泳池",
+        "游泳池",
+        "室內游泳池",
+        "游泳"
+      ],
+      "lat": 24.9700759,
+      "lng": 121.1895545,
+      "coord_note": "座標取自 OpenStreetMap「室內游泳池」，尚待實地確認",
+      "category": "運動",
+      "description": "付費使用。週一至週五 06:00–18:45、週六日 06:00–16:45；水道開放數量視救生員人數調整。",
+      "photo": null,
+      "offices": [],
+      "hours": "週一至週五 06:00–18:45；週末 06:00–16:45",
+      "phone": "03-4227151 分機 57257",
+      "url": "https://pe.ncu.edu.tw/about/29.html",
+      "faq": [],
+      "data_status": "verified",
+      "verified_at": "2026-11-23"
+    },
+    {
+      "id": "tennis",
+      "code": null,
+      "name": "網球場",
+      "name_en": null,
+      "aliases": [
+        "網球場",
+        "網球場",
+        "網球"
+      ],
+      "lat": 24.9694336,
+      "lng": 121.189826,
+      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），尚待實地確認",
+      "category": "運動",
+      "description": "付費使用，每日 09:00–20:45。",
+      "photo": null,
+      "offices": [],
+      "hours": "每日 09:00–20:45",
+      "phone": null,
+      "url": "https://pe.ncu.edu.tw/about/29.html",
+      "faq": [],
+      "data_status": "verified",
+      "verified_at": "2026-11-23"
+    },
+    {
+      "id": "ncu_lake",
+      "code": null,
+      "name": "中大湖",
+      "name_en": null,
+      "aliases": [
+        "中大湖",
+        "中大湖",
+        "湖心亭"
+      ],
+      "lat": 24.9708619,
+      "lng": 121.1912967,
+      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），尚待實地確認",
+      "category": "生活",
+      "description": "校園景點。湖旁有統一超商行動購物車（週二至週日 09:00–15:00）。",
+      "photo": null,
+      "offices": [
+        {
+          "name": "統一超商 行動購物車",
+          "floor": "湖畔",
+          "services": [
+            "便利商店"
+          ],
+          "hours": "週二至週日 09:00–15:00（國定假日休）",
+          "phone": "03-4906302",
+          "source": "https://www.ncu.edu.tw/p/412-1000-116.php?Lang=zh-tw"
+        }
+      ],
+      "hours": null,
+      "phone": null,
+      "url": "https://www.ncu.edu.tw/",
+      "faq": [],
+      "data_status": "partial",
+      "verified_at": "2026-11-23"
+    },
+    {
+      "id": "back_gate",
+      "code": null,
+      "name": "中央大學後門",
+      "name_en": null,
+      "aliases": [
+        "中央大學後門",
+        "後門"
+      ],
+      "lat": 24.9667078,
+      "lng": 121.1918619,
+      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），尚待實地確認",
+      "category": "生活",
+      "description": "OpenStreetMap 標示的校園後門位置。依校網，後門附近有 24 小時的 7-11 學央門市與全家中壢龍凱店（校外）。",
+      "photo": null,
+      "offices": [
+        {
+          "name": "7-11 學央門市（校外，後門步行約 1 分鐘）",
+          "floor": "校外",
+          "services": [
+            "便利商店",
+            "中國信託 ATM"
+          ],
+          "hours": "24 小時營業，全年無休",
+          "phone": "03-4205014",
+          "source": "https://www.ncu.edu.tw/p/412-1000-116.php?Lang=zh-tw"
+        },
+        {
+          "name": "全家便利商店 中壢龍凱店（校外，後門步行約 3 分鐘）",
+          "floor": "校外",
+          "services": [
+            "便利商店",
+            "國泰世華 ATM"
+          ],
+          "hours": "24 小時營業，全年無休",
+          "phone": "03-4207322",
+          "source": "https://www.ncu.edu.tw/p/412-1000-116.php?Lang=zh-tw"
+        }
+      ],
+      "hours": null,
+      "phone": null,
+      "url": "https://www.ncu.edu.tw/",
+      "faq": [],
+      "data_status": "partial",
+      "verified_at": "2026-11-23"
+    },
+    {
+      "id": "env_chem",
+      "code": "E3",
+      "name": "環工化工館",
+      "name_en": "Environmental & Chemical Engineering Building",
+      "aliases": [
+        "環工化工館",
+        "環工化工館",
+        "環工所",
+        "化工館"
+      ],
+      "lat": 24.96836,
+      "lng": 121.1875525,
+      "coord_note": "座標取自 OpenStreetMap「環工所」，推定為環工化工館，尚待確認",
+      "category": "教學",
+      "description": "上課大樓代碼 E3（Environmental & Chemical Engineering Building）。座標取自 OSM 標記「環工所」，推定為同一棟，待確認。",
+      "photo": null,
+      "offices": [],
+      "hours": null,
+      "phone": null,
+      "url": "https://course.ncu.edu.tw/static/file/14/1014/img/371/building.pdf",
+      "faq": [],
+      "data_status": "partial",
+      "verified_at": "2026-11-23"
+    },
+    {
+      "id": "science_1",
+      "code": "S",
+      "name": "科學一館",
+      "name_en": "Science Building #1",
+      "aliases": [
+        "科學一館",
+        "科學一館",
+        "科一",
+        "地科院",
+        "地球科學院"
+      ],
+      "lat": 24.967251,
+      "lng": 121.194535,
+      "coord_note": "座標取自 OpenStreetMap「地球科學院」，推定為科學一館，尚待確認",
+      "category": "教學",
+      "description": "上課大樓代碼 S（Science Building #1），官方代號表註明為地科院辦公室所在。座標取自 OSM 標記「地球科學院」，推定為同一棟，待確認。",
+      "photo": null,
+      "offices": [
+        {
+          "name": "地球科學學院辦公室",
+          "floor": "待確認",
+          "services": [],
+          "hours": null,
+          "phone": null,
+          "source": null
+        }
+      ],
+      "hours": null,
+      "phone": null,
+      "url": "https://course.ncu.edu.tw/static/file/14/1014/img/371/building.pdf",
+      "faq": [],
+      "data_status": "partial",
+      "verified_at": "2026-11-23"
+    },
+    {
+      "id": "dorm_m3",
+      "code": null,
+      "name": "男3舍",
+      "name_en": null,
+      "aliases": [
+        "男3舍",
+        "男三舍",
+        "3舍"
+      ],
+      "lat": 24.9656173,
+      "lng": 121.1933568,
+      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），尚待實地確認",
+      "category": "宿舍",
+      "description": "西區宿舍，115 學年為女宿。學期住宿費 7,000 元（114 學年）。會客場所：1F 交誼廳（每日 07:00–23:00）。",
+      "photo": null,
+      "offices": [],
+      "hours": null,
+      "phone": null,
+      "url": "https://shsd.ncu.edu.tw/Dormitory",
+      "faq": [],
+      "data_status": "verified",
+      "verified_at": "2026-11-23"
+    },
+    {
+      "id": "dorm_m5",
+      "code": null,
+      "name": "男5舍",
+      "name_en": null,
+      "aliases": [
+        "男5舍",
+        "男五舍",
+        "5舍",
+        "南區傳達室"
+      ],
+      "lat": 24.9660966,
+      "lng": 121.1951899,
+      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），尚待實地確認",
+      "category": "宿舍",
+      "description": "東區宿舍，男宿，研究生宿舍。研究生上學期 10,000 元、下學期 13,500 元（114 學年）。會客場所：B1 交誼廳（每日 07:00–23:00）。南區傳達室在本棟地下室（男6舍對面）。",
+      "photo": null,
+      "offices": [
+        {
+          "name": "南區傳達室",
+          "floor": "男5舍地下室（男6舍對面）",
+          "services": [
+            "宿舍門禁與安全",
+            "男6舍、男7舍、男13舍"
+          ],
+          "hours": "24 小時專線",
+          "phone": "0919-019564（分機 57293）",
+          "source": "https://shsd.ncu.edu.tw/"
+        }
+      ],
+      "hours": null,
+      "phone": null,
+      "url": "https://shsd.ncu.edu.tw/Dormitory",
+      "faq": [],
+      "data_status": "verified",
+      "verified_at": "2026-11-23"
+    },
+    {
+      "id": "dorm_m6",
+      "code": null,
+      "name": "男6舍",
+      "name_en": null,
+      "aliases": [
+        "男6舍",
+        "男六舍",
+        "6舍"
+      ],
+      "lat": 24.965888,
+      "lng": 121.1957504,
+      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），尚待實地確認",
+      "category": "宿舍",
+      "description": "南區宿舍，男宿。學期住宿費：1 人寢 22,000 元、2 人寢 10,000 元（114 學年）。會客場所：1F 大門交誼廳（每日 07:00–23:00）。",
+      "photo": null,
+      "offices": [],
+      "hours": null,
+      "phone": null,
+      "url": "https://shsd.ncu.edu.tw/Dormitory",
+      "faq": [],
+      "data_status": "verified",
+      "verified_at": "2026-11-23"
+    },
+    {
+      "id": "dorm_m7",
+      "code": null,
+      "name": "男7舍",
+      "name_en": null,
+      "aliases": [
+        "男7舍",
+        "男七舍",
+        "7舍"
+      ],
+      "lat": 24.965587,
+      "lng": 121.1954535,
+      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），尚待實地確認",
+      "category": "宿舍",
+      "description": "南區宿舍，男宿。學期住宿費 7,660 元（114 學年）。會客場所：1F 大門交誼廳（每日 07:00–23:00）。",
+      "photo": null,
+      "offices": [],
+      "hours": null,
+      "phone": null,
+      "url": "https://shsd.ncu.edu.tw/Dormitory",
+      "faq": [],
+      "data_status": "verified",
+      "verified_at": "2026-11-23"
+    },
+    {
+      "id": "dorm_m12",
+      "code": null,
+      "name": "男12舍",
+      "name_en": null,
+      "aliases": [
+        "男12舍",
+        "男十二舍",
+        "12舍"
+      ],
+      "lat": 24.9712763,
+      "lng": 121.1948919,
+      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），尚待實地確認",
+      "category": "宿舍",
+      "description": "北區宿舍，男宿。學期住宿費 7,660 元（114 學年）。會客場所：1F 交誼廳（每日 07:00–23:00）。",
+      "photo": null,
+      "offices": [],
+      "hours": null,
+      "phone": null,
+      "url": "https://shsd.ncu.edu.tw/Dormitory",
+      "faq": [],
+      "data_status": "verified",
+      "verified_at": "2026-11-23"
+    },
+    {
+      "id": "dorm_m13",
+      "code": null,
+      "name": "男13舍",
+      "name_en": null,
+      "aliases": [
+        "男13舍",
+        "男十三舍",
+        "13舍"
+      ],
+      "lat": 24.9665716,
+      "lng": 121.1964019,
+      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），尚待實地確認",
+      "category": "宿舍",
+      "description": "南區宿舍，男宿（大學部與研究所）。大學部學期 13,110 元；研究所上學期 13,110 元、下學期 17,685 元（114 學年）。會客場所：5F 入口處門廳（每日 07:00–23:00）。",
+      "photo": null,
+      "offices": [],
+      "hours": null,
+      "phone": null,
+      "url": "https://shsd.ncu.edu.tw/Dormitory",
+      "faq": [],
+      "data_status": "verified",
+      "verified_at": "2026-11-23"
+    },
+    {
+      "id": "dorm_f1",
+      "code": null,
+      "name": "女1舍",
+      "name_en": null,
+      "aliases": [
+        "女1舍",
+        "女一舍",
+        "西區傳達室"
+      ],
+      "lat": 24.9664028,
+      "lng": 121.1923828,
+      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），尚待實地確認",
+      "category": "宿舍",
+      "description": "西區宿舍，女宿。學期住宿費 7,000 元（114 學年）。會客場所：女3舍交誼廳（須在女1–4舍傳達室登記換證）（每日 07:00–23:00）。西區傳達室在女1–4舍大門。",
+      "photo": null,
+      "offices": [
+        {
+          "name": "西區傳達室",
+          "floor": "女1–4舍大門",
+          "services": [
+            "宿舍門禁與安全",
+            "女1–4舍、男3舍",
+            "女1–4舍會客登記換證"
+          ],
+          "hours": "24 小時專線",
+          "phone": "0919-019964（分機 57292）",
+          "source": "https://shsd.ncu.edu.tw/"
+        }
+      ],
+      "hours": null,
+      "phone": null,
+      "url": "https://shsd.ncu.edu.tw/Dormitory",
+      "faq": [],
+      "data_status": "verified",
+      "verified_at": "2026-11-23"
+    },
+    {
+      "id": "dorm_f2",
+      "code": null,
+      "name": "女2舍",
+      "name_en": null,
+      "aliases": [
+        "女2舍",
+        "女二舍"
+      ],
+      "lat": 24.9664044,
+      "lng": 121.1917557,
+      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），尚待實地確認",
+      "category": "宿舍",
+      "description": "西區宿舍，女宿。學期住宿費 7,000 元（114 學年）。會客場所：女3舍交誼廳（須登記換證）（每日 07:00–23:00）。",
+      "photo": null,
+      "offices": [],
+      "hours": null,
+      "phone": null,
+      "url": "https://shsd.ncu.edu.tw/Dormitory",
+      "faq": [],
+      "data_status": "verified",
+      "verified_at": "2026-11-23"
+    },
+    {
+      "id": "dorm_f3",
+      "code": null,
+      "name": "女3舍",
+      "name_en": null,
+      "aliases": [
+        "女3舍",
+        "女三舍"
+      ],
+      "lat": 24.9662748,
+      "lng": 121.1923654,
+      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），尚待實地確認",
+      "category": "宿舍",
+      "description": "西區宿舍，女宿。學期住宿費 7,000 元（114 學年）。會客場所：女3舍交誼廳（須登記換證）（每日 07:00–23:00）。",
+      "photo": null,
+      "offices": [],
+      "hours": null,
+      "phone": null,
+      "url": "https://shsd.ncu.edu.tw/Dormitory",
+      "faq": [],
+      "data_status": "verified",
+      "verified_at": "2026-11-23"
+    },
+    {
+      "id": "dorm_f4",
+      "code": null,
+      "name": "女4舍",
+      "name_en": null,
+      "aliases": [
+        "女4舍",
+        "女四舍"
+      ],
+      "lat": 24.9661924,
+      "lng": 121.1917509,
+      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），尚待實地確認",
+      "category": "宿舍",
+      "description": "西區宿舍，女宿。學期住宿費 9,660 元（114 學年）。會客場所：女3舍交誼廳（須登記換證）（每日 07:00–23:00）。",
+      "photo": null,
+      "offices": [],
+      "hours": null,
+      "phone": null,
+      "url": "https://shsd.ncu.edu.tw/Dormitory",
+      "faq": [],
+      "data_status": "verified",
+      "verified_at": "2026-11-23"
+    },
+    {
+      "id": "xiwang",
+      "code": null,
+      "name": "曦望居",
+      "name_en": null,
+      "aliases": [
+        "曦望居",
+        "北區傳達室"
+      ],
+      "lat": 24.9709576,
+      "lng": 121.1943047,
+      "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），尚待實地確認",
+      "category": "宿舍",
+      "description": "北區宿舍，性別友善宿舍（研究所／大學部）。上學期：1 人寢 27,500 元、2 人寢 17,500 元；下學期：1 人寢 37,125 元、2 人寢 23,625 元（114 學年）。會客場所：1F 交誼廳（2 處）（每日 07:00–23:00）。北區傳達室在 1 樓，後方穿堂有電力儲值機。",
+      "photo": null,
+      "offices": [
+        {
+          "name": "北區傳達室",
+          "floor": "1F",
+          "services": [
+            "宿舍門禁與安全",
+            "男9A／9B舍、男12舍、曦望居、中大會館",
+            "電力儲值機（後方穿堂）"
+          ],
+          "hours": "24 小時專線",
+          "phone": "0919-019714（分機 57294）",
+          "source": "https://shsd.ncu.edu.tw/"
+        }
+      ],
+      "hours": null,
+      "phone": null,
+      "url": "https://shsd.ncu.edu.tw/Dormitory",
+      "faq": [],
+      "data_status": "verified",
+      "verified_at": "2026-11-23"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  @apply bg-slate-100 text-slate-800 antialiased;
+}
+
+/* Custom map pins (divIcon) — avoids Leaflet's default image paths under Vite. */
+.ncu-pin {
+  width: 28px;
+  height: 28px;
+  border-radius: 50% 50% 50% 0;
+  transform: rotate(-45deg);
+  border: 3px solid #fff;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.35);
+  background: #64748b;
+}
+.ncu-pin.highlight {
+  background: #1f6fd1;
+  animation: ncu-pulse 1.6s ease-out 2;
+}
+.ncu-pin.selected {
+  background: #e11d48;
+}
+@keyframes ncu-pulse {
+  0% { box-shadow: 0 0 0 0 rgba(31, 111, 209, 0.6); }
+  100% { box-shadow: 0 0 0 16px rgba(31, 111, 209, 0); }
+}
+
+.leaflet-tooltip.ncu-label {
+  @apply rounded-md border-0 bg-white/95 px-2 py-0.5 text-xs font-medium text-slate-700 shadow;
+}

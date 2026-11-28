@@ -1,0 +1,10 @@
+.tools/
+目前公開網址.txt
+上傳到GitHub/
+node_modules/
+frontend/dist/
+__pycache__/
+.pytest_cache/
+backend/.env
+*.pyc
+.claude/

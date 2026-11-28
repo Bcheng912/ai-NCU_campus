@@ -1,0 +1,20 @@
+# Render Blueprint：在 Render 選 New → Blueprint，連到這個 GitHub repo 即可建立。
+services:
+  - type: web
+    name: ncu-campus-ai
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /api/health
+    autoDeploy: true
+    envVars:
+      - key: OPENROUTER_API_KEY
+        sync: false          # 建立時 Render 會請你貼上，不會存在 GitHub
+      - key: OPENROUTER_MODEL
+        value: anthropic/claude-haiku-5.5
+      - key: TRUST_PROXY_HEADERS
+        value: "1"           # 從平台的代理標頭取得訪客真實 IP（提問次數限制用）
+      - key: RATE_LIMIT_PER_IP
+        value: "15"
+      - key: RATE_LIMIT_DAILY
+        value: "600"

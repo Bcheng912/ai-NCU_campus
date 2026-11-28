@@ -1,0 +1,9 @@
+.tools/
+**/node_modules/
+frontend/dist/
+**/__pycache__/
+**/.pytest_cache/
+backend/.env
+目前公開網址.txt
+上傳到GitHub/
+*.bat

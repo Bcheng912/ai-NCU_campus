@@ -1,0 +1,124 @@
+import { useEffect, useMemo, useState } from 'react'
+import L from 'leaflet'
+import { MapContainer, Marker, TileLayer, Tooltip, useMap, useMapEvents } from 'react-leaflet'
+
+const CAMPUS_CENTER = [24.9690, 121.1925]
+const LABEL_ZOOM = 18 // below this, only highlighted buildings keep a permanent label
+
+export const CATEGORY_COLORS = {
+  教學: '#64748b',
+  行政: '#7c3aed',
+  學習: '#0891b2',
+  運動: '#16a34a',
+  生活: '#ea580c',
+  宿舍: '#db2777',
+  活動: '#ca8a04',
+  研究: '#475569',
+}
+
+const iconCache = new Map()
+function pinIcon(kind, color) {
+  const key = `${kind}-${color}`
+  if (!iconCache.has(key)) {
+    iconCache.set(
+      key,
+      L.divIcon({
+        className: '',
+        html: `<div class="ncu-pin ${kind}" style="${kind ? '' : `background:${color}`}"></div>`,
+        iconSize: [28, 28],
+        iconAnchor: [14, 28],
+        tooltipAnchor: [0, -26],
+      }),
+    )
+  }
+  return iconCache.get(key)
+}
+
+// Moves the map whenever the AI (or the user) focuses on buildings.
+function MapController({ focus }) {
+  const map = useMap()
+  useEffect(() => {
+    if (!focus || focus.points.length === 0) return
+    if (focus.points.length === 1) {
+      // On desktop the building card covers the right side of the map, so shift
+      // the view right and keep the marker in the visible left part.
+      const zoom = 18
+      const shiftPx = window.innerWidth >= 768 ? Math.min(200, map.getSize().x / 4) : 0
+      const target = map.unproject(map.project(focus.points[0], zoom).add([shiftPx, 0]), zoom)
+      map.flyTo(target, zoom, { duration: 0.8 })
+    } else {
+      map.flyToBounds(L.latLngBounds(focus.points), { padding: [60, 60], duration: 0.8, maxZoom: 18 })
+    }
+  }, [focus, map])
+  return null
+}
+
+function ZoomWatcher({ onZoom }) {
+  const map = useMapEvents({ zoomend: () => onZoom(map.getZoom()) })
+  return null
+}
+
+export default function MapView({ buildings, highlightedIds, selectedId, focus, onSelect }) {
+  const highlighted = useMemo(() => new Set(highlightedIds), [highlightedIds])
+  const [zoom, setZoom] = useState(16)
+  const [hidden, setHidden] = useState(() => new Set())
+
+  const categories = useMemo(() => [...new Set(buildings.map((b) => b.category).filter(Boolean))], [buildings])
+  const toggle = (c) =>
+    setHidden((prev) => {
+      const next = new Set(prev)
+      next.has(c) ? next.delete(c) : next.add(c)
+      return next
+    })
+
+  return (
+    <div className="relative h-full w-full">
+      <MapContainer center={CAMPUS_CENTER} zoom={16} className="h-full w-full" zoomControl={false}>
+        <TileLayer
+          attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
+          url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png"
+          maxZoom={19}
+        />
+        {buildings.map((b) => {
+          const isSel = b.building_id === selectedId
+          const isHi = highlighted.has(b.building_id)
+          // AI-highlighted / selected buildings stay visible even if their category is filtered out.
+          if (hidden.has(b.category) && !isSel && !isHi) return null
+          const kind = isSel ? 'selected' : isHi ? 'highlight' : ''
+          const permanent = isSel || isHi || zoom >= LABEL_ZOOM
+          return (
+            <Marker
+              key={`${b.building_id}-${kind}-${permanent}`}
+              position={[b.lat, b.lng]}
+              icon={pinIcon(kind, CATEGORY_COLORS[b.category] ?? '#64748b')}
+              eventHandlers={{ click: () => onSelect(b.building_id) }}
+              zIndexOffset={isSel ? 1000 : isHi ? 500 : 0}
+            >
+              <Tooltip permanent={permanent} direction="top" className="ncu-label">
+                {b.code ? `${b.code}｜${b.name}` : b.name}
+              </Tooltip>
+            </Marker>
+          )
+        })}
+        <MapController focus={focus} />
+        <ZoomWatcher onZoom={setZoom} />
+      </MapContainer>
+
+      <div className="pointer-events-none absolute left-2 top-2 z-[1000] flex max-w-[calc(100%-1rem)] flex-wrap gap-1">
+        {categories.map((c) => (
+          <button
+            key={c}
+            onClick={() => toggle(c)}
+            className={`pointer-events-auto flex items-center gap-1 rounded-full px-2 py-0.5 text-[11px] font-medium shadow ${
+              hidden.has(c) ? 'bg-white/70 text-slate-400 line-through' : 'bg-white text-slate-700'
+            }`}
+            aria-pressed={!hidden.has(c)}
+          >
+            <span className="inline-block h-2 w-2 rounded-full" style={{ background: CATEGORY_COLORS[c] ?? '#64748b' }} />
+            {c}
+          </button>
+        ))}
+      </div>
+    </div>
+  )
+}
