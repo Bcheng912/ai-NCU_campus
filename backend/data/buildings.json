@@ -14,13 +14,16 @@
       "aliases": [
         "行政大樓",
         "行政中心",
-        "行政樓"
+        "行政樓",
+        "秘書室",
+        "環境保護暨安全衛生中心",
+        "環安中心"
       ],
       "lat": 24.9682777,
       "lng": 121.1950533,
       "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），2026-11-28 實地確認位置正確",
       "category": "行政",
-      "description": "1 樓是總務處（依總務處辦公位置圖）：從大門進去，正前方是總務處本部與出納組，右側是事務組（自行車證、車輛通行證、器材借用）與文書組，左側是採購組、資產經營管理組與營繕組；駐校警衛隊在大門外右側。1 樓另有第一銀行（出納組斜對面）。前方是臺聯大校際專車的校內候車點。教務處已於 111 年起搬到教學研究綜合大樓。",
+      "description": "1 樓是總務處（依總務處辦公位置圖）：從大門進去，正前方是總務處本部與出納組，右側是事務組（自行車證、車輛通行證、器材借用）與文書組，左側是採購組、資產經營管理組與營繕組；駐校警衛隊在大門外右側。1 樓另有第一銀行（出納組斜對面）。前方是臺聯大校際專車的校內候車點。2 樓有秘書室，3 樓 303 室是環境保護暨安全衛生中心。教務處已於 111 年起搬到教學研究綜合大樓。",
       "photo": null,
       "floor_plans": [
         {
@@ -39,7 +42,8 @@
           ],
           "hours": null,
           "phone": "03-4227151 分機 57377、57300（總務長室）",
-          "source": "https://www.oga.ncu.edu.tw/news/5f57f0b6"
+          "source": "https://www.oga.ncu.edu.tw/news/5f57f0b6",
+          "url": "https://www.oga.ncu.edu.tw/"
         },
         {
           "name": "總務處文書組",
@@ -49,7 +53,8 @@
           ],
           "hours": null,
           "phone": null,
-          "source": "https://www.oga.ncu.edu.tw/news/5f57f0b6"
+          "source": "https://www.oga.ncu.edu.tw/news/5f57f0b6",
+          "url": "https://www.oga.ncu.edu.tw/1d0c71b2"
         },
         {
           "name": "總務處營繕組",
@@ -59,7 +64,8 @@
           ],
           "hours": null,
           "phone": null,
-          "source": "https://www.oga.ncu.edu.tw/news/5f57f0b6"
+          "source": "https://www.oga.ncu.edu.tw/news/5f57f0b6",
+          "url": "https://www.oga.ncu.edu.tw/f3ec03a8"
         },
         {
           "name": "總務處資產經營管理組",
@@ -70,7 +76,8 @@
           ],
           "hours": null,
           "phone": null,
-          "source": "https://www.oga.ncu.edu.tw/news/5f57f0b6"
+          "source": "https://www.oga.ncu.edu.tw/news/5f57f0b6",
+          "url": "https://www.oga.ncu.edu.tw/2e319283"
         },
         {
           "name": "總務處採購組",
@@ -80,7 +87,8 @@
           ],
           "hours": null,
           "phone": null,
-          "source": "https://www.oga.ncu.edu.tw/news/5f57f0b6"
+          "source": "https://www.oga.ncu.edu.tw/news/5f57f0b6",
+          "url": "https://www.oga.ncu.edu.tw/9ab38e29"
         },
         {
           "name": "駐校警衛隊",
@@ -91,7 +99,8 @@
           ],
           "hours": "24 小時",
           "phone": "03-4227151 分機 57119（前門）、57319（後門）",
-          "source": "https://www.oga.ncu.edu.tw/news/5f57f0b6"
+          "source": "https://www.oga.ncu.edu.tw/news/5f57f0b6",
+          "url": "https://www.oga.ncu.edu.tw/86e45040"
         },
         {
           "name": "總務處事務組",
@@ -106,7 +115,8 @@
           ],
           "hours": null,
           "phone": "03-4227151 分機 57311（組長）、57309（自行車證／通行證／器材）",
-          "source": "https://www.oga.ncu.edu.tw/34fba40c/people/aa820ec7"
+          "source": "https://www.oga.ncu.edu.tw/34fba40c/people/aa820ec7",
+          "url": "https://www.oga.ncu.edu.tw/34fba40c"
         },
         {
           "name": "總務處出納組",
@@ -116,7 +126,26 @@
           ],
           "hours": null,
           "phone": null,
-          "source": "https://club.adm.ncu.edu.tw/qa"
+          "source": "https://club.adm.ncu.edu.tw/qa",
+          "url": "https://www.oga.ncu.edu.tw/a14bd963"
+        },
+        {
+          "name": "秘書室",
+          "floor": "2F",
+          "services": [],
+          "hours": null,
+          "phone": null,
+          "source": "https://claude.ai/artifact/2M7RokhwAqiWHpRAwmsQWC",
+          "url": "https://sec.ncu.edu.tw/"
+        },
+        {
+          "name": "環境保護暨安全衛生中心",
+          "floor": "3F 303 室",
+          "services": [],
+          "hours": null,
+          "phone": null,
+          "source": "https://claude.ai/artifact/2M7RokhwAqiWHpRAwmsQWC",
+          "url": "https://ncu.edu.tw/epsc"
         }
       ],
       "hours": null,
@@ -161,7 +190,13 @@
       "data_status": "verified",
       "verified_at": "2026-11-28",
       "code": null,
-      "departments": []
+      "departments": [],
+      "links": [
+        {
+          "label": "圖書館官網",
+          "url": "https://www.lib.ncu.edu.tw/"
+        }
+      ]
     },
     {
       "id": "teaching_research",
@@ -182,6 +217,17 @@
       "photo": null,
       "offices": [
         {
+          "name": "教務處（處本部）",
+          "floor": "3F、4F",
+          "services": [
+            "註冊、課務、招生等教務業務"
+          ],
+          "hours": null,
+          "phone": null,
+          "source": "https://www.ncu.edu.tw/tw/news/show.php?num=2209",
+          "url": "https://pdc.adm.ncu.edu.tw/"
+        },
+        {
           "name": "教務處註冊組",
           "floor": "3F",
           "services": [
@@ -191,7 +237,8 @@
             "學分學程證書"
           ],
           "hours": null,
-          "phone": "03-4227151 分機 57115～57118、57122～57125"
+          "phone": "03-4227151 分機 57115～57118、57122～57125",
+          "url": "https://pdc.adm.ncu.edu.tw/"
         },
         {
           "name": "國際事務處",
@@ -202,7 +249,8 @@
           ],
           "hours": "週一至週五 09:00–17:00",
           "phone": "03-4254945（國際學生事務）、03-4254959（國際交流合作）",
-          "source": "https://www.oia.ncu.edu.tw/tw/（官網憑證異常，依搜尋摘要，未直接讀取）"
+          "source": "https://www.oia.ncu.edu.tw/tw/（官網憑證異常，依搜尋摘要，未直接讀取）",
+          "url": "https://oia.ncu.edu.tw/"
         },
         {
           "name": "教務處課務組",
@@ -214,7 +262,8 @@
           ],
           "hours": null,
           "phone": null,
-          "source": "https://course.ncu.edu.tw/"
+          "source": "https://course.ncu.edu.tw/",
+          "url": "https://course.ncu.edu.tw/"
         }
       ],
       "hours": null,
@@ -256,7 +305,8 @@
           ],
           "hours": null,
           "phone": "03-4227151 分機 57200",
-          "source": "https://osa.ncu.edu.tw/about"
+          "source": "https://osa.ncu.edu.tw/about",
+          "url": "https://osa.ncu.edu.tw/"
         },
         {
           "name": "職涯發展中心",
@@ -267,7 +317,8 @@
           ],
           "hours": null,
           "phone": "03-4267126、03-4226324",
-          "source": "https://careercenter.ncu.edu.tw/"
+          "source": "https://careercenter.ncu.edu.tw/",
+          "url": "https://careercenter.ncu.edu.tw/"
         },
         {
           "name": "生活輔導組／校安中心",
@@ -280,7 +331,8 @@
           ],
           "hours": null,
           "phone": "分機 57220–57224；校安中心 57212",
-          "source": "https://military.ncu.edu.tw/location.php"
+          "source": "https://military.ncu.edu.tw/location.php",
+          "url": "https://military.ncu.edu.tw/"
         },
         {
           "name": "課外活動組",
@@ -291,7 +343,8 @@
           ],
           "hours": null,
           "phone": "分機 57231–57234",
-          "source": "https://club.adm.ncu.edu.tw/qa"
+          "source": "https://club.adm.ncu.edu.tw/qa",
+          "url": "https://club.adm.ncu.edu.tw/"
         },
         {
           "name": "衛生保健組",
@@ -302,7 +355,8 @@
           ],
           "hours": null,
           "phone": "03-4227151 分機 57270、03-2804814",
-          "source": "https://health.ncu.edu.tw/zh"
+          "source": "https://health.ncu.edu.tw/zh",
+          "url": "https://health.ncu.edu.tw/"
         },
         {
           "name": "諮商輔導中心",
@@ -313,7 +367,8 @@
           ],
           "hours": "週一至週五 09:00–17:00",
           "phone": "行政 57261、57262；晤談 57263、57264；社工師 57265",
-          "source": "https://love.adm.ncu.edu.tw/NCU_counsel/"
+          "source": "https://love.adm.ncu.edu.tw/NCU_counsel/",
+          "url": "https://love.adm.ncu.edu.tw/NCU_counsel/"
         },
         {
           "name": "K書中心",
@@ -323,7 +378,8 @@
           ],
           "hours": "每日 08:00–23:00；期末考週（12/5–12/26）24 小時",
           "phone": null,
-          "source": "https://www.lib.ncu.edu.tw/open/hours_se.php"
+          "source": "https://www.lib.ncu.edu.tw/open/hours_se.php",
+          "url": "https://www.lib.ncu.edu.tw/"
         }
       ],
       "hours": null,
@@ -366,7 +422,8 @@
       "aliases": [
         "文學一館",
         "文一",
-        "文學院學士班"
+        "文學院學士班",
+        "亞際文化研究國際碩士學位學程"
       ],
       "lat": 24.9693624,
       "lng": 121.1945571,
@@ -389,6 +446,14 @@
           "location": "文學一館 A-102 室",
           "source": "http://ipla.ncu.edu.tw/",
           "basis": "official"
+        },
+        {
+          "name": "亞際文化研究國際碩士學位學程",
+          "college": "文學院",
+          "url": "http://iacs.ncu.edu.tw/",
+          "location": "文學一館 A202",
+          "source": "https://claude.ai/artifact/2M7RokhwAqiWHpRAwmsQWC",
+          "basis": "confirmed"
         }
       ]
     },
@@ -406,7 +471,11 @@
         "英文系",
         "英語系",
         "法國語文學系",
-        "法文系"
+        "法文系",
+        "藝術學研究所",
+        "藝研所",
+        "永續發展暨社會責任辦公室",
+        "永續辦公室"
       ],
       "lat": 24.9688741,
       "lng": 121.1945477,
@@ -414,7 +483,17 @@
       "category": "教學",
       "description": "上課大樓代碼 C2（Liberal Arts Building #2）。內部配置本平台未收錄。",
       "photo": null,
-      "offices": [],
+      "offices": [
+        {
+          "name": "永續發展暨社會責任辦公室",
+          "floor": "2F 210 室",
+          "services": [],
+          "hours": null,
+          "phone": null,
+          "source": "https://claude.ai/artifact/2M7RokhwAqiWHpRAwmsQWC",
+          "url": "https://sdusr.ncu.edu.tw/"
+        }
+      ],
       "hours": null,
       "phone": null,
       "url": "https://course.ncu.edu.tw/static/file/14/1014/img/371/building.pdf",
@@ -445,6 +524,14 @@
           "location": "文學二館 3 樓 C2-315-1 室",
           "source": "https://french.ncu.edu.tw/?page_id=32",
           "basis": "official"
+        },
+        {
+          "name": "藝術學研究所",
+          "college": "文學院",
+          "url": "http://art.ncu.edu.tw/",
+          "location": "文學二館 4 樓 C2-417 室",
+          "source": "https://claude.ai/artifact/2M7RokhwAqiWHpRAwmsQWC",
+          "basis": "confirmed"
         }
       ]
     },
@@ -799,7 +886,9 @@
         "客家學院",
         "客家學院院辦",
         "客家語文暨社會科學學系",
-        "客家系"
+        "客家系",
+        "法律與政府學系",
+        "法政系"
       ],
       "lat": 24.9709302,
       "lng": 121.1904257,
@@ -838,6 +927,14 @@
           "location": "客家學院大樓 HK-409（依舊版行政人員頁）",
           "source": "https://ncu.edu.tw/hakkadepartment",
           "basis": "inferred"
+        },
+        {
+          "name": "法律與政府學系",
+          "college": "客家學院",
+          "url": "https://www.lawgov.ncu.edu.tw/",
+          "location": "客家學院大樓",
+          "source": "https://claude.ai/artifact/2M7RokhwAqiWHpRAwmsQWC",
+          "basis": "confirmed"
         }
       ]
     },
@@ -854,7 +951,9 @@
         "管理學院",
         "管理學院院辦",
         "產業經濟研究所",
-        "產經所"
+        "產經所",
+        "國際經營管理碩士學位學程（IMBA）",
+        "IMBA"
       ],
       "lat": 24.9702273,
       "lng": 121.193658,
@@ -879,7 +978,8 @@
           ],
           "hours": "週一至週五 08:00–17:00",
           "phone": "03-4227151 分機 57555、57566",
-          "source": "https://www.cc.ncu.edu.tw/p/412-1033-146.php"
+          "source": "https://www.cc.ncu.edu.tw/p/412-1033-146.php",
+          "url": "https://www.cc.ncu.edu.tw/"
         },
         {
           "name": "電算中心終端機室",
@@ -889,7 +989,8 @@
           ],
           "hours": "學期間週一至週五 08:00–22:00；寒暑假 08:00–17:00",
           "phone": null,
-          "source": "https://www.cc.ncu.edu.tw/p/412-1033-146.php"
+          "source": "https://www.cc.ncu.edu.tw/p/412-1033-146.php",
+          "url": "https://www.cc.ncu.edu.tw/"
         },
         {
           "name": "小木屋鬆餅（志希館前）",
@@ -924,6 +1025,14 @@
           "location": "志希館 8 樓 808 室",
           "source": "http://ie.mgt.ncu.edu.tw/zh-TW",
           "basis": "official"
+        },
+        {
+          "name": "國際經營管理碩士學位學程（IMBA）",
+          "college": "管理學院",
+          "url": "https://imba.mgt.ncu.edu.tw/en",
+          "location": "志希館 611",
+          "source": "https://claude.ai/artifact/2M7RokhwAqiWHpRAwmsQWC",
+          "basis": "confirmed"
         }
       ]
     },
@@ -1145,7 +1254,9 @@
         "學習與教學研究所",
         "學教所",
         "通識教育中心",
-        "通識中心"
+        "通識中心",
+        "松濤全人學院",
+        "人文藝術中心"
       ],
       "lat": 24.9693271,
       "lng": 121.1951918,
@@ -1170,6 +1281,15 @@
           "hours": "週一至週五 08:00–17:30（寒暑假另行公告）",
           "phone": "03-2807613",
           "source": "https://www.ncu.edu.tw/p/412-1000-116.php?Lang=zh-tw"
+        },
+        {
+          "name": "人文藝術中心",
+          "floor": "LS-325",
+          "services": [],
+          "hours": null,
+          "phone": null,
+          "source": "https://claude.ai/artifact/2M7RokhwAqiWHpRAwmsQWC",
+          "url": "https://cha.ncu.edu.tw/"
         }
       ],
       "hours": null,
@@ -1210,6 +1330,14 @@
           "location": "人文社會科學大樓 LS-401 室",
           "source": "https://lrn.ncu.edu.tw/",
           "basis": "official"
+        },
+        {
+          "name": "松濤全人學院",
+          "college": "松濤全人學院",
+          "url": "https://tc.ncu.edu.tw/",
+          "location": "人文社會科學大樓 102 辦公室",
+          "source": "https://claude.ai/artifact/2M7RokhwAqiWHpRAwmsQWC",
+          "basis": "confirmed"
         },
         {
           "name": "通識教育中心",
@@ -1481,6 +1609,14 @@
           "location": "健雄館 8、9 樓（系辦 922）",
           "source": "http://www.ss.ncu.edu.tw/",
           "basis": "official"
+        },
+        {
+          "name": "天文研究所",
+          "college": "理學院",
+          "url": "https://www.astro.ncu.edu.tw/",
+          "location": "科四館（健雄館）天文台",
+          "source": "https://www.astro.ncu.edu.tw/about/index.php",
+          "basis": "confirmed"
         }
       ]
     },
@@ -1757,7 +1893,8 @@
           ],
           "hours": null,
           "phone": "03-4263926",
-          "source": "https://shsd.ncu.edu.tw/Home/About"
+          "source": "https://shsd.ncu.edu.tw/Home/About",
+          "url": "https://shsd.ncu.edu.tw/"
         }
       ],
       "hours": null,
@@ -1928,7 +2065,8 @@
           ],
           "hours": "週一至週五 08:30–17:00",
           "phone": "03-4902528、分機 57395",
-          "source": "https://www.ncu.edu.tw/p/412-1000-116.php?Lang=zh-tw"
+          "source": "https://www.ncu.edu.tw/p/412-1000-116.php?Lang=zh-tw",
+          "url": "https://www.post.gov.tw/post/internet//I_location/index_post.jsp?prsb_no=028109-4"
         },
         {
           "name": "蛋餅酥酥",
@@ -2359,7 +2497,12 @@
         "地球科學學系",
         "地科系",
         "應用地質研究所",
-        "應地所"
+        "應地所",
+        "天文研究所",
+        "天文所",
+        "水文與海洋科學研究所",
+        "水海所",
+        "地球系統科學國際研究生博士學位學程"
       ],
       "lat": 24.967251,
       "lng": 121.194535,
@@ -2385,6 +2528,14 @@
       "verified_at": "2026-11-28",
       "departments": [
         {
+          "name": "天文研究所",
+          "college": "理學院",
+          "url": "https://www.astro.ncu.edu.tw/",
+          "location": "科一館天文台（另有科四館＝健雄館天文台）",
+          "source": "https://www.astro.ncu.edu.tw/about/index.php",
+          "basis": "confirmed"
+        },
+        {
           "name": "地球科學學院",
           "college": "地球科學學院",
           "url": "https://escollege.ncu.edu.tw/",
@@ -2407,6 +2558,22 @@
           "location": "科一館",
           "source": "https://geo.ncu.edu.tw/",
           "basis": "official"
+        },
+        {
+          "name": "水文與海洋科學研究所",
+          "college": "地球科學學院",
+          "url": "https://www.ihos.ncu.edu.tw/index.php?Lang=zh-tw",
+          "location": "科一館 S327",
+          "source": "https://claude.ai/artifact/2M7RokhwAqiWHpRAwmsQWC",
+          "basis": "confirmed"
+        },
+        {
+          "name": "地球系統科學國際研究生博士學位學程",
+          "college": "地球科學學院",
+          "url": "https://escollege.ncu.edu.tw/p/412-1008-1510.php?Lang=zh-tw",
+          "location": "科一館 101 室（地科院辦公室）",
+          "source": "https://claude.ai/artifact/2M7RokhwAqiWHpRAwmsQWC",
+          "basis": "confirmed"
         }
       ]
     },

@@ -110,7 +110,13 @@ def test_building_code_lookup():
     csie = next(d for d in e5["departments"] if d["name"] == "資訊工程學系")
     assert csie["url"] == "https://www.csie.ncu.edu.tw/" and csie["basis"] == "official"
     assert Retriever(data.documents).search("資工系官網")[0]["doc"]["id"] == "kb_college_eecs"
+    # office websites and admin units from the fill-in table (2026-11-28)
+    assert data.find_building("IMBA 在哪")["id"] == "zhixi"
+    assert data.find_building("環安中心")["id"] == "administration"
+    assert data.find_building("水文與海洋科學研究所")["id"] == "science_1"
+    assert Retriever(data.documents).search("人事室網站")[0]["doc"]["id"] == "kb_admin_units"
     adm = client.get("/api/buildings/administration").json()
+    assert next(o for o in adm["offices"] if o["name"] == "總務處文書組")["url"].startswith("https://www.oga.ncu.edu.tw/")
     assert adm["floor_plans"][0]["src"] == "/floorplans/administration-1f.webp"
     assert {"總務處文書組", "總務處營繕組", "總務處採購組", "駐校警衛隊"} <= {o["name"] for o in adm["offices"]}
     assert Retriever(data.documents).search("文書組在哪裡")[0]["doc"]["id"] == "kb_admin_building_overview"

@@ -1209,6 +1209,66 @@
       "data_status": "verified"
     },
     {
+      "id": "kb_sports_booking",
+      "title": "運動場地線上預約規定（桌球、羽球、籃排球）",
+      "category": "task",
+      "service": "場地預約",
+      "keywords": [
+        "預約",
+        "訂場",
+        "租場地",
+        "借場地",
+        "羽球",
+        "羽毛球",
+        "羽球場",
+        "桌球",
+        "籃球",
+        "排球",
+        "籃排球館",
+        "取消預約",
+        "黑名單",
+        "停權",
+        "逾時",
+        "身心障礙",
+        "校內優惠",
+        "運動中心",
+        "17fit"
+      ],
+      "office": "中大國民運動中心",
+      "building_id": "sports_center",
+      "related_building_ids": [
+        "badminton",
+        "yireng_hall"
+      ],
+      "content": "依中大國民運動中心預約網站公告：可預約場地有桌球室（國民運動中心，現金或悠遊卡）、籃排球館（依仁堂，只收現金）、羽球館第 1–6 場（體育館右側圓頂建築，只收現金），以及依仁堂籃球館內不定期開放的羽球第 7–12 場（先到體育室報到）。預約網站營業時間標示為每日 08:00–22:00。開放預約時間：每月最後一個工作日開放隔月 1–15 號；每月 15 號開放當月 16 號到月底（只在工作日開放，遇假日提前）。預約保留 10 分鐘，報到要出示與預約姓名相符的證件，遲到不延長時間。桌球、羽球只要一人有校內證件即可用校內優惠票，桌球每桌上限 4 人、羽球每面上限 8 人；籃排球館要全部人員都是校內證件才能用校內優惠票，不限人數。預約者須本人到場，不能代訂，也不能跨場。網站票價為校外原價，校內人員請本人帶證件現場購買優惠票。取消請在 24 小時前；未報到算違規 1 次，累計 3 次停權半年。結束時間超過 10 分鐘才到櫃台取回證件，要加購 1 小時逾時票。入場須穿運動服與運動鞋；羽球館禁止飲食與飲料（只能帶水）、禁硬底或深色鞋底、濕鞋，禁穿牛仔褲。身心障礙者本人與 1 位陪同者：游泳池、SPA、重訓室免費；桌球、羽球每日免費 2 小時，需現場或來電預約（分機 57484，使用前 72 小時內）。電話 03-4227151：客服 57484、羽球 1–6 場 57249、羽球 7–12 場 57251；信箱 ncusportscenter@gmail.com。",
+      "steps": [
+        {
+          "title": "選場地與時段",
+          "description": "打開中大國民運動中心預約網站，登入後選擇場館（桌球、羽球、籃排球）與時段"
+        },
+        {
+          "title": "注意開放預約日期",
+          "description": "注意開放時間：月底最後工作日開放隔月 1–15 號，15 號開放 16 號到月底"
+        },
+        {
+          "title": "準時報到",
+          "description": "預約時間開始後 10 分鐘內到櫃台報到，出示與預約姓名相符的證件"
+        },
+        {
+          "title": "現場購票",
+          "description": "校內人員帶證件在現場購買校內優惠票"
+        },
+        {
+          "title": "需要取消時",
+          "description": "不能來請在 24 小時前取消，未報到累計 3 次會停權半年"
+        }
+      ],
+      "source_name": "中大國民運動中心預約網站（17fit）",
+      "source_url": "https://ncusportscenter.17fit.com/01?tab=home-page",
+      "last_verified": "2026-11-28",
+      "data_status": "verified"
+    },
+    {
       "id": "kb_college_liberal",
       "title": "文學院各系所官網與位置",
       "category": "info",
@@ -1249,7 +1309,7 @@
         "liberal_arts_1",
         "liberal_arts_2"
       ],
-      "content": "依國立中央大學官網〈文學院〉頁面列出的系所網站，以及各系所官網的地址或聯絡資訊整理：文學院：官網 http://liberal.ncu.edu.tw/；位置：人文社會科學大樓（文學三館）203 室；文學院學士班：官網 http://ipla.ncu.edu.tw/；位置：文學一館 A-102 室；中國文學系：官網 https://www.chinese.ncu.edu.tw/?locale=zh_tw；位置：文學二館 3 樓 313 室；英美語文學系：官網 https://english.ncu.edu.tw/；位置：系辦 C2-337（文學二館）；法國語文學系：官網 https://french.ncu.edu.tw/；位置：文學二館 3 樓 C2-315-1 室；哲學研究所：官網 http://phi.ncu.edu.tw/；位置：文學三館 LS-302；歷史研究所：官網 https://his.ncu.edu.tw/；位置：人文社會科學大樓 3 樓 305 室；學習與教學研究所：官網 https://lrn.ncu.edu.tw/；位置：人文社會科學大樓 LS-401 室；藝術學研究所：官網 http://art.ncu.edu.tw/；位置：位置未查到；亞際文化研究國際碩士學位學程：官網 http://iacs.ncu.edu.tw/；位置：位置未查到；師資培育中心：官網 http://cte.ncu.edu.tw/；位置：位置未查到。標示「推定」的位置是由間接資料推得，請以系所官網為準。",
+      "content": "依國立中央大學官網〈文學院〉頁面列出的系所網站，以及各系所官網的地址或聯絡資訊整理：文學院：官網 http://liberal.ncu.edu.tw/；位置：人文社會科學大樓（文學三館）203 室；文學院學士班：官網 http://ipla.ncu.edu.tw/；位置：文學一館 A-102 室；中國文學系：官網 https://www.chinese.ncu.edu.tw/?locale=zh_tw；位置：文學二館 3 樓 313 室；英美語文學系：官網 https://english.ncu.edu.tw/；位置：系辦 C2-337（文學二館）；法國語文學系：官網 https://french.ncu.edu.tw/；位置：文學二館 3 樓 C2-315-1 室；哲學研究所：官網 http://phi.ncu.edu.tw/；位置：文學三館 LS-302；歷史研究所：官網 https://his.ncu.edu.tw/；位置：人文社會科學大樓 3 樓 305 室；學習與教學研究所：官網 https://lrn.ncu.edu.tw/；位置：人文社會科學大樓 LS-401 室；藝術學研究所：官網 http://art.ncu.edu.tw/；位置：文學二館 4 樓 C2-417 室；亞際文化研究國際碩士學位學程：官網 http://iacs.ncu.edu.tw/；位置：文學一館 A202；師資培育中心：官網 http://cte.ncu.edu.tw/；位置：位置未查到。標示「推定」的位置是由間接資料推得，請以系所官網為準。",
       "steps": [],
       "source_name": "國立中央大學〈文學院〉與各系所官網",
       "source_url": "https://www.ncu.edu.tw/p/412-1000-284.php?Lang=zh-tw",
@@ -1289,9 +1349,10 @@
         "science_2",
         "chien_shiung",
         "hongjing",
-        "optoelectronics"
+        "optoelectronics",
+        "science_1"
       ],
-      "content": "依國立中央大學官網〈理學院〉頁面列出的系所網站，以及各系所官網的地址或聯絡資訊整理：理學院：官網 https://www.science.ncu.edu.tw/；位置：科學二館 102 室；理學院學士班：官網 https://www.ips.ncu.edu.tw/；位置：健雄館 2 樓 207 室；物理學系：官網 http://www.phy.ncu.edu.tw/；位置：系辦 S4-629（健雄館）；數學系：官網 https://w2.math.ncu.edu.tw/；位置：鴻經館 1～4 樓；化學學系：官網 http://www.chem.ncu.edu.tw/main.php；位置：科學二館 5 樓；光電科學與工程學系：官網 https://www.dop.ncu.edu.tw/；位置：國鼎光電大樓 IL-326；統計研究所：官網 https://www.stat.ncu.edu.tw/；位置：鴻經館 5 樓 501 室；天文研究所：官網 https://www.astro.ncu.edu.tw/；位置：位置未查到。標示「推定」的位置是由間接資料推得，請以系所官網為準。",
+      "content": "依國立中央大學官網〈理學院〉頁面列出的系所網站，以及各系所官網的地址或聯絡資訊整理：理學院：官網 https://www.science.ncu.edu.tw/；位置：科學二館 102 室；理學院學士班：官網 https://www.ips.ncu.edu.tw/；位置：健雄館 2 樓 207 室；物理學系：官網 http://www.phy.ncu.edu.tw/；位置：系辦 S4-629（健雄館）；數學系：官網 https://w2.math.ncu.edu.tw/；位置：鴻經館 1～4 樓；化學學系：官網 http://www.chem.ncu.edu.tw/main.php；位置：科學二館 5 樓；光電科學與工程學系：官網 https://www.dop.ncu.edu.tw/；位置：國鼎光電大樓 IL-326；統計研究所：官網 https://www.stat.ncu.edu.tw/；位置：鴻經館 5 樓 501 室；天文研究所：官網 https://www.astro.ncu.edu.tw/；位置：科一館天文台（另有科四館＝健雄館天文台）。標示「推定」的位置是由間接資料推得，請以系所官網為準。",
       "steps": [],
       "source_name": "國立中央大學〈理學院〉與各系所官網",
       "source_url": "https://www.ncu.edu.tw/p/412-1000-132.php?Lang=zh-tw",
@@ -1382,7 +1443,7 @@
         "zhixi",
         "management_2"
       ],
-      "content": "依國立中央大學官網〈管理學院〉頁面列出的系所網站，以及各系所官網的地址或聯絡資訊整理：管理學院：官網 https://www.mgt.ncu.edu.tw/zh-TW；位置：志希館（管理學院 I 館）；企業管理學系：官網 http://ba.mgt.ncu.edu.tw/；位置：管理二館 209 室（I1-209）；資訊管理學系：官網 http://im.mgt.ncu.edu.tw/；位置：管理二館 213 室；財務金融學系：官網 https://fm.mgt.ncu.edu.tw/；位置：管理二館 2 樓 208 室；經濟學系：官網 https://ec.mgt.ncu.edu.tw/；位置：管理二館 2 樓 I1-212 室；會計研究所：官網 https://acc.mgt.ncu.edu.tw/；位置：管理二館 6 樓 606 室；產業經濟研究所：官網 http://ie.mgt.ncu.edu.tw/zh-TW；位置：志希館 8 樓 808 室；人力資源管理研究所：官網 https://hr.mgt.ncu.edu.tw/zh-TW；位置：教師研究室在管理二館；所辦房號未查到（推定）；工業管理研究所：官網 http://ia.mgt.ncu.edu.tw/；位置：管理二館 6 樓 610 室；管理學院高階主管企管碩士班（EMBA）：官網 https://emba.ncu.edu.tw/；位置：管理二館 233 室；國際經營管理碩士學位學程（IMBA）：官網 https://imba.mgt.ncu.edu.tw/en；位置：位置未查到。標示「推定」的位置是由間接資料推得，請以系所官網為準。",
+      "content": "依國立中央大學官網〈管理學院〉頁面列出的系所網站，以及各系所官網的地址或聯絡資訊整理：管理學院：官網 https://www.mgt.ncu.edu.tw/zh-TW；位置：志希館（管理學院 I 館）；企業管理學系：官網 http://ba.mgt.ncu.edu.tw/；位置：管理二館 209 室（I1-209）；資訊管理學系：官網 http://im.mgt.ncu.edu.tw/；位置：管理二館 213 室；財務金融學系：官網 https://fm.mgt.ncu.edu.tw/；位置：管理二館 2 樓 208 室；經濟學系：官網 https://ec.mgt.ncu.edu.tw/；位置：管理二館 2 樓 I1-212 室；會計研究所：官網 https://acc.mgt.ncu.edu.tw/；位置：管理二館 6 樓 606 室；產業經濟研究所：官網 http://ie.mgt.ncu.edu.tw/zh-TW；位置：志希館 8 樓 808 室；人力資源管理研究所：官網 https://hr.mgt.ncu.edu.tw/zh-TW；位置：教師研究室在管理二館；所辦房號未查到（推定）；工業管理研究所：官網 http://ia.mgt.ncu.edu.tw/；位置：管理二館 6 樓 610 室；管理學院高階主管企管碩士班（EMBA）：官網 https://emba.ncu.edu.tw/；位置：管理二館 233 室；國際經營管理碩士學位學程（IMBA）：官網 https://imba.mgt.ncu.edu.tw/en；位置：志希館 611。標示「推定」的位置是由間接資料推得，請以系所官網為準。",
       "steps": [],
       "source_name": "國立中央大學〈管理學院〉與各系所官網",
       "source_url": "https://www.ncu.edu.tw/p/412-1000-303.php?Lang=zh-tw",
@@ -1463,7 +1524,7 @@
         "science_2",
         "chien_shiung"
       ],
-      "content": "依國立中央大學官網〈地球科學學院〉頁面列出的系所網站，以及各系所官網的地址或聯絡資訊整理：地球科學學院：官網 https://escollege.ncu.edu.tw/；位置：科一館 101 室；地球科學學院學士班：官網 https://ipess.ncu.edu.tw/；位置：位置未查到；地球科學學系：官網 http://www.gep.ncu.edu.tw/；位置：教師研究室在科一館；系辦房號未查到（推定）；大氣科學學系：官網 http://www.atm.ncu.edu.tw/；位置：科二館 7 樓；太空科學與工程學系：官網 http://www.ss.ncu.edu.tw/；位置：健雄館 8、9 樓（系辦 922）；應用地質研究所：官網 https://geo.ncu.edu.tw/；位置：科一館；水文與海洋科學研究所：官網 https://www.ihos.ncu.edu.tw/index.php?Lang=zh-tw；位置：位置未查到；地球系統科學國際研究生博士學位學程：官網 https://escollege.ncu.edu.tw/p/412-1008-1510.php?Lang=zh-tw；位置：位置未查到。標示「推定」的位置是由間接資料推得，請以系所官網為準。",
+      "content": "依國立中央大學官網〈地球科學學院〉頁面列出的系所網站，以及各系所官網的地址或聯絡資訊整理：地球科學學院：官網 https://escollege.ncu.edu.tw/；位置：科一館 101 室；地球科學學院學士班：官網 https://ipess.ncu.edu.tw/；位置：位置未查到；地球科學學系：官網 http://www.gep.ncu.edu.tw/；位置：教師研究室在科一館；系辦房號未查到（推定）；大氣科學學系：官網 http://www.atm.ncu.edu.tw/；位置：科二館 7 樓；太空科學與工程學系：官網 http://www.ss.ncu.edu.tw/；位置：健雄館 8、9 樓（系辦 922）；應用地質研究所：官網 https://geo.ncu.edu.tw/；位置：科一館；水文與海洋科學研究所：官網 https://www.ihos.ncu.edu.tw/index.php?Lang=zh-tw；位置：科一館 S327；地球系統科學國際研究生博士學位學程：官網 https://escollege.ncu.edu.tw/p/412-1008-1510.php?Lang=zh-tw；位置：科一館 101 室（地科院辦公室）。標示「推定」的位置是由間接資料推得，請以系所官網為準。",
       "steps": [],
       "source_name": "國立中央大學〈地球科學學院〉與各系所官網",
       "source_url": "https://www.ncu.edu.tw/p/412-1000-295.php?Lang=zh-tw",
@@ -1494,7 +1555,7 @@
       "related_building_ids": [
         "hakka"
       ],
-      "content": "依國立中央大學官網〈客家學院〉頁面列出的系所網站，以及各系所官網的地址或聯絡資訊整理：客家學院：官網 https://hakka.ncu.edu.tw/；位置：客家學院大樓（官方代號表：客家學院辦公室）；客家語文暨社會科學學系：官網 https://ncu.edu.tw/hakkadepartment；位置：客家學院大樓 HK-409（依舊版行政人員頁）（推定）；法律與政府學系：官網 https://www.lawgov.ncu.edu.tw/；位置：位置未查到。標示「推定」的位置是由間接資料推得，請以系所官網為準。",
+      "content": "依國立中央大學官網〈客家學院〉頁面列出的系所網站，以及各系所官網的地址或聯絡資訊整理：客家學院：官網 https://hakka.ncu.edu.tw/；位置：客家學院大樓（官方代號表：客家學院辦公室）；客家語文暨社會科學學系：官網 https://ncu.edu.tw/hakkadepartment；位置：客家學院大樓 HK-409（依舊版行政人員頁）（推定）；法律與政府學系：官網 https://www.lawgov.ncu.edu.tw/；位置：客家學院大樓。標示「推定」的位置是由間接資料推得，請以系所官網為準。",
       "steps": [],
       "source_name": "國立中央大學〈客家學院〉與各系所官網",
       "source_url": "https://www.ncu.edu.tw/p/412-1000-137.php?Lang=zh-tw",
@@ -1582,11 +1643,11 @@
       "office": "松濤全人學院",
       "building_id": null,
       "related_building_ids": [
-        "general_education",
         "humanities",
+        "general_education",
         "yireng_hall"
       ],
-      "content": "依國立中央大學官網〈松濤全人學院〉頁面列出的系所網站，以及各系所官網的地址或聯絡資訊整理：松濤全人學院：官網 https://tc.ncu.edu.tw/；位置：位置未查到；華語文跨域應用學士學位學程：官網 https://mandarin.lc.ncu.edu.tw/；位置：綜教館 1 樓語言中心；通識教育中心：官網 https://cge.ncu.edu.tw/；位置：人文社會科學大樓 LS-102；語言中心：官網 https://www.lc.ncu.edu.tw/zh-TW；位置：綜教館 1 樓 119 室；體育室：官網 https://pe.ncu.edu.tw/；位置：依仁堂（官方代號表：體育室）。標示「推定」的位置是由間接資料推得，請以系所官網為準。",
+      "content": "依國立中央大學官網〈松濤全人學院〉頁面列出的系所網站，以及各系所官網的地址或聯絡資訊整理：松濤全人學院：官網 https://tc.ncu.edu.tw/；位置：人文社會科學大樓 102 辦公室；華語文跨域應用學士學位學程：官網 https://mandarin.lc.ncu.edu.tw/；位置：綜教館 1 樓語言中心；通識教育中心：官網 https://cge.ncu.edu.tw/；位置：人文社會科學大樓 LS-102；語言中心：官網 https://www.lc.ncu.edu.tw/zh-TW；位置：綜教館 1 樓 119 室；體育室：官網 https://pe.ncu.edu.tw/；位置：依仁堂（官方代號表：體育室）。標示「推定」的位置是由間接資料推得，請以系所官網為準。",
       "steps": [],
       "source_name": "國立中央大學〈松濤全人學院〉與各系所官網",
       "source_url": "https://www.ncu.edu.tw/p/412-1000-139.php?Lang=zh-tw",
@@ -1594,62 +1655,51 @@
       "data_status": "verified"
     },
     {
-      "id": "kb_sports_booking",
-      "title": "運動場地線上預約規定（桌球、羽球、籃排球）",
-      "category": "task",
-      "service": "場地預約",
+      "id": "kb_admin_units",
+      "title": "行政單位官網與位置",
+      "category": "info",
+      "service": "行政單位",
       "keywords": [
-        "預約",
-        "訂場",
-        "租場地",
-        "借場地",
-        "羽球",
-        "羽毛球",
-        "羽球場",
-        "桌球",
-        "籃球",
-        "排球",
-        "籃排球館",
-        "取消預約",
-        "黑名單",
-        "停權",
-        "逾時",
-        "身心障礙",
-        "校內優惠",
-        "運動中心",
-        "17fit"
+        "教務處",
+        "學生事務處",
+        "總務處",
+        "研究發展處",
+        "國際事務處",
+        "秘書室",
+        "圖書館",
+        "電子計算機中心",
+        "主計室",
+        "人事室",
+        "學術倫理辦公室",
+        "校務研究辦公室",
+        "永續發展暨社會責任辦公室",
+        "人文藝術中心",
+        "環境保護暨安全衛生中心",
+        "稽核室",
+        "高等教育深耕計畫辦公室",
+        "研發處",
+        "環安中心",
+        "行政單位",
+        "官網",
+        "網站",
+        "在哪",
+        "辦公室"
       ],
-      "office": "中大國民運動中心",
-      "building_id": "sports_center",
+      "office": "各行政單位",
+      "building_id": null,
       "related_building_ids": [
-        "badminton",
-        "yireng_hall"
+        "administration",
+        "teaching_research",
+        "zhongzheng",
+        "library",
+        "zhixi",
+        "humanities",
+        "liberal_arts_2"
       ],
-      "content": "依中大國民運動中心預約網站公告：可預約場地有桌球室（國民運動中心，現金或悠遊卡）、籃排球館（依仁堂，只收現金）、羽球館第 1–6 場（體育館右側圓頂建築，只收現金），以及依仁堂籃球館內不定期開放的羽球第 7–12 場（先到體育室報到）。預約網站營業時間標示為每日 08:00–22:00。開放預約時間：每月最後一個工作日開放隔月 1–15 號；每月 15 號開放當月 16 號到月底（只在工作日開放，遇假日提前）。預約保留 10 分鐘，報到要出示與預約姓名相符的證件，遲到不延長時間。桌球、羽球只要一人有校內證件即可用校內優惠票，桌球每桌上限 4 人、羽球每面上限 8 人；籃排球館要全部人員都是校內證件才能用校內優惠票，不限人數。預約者須本人到場，不能代訂，也不能跨場。網站票價為校外原價，校內人員請本人帶證件現場購買優惠票。取消請在 24 小時前；未報到算違規 1 次，累計 3 次停權半年。結束時間超過 10 分鐘才到櫃台取回證件，要加購 1 小時逾時票。入場須穿運動服與運動鞋；羽球館禁止飲食與飲料（只能帶水）、禁硬底或深色鞋底、濕鞋，禁穿牛仔褲。身心障礙者本人與 1 位陪同者：游泳池、SPA、重訓室免費；桌球、羽球每日免費 2 小時，需現場或來電預約（分機 57484，使用前 72 小時內）。電話 03-4227151：客服 57484、羽球 1–6 場 57249、羽球 7–12 場 57251；信箱 ncusportscenter@gmail.com。",
-      "steps": [
-        {
-          "title": "選場地與時段",
-          "description": "打開中大國民運動中心預約網站，登入後選擇場館（桌球、羽球、籃排球）與時段"
-        },
-        {
-          "title": "注意開放預約日期",
-          "description": "注意開放時間：月底最後工作日開放隔月 1–15 號，15 號開放 16 號到月底"
-        },
-        {
-          "title": "準時報到",
-          "description": "預約時間開始後 10 分鐘內到櫃台報到，出示與預約姓名相符的證件"
-        },
-        {
-          "title": "現場購票",
-          "description": "校內人員帶證件在現場購買校內優惠票"
-        },
-        {
-          "title": "需要取消時",
-          "description": "不能來請在 24 小時前取消，未報到累計 3 次會停權半年"
-        }
-      ],
-      "source_name": "中大國民運動中心預約網站（17fit）",
-      "source_url": "https://ncusportscenter.17fit.com/01?tab=home-page",
+      "content": "依國立中央大學官網〈行政〉頁列出的行政單位網站，位置依各單位資料與使用者 2026-11-28 確認：教務處：官網 https://pdc.adm.ncu.edu.tw/；位置：教學研究綜合大樓 3、4 樓；學生事務處：官網 https://osa.ncu.edu.tw/；位置：中正圖書館（第二行政中心）；總務處：官網 https://www.oga.ncu.edu.tw/；位置：行政大樓 1 樓；研究發展處：官網 https://ncu.edu.tw/rd/；位置：本平台未收錄；國際事務處：官網 https://oia.ncu.edu.tw/；位置：教學研究綜合大樓 1 樓；秘書室：官網 https://sec.ncu.edu.tw/；位置：行政大樓 2 樓；圖書館：官網 https://www.lib.ncu.edu.tw/；位置：總圖書館；電子計算機中心：官網 https://www.cc.ncu.edu.tw/；位置：志希館 1 樓（Service Desk）；主計室：官網 https://oa-22.adm.ncu.edu.tw/；位置：本平台未收錄；人事室：官網 https://ncu7060.ncu.edu.tw/；位置：本平台未收錄；學術倫理辦公室：官網 https://ncu.edu.tw/ori/；位置：本平台未收錄；校務研究辦公室：官網 https://ir.ncu.edu.tw/；位置：本平台未收錄；永續發展暨社會責任辦公室：官網 https://sdusr.ncu.edu.tw/；位置：文學二館 210 室；人文藝術中心：官網 https://cha.ncu.edu.tw/；位置：人文社會科學大樓 LS-325；環境保護暨安全衛生中心：官網 https://ncu.edu.tw/epsc；位置：行政大樓 3 樓 303 室；稽核室：官網 https://audit.ncu.edu.tw/；位置：本平台未收錄；高等教育深耕計畫辦公室：官網 https://hesp.g.ncu.edu.tw/；位置：本平台未收錄。總務處各組網站：事務組 https://www.oga.ncu.edu.tw/34fba40c、資產經營管理組 https://www.oga.ncu.edu.tw/2e319283、文書組 https://www.oga.ncu.edu.tw/1d0c71b2、營繕組 https://www.oga.ncu.edu.tw/f3ec03a8、採購組 https://www.oga.ncu.edu.tw/9ab38e29、出納組 https://www.oga.ncu.edu.tw/a14bd963、駐校警衛隊 https://www.oga.ncu.edu.tw/86e45040。台聯大系統辦公室在國鼎圖書資料館 2 樓，沒有獨立網站。",
+      "steps": [],
+      "source_name": "國立中央大學〈行政〉頁；官網連結待補表（2026-11-28 使用者確認）",
+      "source_url": "https://www.ncu.edu.tw/p/412-1000-88.php?Lang=zh-tw",
       "last_verified": "2026-11-28",
       "data_status": "verified"
     }

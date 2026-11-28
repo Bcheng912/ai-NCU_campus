@@ -109,7 +109,19 @@ export default function BuildingCard({ building, onClose }) {
             {building.offices.map((o) => (
               <li key={o.name} className="rounded-lg bg-slate-50 px-3 py-2 text-sm">
                 <div className="font-medium text-slate-800">
-                  {o.name} <span className="text-xs font-normal text-slate-500">樓層：{o.floor}</span>
+                  {o.url ? (
+                    <a
+                      href={o.url}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="text-ncu-700 underline decoration-ncu-200 underline-offset-2 hover:text-ncu-600"
+                    >
+                      {o.name} ↗
+                    </a>
+                  ) : (
+                    o.name
+                  )}{' '}
+                  <span className="text-xs font-normal text-slate-500">樓層：{o.floor}</span>
                 </div>
                 {o.services?.length > 0 && <div className="text-xs text-slate-600">{o.services.join('、')}</div>}
                 {o.hours && <div className="text-xs text-slate-500">🕘 {o.hours}</div>}
