@@ -1,10 +1,21 @@
 import { useEffect, useMemo, useState } from 'react'
 import L from 'leaflet'
-import { MapContainer, Marker, TileLayer, Tooltip, useMap, useMapEvents } from 'react-leaflet'
+import { MapContainer, Marker, Polygon, TileLayer, Tooltip, useMap, useMapEvents } from 'react-leaflet'
+import { CAMPUS_EXTENT, CAMPUS_OUTLINE } from '../campusOutline.js'
 
 const CAMPUS_CENTER = [24.9690, 121.1925]
-// Campus outline (west tip at the weather station to the front gate on 中大路), from the 總務處 campus map.
-const CAMPUS_BOUNDS = L.latLngBounds([24.9628, 121.1830], [24.9752, 121.1990])
+// Panning and zoom-out stop at the campus boundary (OSM relation 「國立中央大學」), with a small margin.
+const CAMPUS_BOUNDS = L.latLngBounds(CAMPUS_EXTENT).pad(0.06)
+// Everything outside the campus is greyed out: a large rectangle with the campus cut out as holes.
+const OUTSIDE_MASK = [
+  [
+    [24.90, 121.10],
+    [24.90, 121.30],
+    [25.04, 121.30],
+    [25.04, 121.10],
+  ],
+  ...CAMPUS_OUTLINE,
+]
 const LABEL_ZOOM = 18 // below this, only highlighted buildings keep a permanent label
 
 export const CATEGORY_COLORS = {
@@ -100,7 +111,19 @@ export default function MapView({ buildings, highlightedIds, selectedId, focus, 
         zoomControl={false}
         maxBounds={CAMPUS_BOUNDS}
         maxBoundsViscosity={1.0}
+        zoomSnap={0.25}
+        zoomDelta={0.5}
       >
+        <Polygon
+          positions={OUTSIDE_MASK}
+          interactive={false}
+          pathOptions={{ stroke: false, fillColor: '#334155', fillOpacity: 0.45 }}
+        />
+        <Polygon
+          positions={CAMPUS_OUTLINE}
+          interactive={false}
+          pathOptions={{ color: '#1e3a8a', weight: 2, opacity: 0.7, fill: false }}
+        />
         <TileLayer
           attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
           url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png"
