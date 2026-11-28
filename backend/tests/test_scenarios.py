@@ -100,7 +100,10 @@ def test_building_code_lookup():
     assert data.find_building("工程一館")["id"] == "engineering_1"
     assert data.find_building("資電學院院辦在哪")["id"] == "engineering_5"  # confirmed on site 2026-11-28
     assert "back_gate" not in data.building_by_id
-    assert all(b["data_status"] == "verified" for b in data.buildings)
+    # points added later from OSM (landmarks, transport, track, 前瞻中心) stay "partial" until checked on site
+    later = {"track_field", "advanced_research_center"}
+    assert all(b["data_status"] == "verified" for b in data.buildings
+               if b["category"] not in ("地標", "交通") and b["id"] not in later)
     # department websites attached to their buildings (2026-11-28)
     assert data.find_building("資工系在哪")["id"] == "engineering_5"
     assert data.find_building("企業管理學系")["id"] == "management_2"
@@ -115,6 +118,15 @@ def test_building_code_lookup():
     assert data.find_building("環安中心")["id"] == "administration"
     assert data.find_building("水文與海洋科學研究所")["id"] == "science_1"
     assert Retriever(data.documents).search("人事室網站")[0]["doc"]["id"] == "kb_admin_units"
+    # landmarks, bus stops and parking (2026-11-28)
+    assert data.find_building("校門在哪")["id"] == "front_gate"
+    assert data.find_building("大操場")["id"] == "track_field"
+    assert data.find_building("據德樓停車場在哪")["id"] == "parking_admin"
+    assert data.find_building("依仁堂站")["id"] == "bus_yireng"
+    assert data.find_building("依仁堂")["id"] == "yireng_hall"  # building still wins over its bus stop
+    assert data.find_building("教研大樓地下停車場")["id"] == "parking_tr"
+    assert data.find_building("教研大樓")["id"] == "teaching_research"
+    assert sum(1 for b in data.buildings if b["category"] == "交通") == 12
     # building photos from Wikimedia Commons must carry attribution
     with_photos = [b for b in data.buildings if b.get("photos")]
     assert len(with_photos) >= 20

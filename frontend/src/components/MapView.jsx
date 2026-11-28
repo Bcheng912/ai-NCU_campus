@@ -14,6 +14,8 @@ export const CATEGORY_COLORS = {
   宿舍: '#db2777',
   活動: '#ca8a04',
   研究: '#475569',
+  地標: '#0f766e',
+  交通: '#2563eb',
 }
 
 const iconCache = new Map()
