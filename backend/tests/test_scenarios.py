@@ -115,6 +115,13 @@ def test_building_code_lookup():
     assert data.find_building("環安中心")["id"] == "administration"
     assert data.find_building("水文與海洋科學研究所")["id"] == "science_1"
     assert Retriever(data.documents).search("人事室網站")[0]["doc"]["id"] == "kb_admin_units"
+    # building photos from Wikimedia Commons must carry attribution
+    with_photos = [b for b in data.buildings if b.get("photos")]
+    assert len(with_photos) >= 20
+    for b in with_photos:
+        ph = b["photos"][0]
+        assert ph["src"].startswith("https://") and ph["page"].startswith("https://commons.wikimedia.org/")
+        assert ph["artist"] and ph["license"].startswith("CC")
     adm = client.get("/api/buildings/administration").json()
     assert next(o for o in adm["offices"] if o["name"] == "總務處文書組")["url"].startswith("https://www.oga.ncu.edu.tw/")
     assert adm["floor_plans"][0]["src"] == "/floorplans/administration-1f.webp"

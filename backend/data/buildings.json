@@ -196,6 +196,24 @@
           "label": "圖書館官網",
           "url": "https://www.lib.ncu.edu.tw/"
         }
+      ],
+      "photos": [
+        {
+          "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Library_of_National_Central_University.jpg/960px-Library_of_National_Central_University.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "page": "https://commons.wikimedia.org/wiki/File:Library_of_National_Central_University.jpg",
+          "title": "Library of National Central University.jpg",
+          "artist": "Mnb at Chinese Wikipedia",
+          "license": "CC BY-SA 3.0",
+          "license_url": "http://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/%E4%B8%AD%E5%A4%A7%E5%9C%96%E6%9B%B8%E9%A4%A8%E7%BE%A4.jpg/960px-%E4%B8%AD%E5%A4%A7%E5%9C%96%E6%9B%B8%E9%A4%A8%E7%BE%A4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "page": "https://commons.wikimedia.org/wiki/File:%E4%B8%AD%E5%A4%A7%E5%9C%96%E6%9B%B8%E9%A4%A8%E7%BE%A4.jpg",
+          "title": "中大圖書館群.jpg",
+          "artist": "張立坤",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+        }
       ]
     },
     {
@@ -455,6 +473,16 @@
           "source": "https://claude.ai/artifact/2M7RokhwAqiWHpRAwmsQWC",
           "basis": "confirmed"
         }
+      ],
+      "photos": [
+        {
+          "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/NCU_Liberal_Arts_Building_1.JPG/960px-NCU_Liberal_Arts_Building_1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "page": "https://commons.wikimedia.org/wiki/File:NCU_Liberal_Arts_Building_1.JPG",
+          "title": "NCU Liberal Arts Building 1.JPG",
+          "artist": "SSR2000",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+        }
       ]
     },
     {
@@ -533,6 +561,16 @@
           "source": "https://claude.ai/artifact/2M7RokhwAqiWHpRAwmsQWC",
           "basis": "confirmed"
         }
+      ],
+      "photos": [
+        {
+          "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/NCU_Liberal_Arts_Building_II.JPG/960px-NCU_Liberal_Arts_Building_II.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "page": "https://commons.wikimedia.org/wiki/File:NCU_Liberal_Arts_Building_II.JPG",
+          "title": "NCU Liberal Arts Building II.JPG",
+          "artist": "SSR2000",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+        }
       ]
     },
     {
@@ -577,6 +615,16 @@
           "location": "系館：工程一館、大型力學實驗館",
           "source": "http://www.cv.ncu.edu.tw/",
           "basis": "official"
+        }
+      ],
+      "photos": [
+        {
+          "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/NCU_Engineering_Building_1.jpg/960px-NCU_Engineering_Building_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "page": "https://commons.wikimedia.org/wiki/File:NCU_Engineering_Building_1.jpg",
+          "title": "NCU Engineering Building 1.jpg",
+          "artist": "SSR2000",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
         }
       ]
     },
@@ -668,6 +716,16 @@
           "location": "工程二館 E1-237",
           "source": "https://ipeecs.ncu.edu.tw/ipeecs/zh/intro/location",
           "basis": "official"
+        }
+      ],
+      "photos": [
+        {
+          "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/NCU_Engineering_Building_2.JPG/960px-NCU_Engineering_Building_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "page": "https://commons.wikimedia.org/wiki/File:NCU_Engineering_Building_2.JPG",
+          "title": "NCU Engineering Building 2.JPG",
+          "artist": "SSR2000",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
         }
       ]
     },
@@ -850,6 +908,16 @@
           "source": "http://www.ce.ncu.edu.tw/introduction",
           "basis": "official"
         }
+      ],
+      "photos": [
+        {
+          "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/NCU_Engineering_Building_5.JPG/960px-NCU_Engineering_Building_5.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "page": "https://commons.wikimedia.org/wiki/File:NCU_Engineering_Building_5.JPG",
+          "title": "NCU Engineering Building 5.JPG",
+          "artist": "SSR2000",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+        }
       ]
     },
     {
@@ -935,6 +1003,24 @@
           "location": "客家學院大樓",
           "source": "https://claude.ai/artifact/2M7RokhwAqiWHpRAwmsQWC",
           "basis": "confirmed"
+        }
+      ],
+      "photos": [
+        {
+          "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/%E4%B8%AD%E5%A4%A7%E5%AE%A2%E5%AE%B6%E5%AD%B8%E9%99%A2%E5%A4%A7%E6%A8%93.jpg/960px-%E4%B8%AD%E5%A4%A7%E5%AE%A2%E5%AE%B6%E5%AD%B8%E9%99%A2%E5%A4%A7%E6%A8%93.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "page": "https://commons.wikimedia.org/wiki/File:%E4%B8%AD%E5%A4%A7%E5%AE%A2%E5%AE%B6%E5%AD%B8%E9%99%A2%E5%A4%A7%E6%A8%93.jpg",
+          "title": "中大客家學院大樓.jpg",
+          "artist": "張立坤",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+        },
+        {
+          "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/NCU_Hakka_College_Building.JPG/960px-NCU_Hakka_College_Building.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "page": "https://commons.wikimedia.org/wiki/File:NCU_Hakka_College_Building.JPG",
+          "title": "NCU Hakka College Building.JPG",
+          "artist": "SSR2000",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
         }
       ]
     },
@@ -1033,6 +1119,16 @@
           "location": "志希館 611",
           "source": "https://claude.ai/artifact/2M7RokhwAqiWHpRAwmsQWC",
           "basis": "confirmed"
+        }
+      ],
+      "photos": [
+        {
+          "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/NCU_Zhi_Xi_Hall.JPG/960px-NCU_Zhi_Xi_Hall.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "page": "https://commons.wikimedia.org/wiki/File:NCU_Zhi_Xi_Hall.JPG",
+          "title": "NCU Zhi Xi Hall.JPG",
+          "artist": "SSR2000",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
         }
       ]
     },
@@ -1140,6 +1236,16 @@
           "source": "https://emba.ncu.edu.tw/",
           "basis": "official"
         }
+      ],
+      "photos": [
+        {
+          "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/NCU_Management_Building_2.jpg/960px-NCU_Management_Building_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "page": "https://commons.wikimedia.org/wiki/File:NCU_Management_Building_2.jpg",
+          "title": "NCU Management Building 2.jpg",
+          "artist": "SSR2000",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+        }
       ]
     },
     {
@@ -1174,6 +1280,24 @@
           "location": "國鼎光電大樓 IL-326",
           "source": "https://www.dop.ncu.edu.tw/",
           "basis": "official"
+        }
+      ],
+      "photos": [
+        {
+          "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/%E5%9C%8B%E9%BC%8E%E5%85%89%E9%9B%BB%E5%A4%A7%E6%A8%93.jpg/960px-%E5%9C%8B%E9%BC%8E%E5%85%89%E9%9B%BB%E5%A4%A7%E6%A8%93.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "page": "https://commons.wikimedia.org/wiki/File:%E5%9C%8B%E9%BC%8E%E5%85%89%E9%9B%BB%E5%A4%A7%E6%A8%93.jpg",
+          "title": "國鼎光電大樓.jpg",
+          "artist": "Zlk199011",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+        },
+        {
+          "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Kuo-Ting_Optoelectronics_Building.JPG/960px-Kuo-Ting_Optoelectronics_Building.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "page": "https://commons.wikimedia.org/wiki/File:Kuo-Ting_Optoelectronics_Building.JPG",
+          "title": "Kuo-Ting Optoelectronics Building.JPG",
+          "artist": "SSR2000",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
         }
       ]
     },
@@ -1211,7 +1335,17 @@
       "faq": [],
       "data_status": "verified",
       "verified_at": "2026-11-28",
-      "departments": []
+      "departments": [],
+      "photos": [
+        {
+          "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/NCU_Kwoh-Ting_Library.JPG/960px-NCU_Kwoh-Ting_Library.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "page": "https://commons.wikimedia.org/wiki/File:NCU_Kwoh-Ting_Library.JPG",
+          "title": "NCU Kwoh-Ting Library.JPG",
+          "artist": "SSR2000",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+        }
+      ]
     },
     {
       "id": "grand_lecture_hall",
@@ -1347,6 +1481,16 @@
           "source": "https://cge.ncu.edu.tw/",
           "basis": "official"
         }
+      ],
+      "photos": [
+        {
+          "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/NCU_Humanities_and_Social_Science_Building.JPG/960px-NCU_Humanities_and_Social_Science_Building.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "page": "https://commons.wikimedia.org/wiki/File:NCU_Humanities_and_Social_Science_Building.JPG",
+          "title": "NCU Humanities and Social Science Building.JPG",
+          "artist": "SSR2000",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+        }
       ]
     },
     {
@@ -1389,6 +1533,16 @@
           "location": "鴻經館 5 樓 501 室",
           "source": "https://www.stat.ncu.edu.tw/",
           "basis": "official"
+        }
+      ],
+      "photos": [
+        {
+          "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/NCU_Hong_Jing_Hall.JPG/960px-NCU_Hong_Jing_Hall.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "page": "https://commons.wikimedia.org/wiki/File:NCU_Hong_Jing_Hall.JPG",
+          "title": "NCU Hong Jing Hall.JPG",
+          "artist": "SSR2000",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
         }
       ]
     },
@@ -1442,6 +1596,16 @@
           "source": "https://www.lc.ncu.edu.tw/zh-TW",
           "basis": "official"
         }
+      ],
+      "photos": [
+        {
+          "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/NCU_General_Education_Building_%28Language_Center%29.JPG/960px-NCU_General_Education_Building_%28Language_Center%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "page": "https://commons.wikimedia.org/wiki/File:NCU_General_Education_Building_(Language_Center).JPG",
+          "title": "NCU General Education Building (Language Center).JPG",
+          "artist": "SSR2000",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+        }
       ]
     },
     {
@@ -1466,7 +1630,17 @@
       "faq": [],
       "data_status": "verified",
       "verified_at": "2026-11-28",
-      "departments": []
+      "departments": [],
+      "photos": [
+        {
+          "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Building_of_Center_for_Space_and_Remote_Sensing_Research_National_Central_University.JPG/960px-Building_of_Center_for_Space_and_Remote_Sensing_Research_National_Central_University.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "page": "https://commons.wikimedia.org/wiki/File:Building_of_Center_for_Space_and_Remote_Sensing_Research_National_Central_University.JPG",
+          "title": "Building of Center for Space and Remote Sensing Research National Central University.JPG",
+          "artist": "SSR2000",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+        }
+      ]
     },
     {
       "id": "science_2",
@@ -1530,6 +1704,16 @@
           "source": "http://www.atm.ncu.edu.tw/",
           "basis": "official"
         }
+      ],
+      "photos": [
+        {
+          "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/NCU_Science_Building_II.JPG/960px-NCU_Science_Building_II.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "page": "https://commons.wikimedia.org/wiki/File:NCU_Science_Building_II.JPG",
+          "title": "NCU Science Building II.JPG",
+          "artist": "SSR2000",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+        }
       ]
     },
     {
@@ -1555,7 +1739,17 @@
       "faq": [],
       "data_status": "verified",
       "verified_at": "2026-11-28",
-      "departments": []
+      "departments": [],
+      "photos": [
+        {
+          "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/NCU_Science_Building_III.JPG/960px-NCU_Science_Building_III.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "page": "https://commons.wikimedia.org/wiki/File:NCU_Science_Building_III.JPG",
+          "title": "NCU Science Building III.JPG",
+          "artist": "SSR2000",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+        }
+      ]
     },
     {
       "id": "chien_shiung",
@@ -1618,6 +1812,24 @@
           "source": "https://www.astro.ncu.edu.tw/about/index.php",
           "basis": "confirmed"
         }
+      ],
+      "photos": [
+        {
+          "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/%E5%81%A5%E9%9B%84%E9%A4%A8.jpg/960px-%E5%81%A5%E9%9B%84%E9%A4%A8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "page": "https://commons.wikimedia.org/wiki/File:%E5%81%A5%E9%9B%84%E9%A4%A8.jpg",
+          "title": "健雄館.jpg",
+          "artist": "張立坤",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+        },
+        {
+          "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/NCU_Science_Building_IV_Observatory.JPG/960px-NCU_Science_Building_IV_Observatory.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "page": "https://commons.wikimedia.org/wiki/File:NCU_Science_Building_IV_Observatory.JPG",
+          "title": "NCU Science Building IV Observatory.JPG",
+          "artist": "SSR2000",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+        }
       ]
     },
     {
@@ -1653,6 +1865,16 @@
           "location": "科學五館 1～4 樓",
           "source": "https://nculs.in.ncu.edu.tw/index.php/ch/about/index.html",
           "basis": "official"
+        }
+      ],
+      "photos": [
+        {
+          "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/NCU_Science_Building_V.JPG/960px-NCU_Science_Building_V.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "page": "https://commons.wikimedia.org/wiki/File:NCU_Science_Building_V.JPG",
+          "title": "NCU Science Building V.JPG",
+          "artist": "SSR2000",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
         }
       ]
     },
@@ -2435,7 +2657,17 @@
       "faq": [],
       "data_status": "verified",
       "verified_at": "2026-11-28",
-      "departments": []
+      "departments": [],
+      "photos": [
+        {
+          "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/%E4%B8%AD%E5%A4%A7%E6%B9%96.jpg/960px-%E4%B8%AD%E5%A4%A7%E6%B9%96.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "page": "https://commons.wikimedia.org/wiki/File:%E4%B8%AD%E5%A4%A7%E6%B9%96.jpg",
+          "title": "中大湖.jpg",
+          "artist": "張立坤",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+        }
+      ]
     },
     {
       "id": "env_chem",
@@ -2574,6 +2806,24 @@
           "location": "科一館 101 室（地科院辦公室）",
           "source": "https://claude.ai/artifact/2M7RokhwAqiWHpRAwmsQWC",
           "basis": "confirmed"
+        }
+      ],
+      "photos": [
+        {
+          "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/NCU_Science_Building_I.JPG/960px-NCU_Science_Building_I.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "page": "https://commons.wikimedia.org/wiki/File:NCU_Science_Building_I.JPG",
+          "title": "NCU Science Building I.JPG",
+          "artist": "SSR2000",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+        },
+        {
+          "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/NCU_College_of_Earth_Science.JPG/960px-NCU_College_of_Earth_Science.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "page": "https://commons.wikimedia.org/wiki/File:NCU_College_of_Earth_Science.JPG",
+          "title": "NCU College of Earth Science.JPG",
+          "artist": "SSR2000",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
         }
       ]
     },

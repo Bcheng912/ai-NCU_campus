@@ -5,6 +5,8 @@ const orUnknown = (v) => v || '尚無已驗證資料'
 export default function BuildingCard({ building, onClose }) {
   if (!building) return null
   const navUrl = `https://www.google.com/maps/dir/?api=1&destination=${building.lat},${building.lng}`
+  // Opens Google Street View at the nearest panorama (no API key needed)
+  const streetViewUrl = `https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=${building.lat},${building.lng}`
 
   return (
     <div className="max-h-[28vh] overflow-y-auto md:max-h-[calc(100vh-8rem)] rounded-xl bg-white p-4 shadow-xl ring-1 ring-slate-200">
@@ -30,6 +32,34 @@ export default function BuildingCard({ building, onClose }) {
           ✕
         </button>
       </div>
+
+      {building.photos?.[0] && (
+        <figure className="mt-3">
+          <a href={building.photos[0].page} target="_blank" rel="noreferrer" title="在 Wikimedia Commons 開啟原圖">
+            <img
+              src={building.photos[0].src}
+              alt={`${building.name}外觀`}
+              loading="lazy"
+              className="h-44 w-full rounded-lg object-cover ring-1 ring-slate-200"
+            />
+          </a>
+          <figcaption className="mt-1 text-[11px] leading-snug text-slate-500">
+            照片：{building.photos[0].artist} ·{' '}
+            {building.photos[0].license_url ? (
+              <a href={building.photos[0].license_url} target="_blank" rel="noreferrer" className="underline hover:text-slate-700">
+                {building.photos[0].license}
+              </a>
+            ) : (
+              building.photos[0].license
+            )}{' '}
+            · 來源{' '}
+            <a href={building.photos[0].page} target="_blank" rel="noreferrer" className="underline hover:text-slate-700">
+              Wikimedia Commons
+            </a>
+            （拍攝時間可能較早，現況以現場為準）
+          </figcaption>
+        </figure>
+      )}
 
       <p className="mt-3 text-sm leading-relaxed text-slate-700">{building.description}</p>
 
@@ -140,6 +170,14 @@ export default function BuildingCard({ building, onClose }) {
           className="rounded-lg bg-ncu-500 px-3 py-1.5 text-sm font-medium text-white hover:bg-ncu-600"
         >
           開啟 Google 地圖導航
+        </a>
+        <a
+          href={streetViewUrl}
+          target="_blank"
+          rel="noreferrer"
+          className="rounded-lg bg-slate-100 px-3 py-1.5 text-sm font-medium text-slate-700 hover:bg-slate-200"
+        >
+          查看街景 ↗
         </a>
         {building.links?.map((l) => (
           <a
