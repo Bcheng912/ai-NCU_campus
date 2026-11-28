@@ -95,6 +95,9 @@ def test_building_code_lookup():
     assert data.find_building("我想找讀書的地方") is None
     assert data.find_building("Portal 怎麼登入") is None  # letters inside words are not codes
     assert data.find_building("國鼎圖書館")["id"] == "kwoh_ting_library"
+    assert data.find_building("工程二館在哪")["id"] == "engineering_2"
+    assert data.find_building("E1-237 辦公室")["id"] == "engineering_2"
+    assert data.find_building("工程一館")["id"] == "engineering_1"
     assert len(data.buildings) >= 20
 
 

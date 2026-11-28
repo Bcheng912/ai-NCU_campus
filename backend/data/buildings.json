@@ -353,6 +353,58 @@
       "verified_at": "2026-11-23"
     },
     {
+      "id": "engineering_2",
+      "code": "E1",
+      "name": "工程二館",
+      "name_en": "Engineering Building #2",
+      "aliases": [
+        "工程二館",
+        "工二館",
+        "工二",
+        "資電學院",
+        "資訊電機學院",
+        "資電院不分系",
+        "電機系館",
+        "通訊系館"
+      ],
+      "lat": 24.9674672,
+      "lng": 121.1916643,
+      "coord_note": "座標取自 OpenStreetMap「資電學院」標記（緊鄰 OSM 的電機系、通訊系建物），推定為工程二館，尚待實地確認",
+      "category": "教學",
+      "description": "上課大樓代碼 E1（工程二館），位於工程一館西側。課務組代號表註明為資電學院辦公室所在；資電學院不分系學士班與人工智慧國際碩士學位學程辦公室在 E1-237，學士班系窩在 E1-239-1；E1-213 為工二網路機房，支援電機系、通訊系。各系辦公室的確切房號尚未查證。",
+      "photo": null,
+      "offices": [
+        {
+          "name": "資電學院不分系學士班／人工智慧國際碩士學位學程辦公室",
+          "floor": "E1-237",
+          "services": [
+            "不分系學士班業務",
+            "人工智慧國際碩士學位學程業務"
+          ],
+          "hours": null,
+          "phone": null,
+          "source": "https://ipeecs.ncu.edu.tw/ipeecs/zh/intro/location"
+        },
+        {
+          "name": "工程二館網路機房",
+          "floor": "E1-213",
+          "services": [
+            "工二、工五館（部分）網路服務",
+            "通訊系、電機系網路支援"
+          ],
+          "hours": null,
+          "phone": null,
+          "source": "https://snmg.ce.ncu.edu.tw/"
+        }
+      ],
+      "hours": null,
+      "phone": null,
+      "url": "https://course.ncu.edu.tw/static/file/14/1014/img/371/building.pdf",
+      "faq": [],
+      "data_status": "partial",
+      "verified_at": "2026-11-28"
+    },
+    {
       "id": "mechanical",
       "code": "E2",
       "name": "機械館",
