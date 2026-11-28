@@ -101,6 +101,10 @@ def test_building_code_lookup():
     assert data.find_building("資電學院院辦在哪")["id"] == "engineering_5"  # confirmed on site 2026-11-28
     assert "back_gate" not in data.building_by_id
     assert all(b["data_status"] == "verified" for b in data.buildings)
+    adm = client.get("/api/buildings/administration").json()
+    assert adm["floor_plans"][0]["src"] == "/floorplans/administration-1f.webp"
+    assert {"總務處文書組", "總務處營繕組", "總務處採購組", "駐校警衛隊"} <= {o["name"] for o in adm["offices"]}
+    assert Retriever(data.documents).search("文書組在哪裡")[0]["doc"]["id"] == "kb_admin_building_overview"
     assert len(data.buildings) >= 20
 
 

@@ -20,12 +20,82 @@
       "lng": 121.1950533,
       "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），2026-11-28 實地確認位置正確",
       "category": "行政",
-      "description": "校內行政單位所在建築之一。1 樓有總務處事務組（自行車證、車輛通行證、器材借用）、出納組與第一銀行。前方是臺聯大校際專車的校內候車點。教務處已於 111 年起搬到教學研究綜合大樓。",
+      "description": "1 樓是總務處（依總務處辦公位置圖）：從大門進去，正前方是總務處本部與出納組，右側是事務組（自行車證、車輛通行證、器材借用）與文書組，左側是採購組、資產經營管理組與營繕組；駐校警衛隊在大門外右側。1 樓另有第一銀行（出納組斜對面）。前方是臺聯大校際專車的校內候車點。教務處已於 111 年起搬到教學研究綜合大樓。",
       "photo": null,
+      "floor_plans": [
+        {
+          "label": "1 樓：總務處辦公位置圖",
+          "src": "/floorplans/administration-1f.webp",
+          "source": "國立中央大學總務處",
+          "source_url": "https://www.oga.ncu.edu.tw/news/5f57f0b6"
+        }
+      ],
       "offices": [
         {
+          "name": "總務處（處本部）",
+          "floor": "1F，進大門後正前方偏左",
+          "services": [
+            "總務長室"
+          ],
+          "hours": null,
+          "phone": "03-4227151 分機 57377、57300（總務長室）",
+          "source": "https://www.oga.ncu.edu.tw/news/5f57f0b6"
+        },
+        {
+          "name": "總務處文書組",
+          "floor": "1F，右側後方",
+          "services": [
+            "郵局包裹與掛號信領取"
+          ],
+          "hours": null,
+          "phone": null,
+          "source": "https://www.oga.ncu.edu.tw/news/5f57f0b6"
+        },
+        {
+          "name": "總務處營繕組",
+          "floor": "1F，左側後方",
+          "services": [
+            "校舍工程與修繕"
+          ],
+          "hours": null,
+          "phone": null,
+          "source": "https://www.oga.ncu.edu.tw/news/5f57f0b6"
+        },
+        {
+          "name": "總務處資產經營管理組",
+          "floor": "1F，左側",
+          "services": [
+            "校園餐廳與商店管理",
+            "財產管理"
+          ],
+          "hours": null,
+          "phone": null,
+          "source": "https://www.oga.ncu.edu.tw/news/5f57f0b6"
+        },
+        {
+          "name": "總務處採購組",
+          "floor": "1F，左側前方",
+          "services": [
+            "採購業務"
+          ],
+          "hours": null,
+          "phone": null,
+          "source": "https://www.oga.ncu.edu.tw/news/5f57f0b6"
+        },
+        {
+          "name": "駐校警衛隊",
+          "floor": "行政大樓大門外右側（獨立崗哨）",
+          "services": [
+            "24 小時校園安全",
+            "緊急事件通報"
+          ],
+          "hours": "24 小時",
+          "phone": "03-4227151 分機 57119（前門）、57319（後門）",
+          "source": "https://www.oga.ncu.edu.tw/news/5f57f0b6"
+        },
+        {
           "name": "總務處事務組",
-          "floor": "1F",
+          "floor": "1F，右側前方",
           "services": [
             "自行車證（分機 57309）",
             "車輛通行證",
@@ -40,7 +110,7 @@
         },
         {
           "name": "總務處出納組",
-          "floor": "1F",
+          "floor": "1F，進大門後正前方偏右",
           "services": [
             "場地借用等各項繳費"
           ],

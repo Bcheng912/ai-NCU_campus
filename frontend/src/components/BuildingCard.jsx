@@ -48,6 +48,33 @@ export default function BuildingCard({ building, onClose }) {
         </div>
       </dl>
 
+      {building.floor_plans?.length > 0 && (
+        <div className="mt-3 space-y-2">
+          {building.floor_plans.map((p) => (
+            <figure key={p.src}>
+              <a href={p.src} target="_blank" rel="noreferrer" title="開啟大圖">
+                <img
+                  src={p.src}
+                  alt={`${building.name}${p.label}`}
+                  loading="lazy"
+                  className="w-full rounded-lg ring-1 ring-slate-200 hover:ring-ncu-500"
+                />
+              </a>
+              <figcaption className="mt-1 text-xs text-slate-500">
+                {p.label}（點圖放大）· 來源：
+                {p.source_url ? (
+                  <a href={p.source_url} target="_blank" rel="noreferrer" className="underline hover:text-slate-700">
+                    {p.source}
+                  </a>
+                ) : (
+                  p.source
+                )}
+              </figcaption>
+            </figure>
+          ))}
+        </div>
+      )}
+
       {building.offices?.length > 0 && (
         <div className="mt-3">
           <h3 className="text-sm font-semibold text-slate-800">內部處室</h3>
