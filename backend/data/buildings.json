@@ -1534,7 +1534,7 @@
       "lng": 121.1907771,
       "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），2026-11-28 實地確認位置正確",
       "category": "運動",
-      "description": "上課大樓代碼 YH（Yi-Reng Hall），體育室所在的體育館。室內籃球場、排球場在非上課時段開放付費使用（平日 17:00–21:00、週末 08:00–21:00）。 前方是中研院區間車與 132、133 公車的校內站點。",
+      "description": "上課大樓代碼 YH（Yi-Reng Hall），體育室所在的體育館。室內籃球場、排球場在非上課時段開放付費使用（平日 17:00–21:00、週末 08:00–21:00）。 前方是中研院區間車與 132、133 公車的校內站點。籃排球館可線上預約，只收現金；館內不定期開放羽球第 7–12 場，須先到體育室報到（分機 57251）。",
       "photo": null,
       "offices": [
         {
@@ -1583,6 +1583,12 @@
           "source": "https://course.ncu.edu.tw/static/file/14/1014/img/371/building.pdf",
           "basis": "official"
         }
+      ],
+      "links": [
+        {
+          "label": "線上預約場地",
+          "url": "https://ncusportscenter.17fit.com/01?tab=home-page"
+        }
       ]
     },
     {
@@ -1627,7 +1633,7 @@
       "lng": 121.189849,
       "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），2026-11-28 實地確認位置正確",
       "category": "運動",
-      "description": "1 樓服務中心每日 09:00–21:00。設有重量訓練室（09:00–20:50）、桌球室（10 面球桌，09:00–20:50，可線上預約）、SPA 水療區（13:00–16:30、17:00–20:30）。校內教職員生另有收費標準，雙月票請於上班時間到體育室辦理。",
+      "description": "1 樓服務中心每日 09:00–21:00。設有重量訓練室（09:00–20:50）、桌球室（10 面球桌，09:00–20:50，可線上預約）、SPA 水療區（13:00–16:30、17:00–20:30）。校內教職員生另有收費標準，雙月票請於上班時間到體育室辦理。桌球、羽球、籃排球場地可用「中大國民運動中心」預約網站線上預約（客服分機 57484，ncusportscenter@gmail.com）。",
       "photo": null,
       "offices": [
         {
@@ -1655,7 +1661,9 @@
           "name": "桌球室",
           "floor": "1F",
           "services": [
-            "10 面比賽級球桌"
+            "10 面比賽級球桌",
+            "可線上預約，支援現金及悠遊卡",
+            "每桌上限 4 人"
           ],
           "hours": "每日 09:00–20:50",
           "phone": null,
@@ -1673,12 +1681,18 @@
         }
       ],
       "hours": "每日 09:00–21:00（服務中心）",
-      "phone": "03-4227151 分機 57481",
+      "phone": "03-4227151 分機 57481（服務中心）、57484（客服／場地預約）",
       "url": "https://pe.ncu.edu.tw/about/63.html",
       "faq": [],
       "data_status": "verified",
-      "verified_at": "2026-11-23",
-      "departments": []
+      "verified_at": "2026-11-28",
+      "departments": [],
+      "links": [
+        {
+          "label": "線上預約場地",
+          "url": "https://ncusportscenter.17fit.com/01?tab=home-page"
+        }
+      ]
     },
     {
       "id": "ncu_hotel",
@@ -2192,7 +2206,7 @@
       "lng": 121.1908354,
       "coord_note": "座標取自 OpenStreetMap（© OpenStreetMap contributors），2026-11-28 實地確認位置正確",
       "category": "運動",
-      "description": "付費使用場館，每日 07:00–22:00（實際以體育室公告為準）。",
+      "description": "付費使用場館，每日 07:00–22:00（實際以體育室公告為準）。第 1–6 場在羽球館（體育館右側圓頂建築），只收現金；可線上預約。館內禁止飲食與飲料（只能帶水），不能穿硬底、深色鞋底或濕鞋，禁穿牛仔褲。",
       "photo": null,
       "offices": [],
       "hours": "每日 07:00–22:00",
@@ -2201,7 +2215,13 @@
       "faq": [],
       "data_status": "verified",
       "verified_at": "2026-11-23",
-      "departments": []
+      "departments": [],
+      "links": [
+        {
+          "label": "線上預約場地",
+          "url": "https://ncusportscenter.17fit.com/01?tab=home-page"
+        }
+      ]
     },
     {
       "id": "pool",

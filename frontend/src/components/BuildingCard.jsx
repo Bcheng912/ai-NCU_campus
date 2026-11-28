@@ -129,6 +129,17 @@ export default function BuildingCard({ building, onClose }) {
         >
           開啟 Google 地圖導航
         </a>
+        {building.links?.map((l) => (
+          <a
+            key={l.url}
+            href={l.url}
+            target="_blank"
+            rel="noreferrer"
+            className="rounded-lg bg-ncu-100 px-3 py-1.5 text-sm font-medium text-ncu-700 hover:bg-ncu-200"
+          >
+            {l.label} ↗
+          </a>
+        ))}
         {building.url && (
           <a
             href={building.url}

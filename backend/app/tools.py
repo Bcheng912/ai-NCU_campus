@@ -79,6 +79,7 @@ def _building_public(b: dict[str, Any]) -> dict[str, Any]:
         "offices": b.get("offices", []),
         "floor_plans": b.get("floor_plans", []),
         "departments": b.get("departments", []),
+        "links": b.get("links", []),
         "hours": b.get("hours"),
         "phone": b.get("phone"),
         "url": b.get("url"),

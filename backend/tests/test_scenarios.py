@@ -131,6 +131,9 @@ def test_life_places_lookup():
     r = Retriever(data.documents)
     assert r.search("晚上想吃東西")[0]["doc"]["id"] == "kb_dining"
     assert r.search("游泳池幾點開")[0]["doc"]["id"] == "kb_sports_facilities"
+    assert r.search("羽球場怎麼預約")[0]["doc"]["id"] == "kb_sports_booking"
+    assert r.search("預約沒去會怎樣")[0]["doc"]["id"] == "kb_sports_booking"
+    assert data.building_by_id["sports_center"]["links"][0]["url"].startswith("https://ncusportscenter.17fit.com/")
     assert r.search("哪裡可以影印")[0]["doc"]["id"] == "kb_campus_shops"
 
 
