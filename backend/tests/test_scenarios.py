@@ -101,6 +101,15 @@ def test_building_code_lookup():
     assert data.find_building("資電學院院辦在哪")["id"] == "engineering_5"  # confirmed on site 2026-11-28
     assert "back_gate" not in data.building_by_id
     assert all(b["data_status"] == "verified" for b in data.buildings)
+    # department websites attached to their buildings (2026-11-28)
+    assert data.find_building("資工系在哪")["id"] == "engineering_5"
+    assert data.find_building("企業管理學系")["id"] == "management_2"
+    assert data.find_building("中文系系辦")["id"] == "liberal_arts_2"
+    assert data.find_building("理學院教學館")["id"] == "science_classroom"  # longer alias still wins
+    e5 = client.get("/api/buildings/engineering_5").json()
+    csie = next(d for d in e5["departments"] if d["name"] == "資訊工程學系")
+    assert csie["url"] == "https://www.csie.ncu.edu.tw/" and csie["basis"] == "official"
+    assert Retriever(data.documents).search("資工系官網")[0]["doc"]["id"] == "kb_college_eecs"
     adm = client.get("/api/buildings/administration").json()
     assert adm["floor_plans"][0]["src"] == "/floorplans/administration-1f.webp"
     assert {"總務處文書組", "總務處營繕組", "總務處採購組", "駐校警衛隊"} <= {o["name"] for o in adm["offices"]}

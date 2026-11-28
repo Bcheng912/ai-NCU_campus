@@ -48,6 +48,33 @@ export default function BuildingCard({ building, onClose }) {
         </div>
       </dl>
 
+      {building.departments?.length > 0 && (
+        <div className="mt-3">
+          <h3 className="text-sm font-semibold text-slate-800">系所</h3>
+          <ul className="mt-1 space-y-1.5">
+            {building.departments.map((d) => (
+              <li key={d.name} className="rounded-lg bg-slate-50 px-3 py-2 text-sm">
+                <div className="flex flex-wrap items-baseline gap-x-2">
+                  <a
+                    href={d.url}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="font-medium text-ncu-700 underline decoration-ncu-200 underline-offset-2 hover:text-ncu-600"
+                  >
+                    {d.name} ↗
+                  </a>
+                  <span className="text-xs text-slate-500">{d.college}</span>
+                  {d.basis === 'inferred' && (
+                    <span className="rounded bg-amber-50 px-1.5 text-xs text-amber-700" title="位置由間接資料推得">位置推定</span>
+                  )}
+                </div>
+                {d.location && <div className="text-xs text-slate-600">{d.location}</div>}
+              </li>
+            ))}
+          </ul>
+        </div>
+      )}
+
       {building.floor_plans?.length > 0 && (
         <div className="mt-3 space-y-2">
           {building.floor_plans.map((p) => (
