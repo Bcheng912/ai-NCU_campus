@@ -1,4 +1,4 @@
-"""MVP 驗收情境測試（企劃書 柒、二）。
+"""驗收情境測試（企劃書 柒、二）。
 
 預設以離線示範 Agent 執行，不需要 API Key、不花費 token：
     cd backend && python -m pytest -q
