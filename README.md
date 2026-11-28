@@ -1,4 +1,4 @@
-# 校園 AI 助理 — NCU Smart Campus AI Agent（MVP）
+# 校園 AI 助理 — NCU Smart Campus AI Agent
 
 結合 **生成式 AI Agent、互動式校園地圖與任務導引** 的中央大學校園生活平台原型。
 使用者用一句話描述需求，Agent 會選擇工具查詢校園知識庫，回傳結構化 JSON，前端據此移動地圖、顯示建築物資訊卡、任務步驟卡與資料來源。
