@@ -8,6 +8,21 @@ import MapView from './components/MapView.jsx'
 let nextId = 1
 const MAX_HISTORY_MESSAGES = 20
 
+// Quick finders: highlight every place whose name or in-building offices/shops match.
+const AMENITIES = [
+  { label: '便利商店', re: /統一超商|全家|7-11|便利商店/ },
+  { label: 'ATM／郵局', re: /ATM|郵局|銀行/ },
+  { label: '吃飯', re: /餐廳|餐|早午餐|料理|小館|鬆餅|咖啡|飲料|蛋餅/ },
+  { label: '影印', re: /影印|列印|輸出/ },
+  { label: '自習', re: /K書|自習|圖書館|圖書資料館/ },
+  { label: '保健／諮商', re: /衛生保健|諮商/ },
+  { label: '書局／生活用品', re: /書局|書坊|生活館|生活百貨|Apple|眼鏡|髮廊|洗衣/ },
+]
+
+function placeText(b) {
+  return [b.name, ...(b.offices ?? []).flatMap((o) => [o.name, ...(o.services ?? [])])].join(' ')
+}
+
 export default function App() {
   const [buildings, setBuildings] = useState([])
   const [loadError, setLoadError] = useState(null)
@@ -17,6 +32,7 @@ export default function App() {
   const [selectedId, setSelectedId] = useState(null)
   const [focus, setFocus] = useState(null)
   const [search, setSearch] = useState('')
+  const [amenity, setAmenity] = useState(null)
 
   useEffect(() => {
     document.title = SITE_NAME
@@ -46,6 +62,7 @@ export default function App() {
         .map((m) => ({ role: m.role, content: m.role === 'user' ? m.content : m.data.answer }))
         .slice(-MAX_HISTORY_MESSAGES)
       setMessages((prev) => [...prev, { id: nextId++, role: 'user', content: text }])
+      setAmenity(null)
       setLoading(true)
       try {
         const data = await sendChat(text, history)
@@ -64,6 +81,18 @@ export default function App() {
     },
     [messages, focusOn],
   )
+
+  const findAmenity = (a) => {
+    if (amenity === a.label) {
+      setAmenity(null)
+      setHighlightedIds([])
+      return
+    }
+    const ids = buildings.filter((b) => b.category !== '交通' && a.re.test(placeText(b))).map((b) => b.building_id)
+    setAmenity(a.label)
+    setSelectedId(null)
+    focusOn(ids)
+  }
 
   const searchBuilding = (e) => {
     e.preventDefault()
@@ -127,6 +156,21 @@ export default function App() {
             focus={focus}
             onSelect={(id) => focusOn([id])}
           />
+          <div className="pointer-events-none absolute bottom-6 left-2 z-[1000] flex max-w-[calc(100%-1rem)] flex-wrap gap-1 md:bottom-4">
+            <span className="pointer-events-auto rounded-full bg-ncu-700 px-2 py-0.5 text-[11px] font-medium text-white shadow">找</span>
+            {AMENITIES.map((a) => (
+              <button
+                key={a.label}
+                onClick={() => findAmenity(a)}
+                aria-pressed={amenity === a.label}
+                className={`pointer-events-auto rounded-full px-2 py-0.5 text-[11px] font-medium shadow ${
+                  amenity === a.label ? 'bg-ncu-500 text-white' : 'bg-white text-slate-700 hover:bg-ncu-100'
+                }`}
+              >
+                {a.label}
+              </button>
+            ))}
+          </div>
           {/* Desktop: card floats at the top-right so the centred marker stays visible. */}
           {selectedId && byId[selectedId] && (
             <div className="absolute right-4 top-4 z-[1000] hidden w-80 md:block lg:w-96">

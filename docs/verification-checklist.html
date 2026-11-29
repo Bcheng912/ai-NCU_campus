@@ -1,0 +1,234 @@
+<title>校園資料查證清單</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: one working column — sticky progress bar, then grouped rows; each row = check · item · what to verify · notes */
+:root {
+  --bg: #f5f7f6; --surface: #ffffff; --fg: #1c2622; --muted: #5d6b65; --line: #dde4e0;
+  --accent: #1f6f5c; --accent-soft: #e2f0eb; --warn: #b4441f; --warn-soft: #fbe9e2; --chip: #eef2f0;
+  --font-body: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #121816; --surface: #1a2220; --fg: #e3ebe7; --muted: #94a39c; --line: #2c3834;
+  --accent: #5cc3a5; --accent-soft: #1d3a32; --warn: #f08a66; --warn-soft: #3d241b; --chip: #232d2a; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #121816; --surface: #1a2220; --fg: #e3ebe7; --muted: #94a39c; --line: #2c3834;
+  --accent: #5cc3a5; --accent-soft: #1d3a32; --warn: #f08a66; --warn-soft: #3d241b; --chip: #232d2a; color-scheme: dark }
+
+body { background: var(--bg); color: var(--fg); font-family: var(--font-body); font-size: 15px; line-height: 1.6; }
+.wrap { max-width: 1080px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-block: 24px 64px; }
+h1 { font-size: 1.6rem; margin: 0; text-wrap: balance; letter-spacing: .02em; }
+.lede { color: var(--muted); margin: 6px 0 0; max-width: 62ch; }
+
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--bg); }
+.bar { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5; background: var(--bg); padding-block: 12px; border-bottom: 1px solid var(--line); display: flex; flex-wrap: wrap; gap: 12px 20px; align-items: center; margin-top: 18px; }
+.meter { flex: 1 1 260px; min-width: 0; }
+.meter-track { height: 8px; border-radius: 4px; background: var(--chip); overflow: hidden; display: flex; }
+.meter-ok { background: var(--accent); } .meter-bad { background: var(--warn); }
+.meter-text { font-size: .85rem; color: var(--muted); margin-top: 4px; font-variant-numeric: tabular-nums; }
+.meter-text b { color: var(--fg); }
+.filters { display: flex; gap: 6px; flex-wrap: wrap; }
+.filters button { font: inherit; font-size: .85rem; border: 1px solid var(--line); background: var(--surface); color: var(--fg); padding: 4px 12px; border-radius: 999px; cursor: pointer; }
+.filters button[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--surface); }
+.filters button:focus-visible, input:focus-visible, a:focus-visible, .wrong:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.notice { margin-top: 16px; padding: 10px 14px; border-radius: 8px; background: var(--chip); color: var(--muted); font-size: .9rem; }
+.notice.warn { background: var(--warn-soft); color: var(--warn); }
+
+section { margin-top: 32px; }
+.sec-head { display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; }
+.sec-head h2 { font-size: 1.15rem; margin: 0; }
+.sec-count { font-family: var(--font-mono); font-size: .85rem; color: var(--muted); font-variant-numeric: tabular-nums; }
+.sec-intro { color: var(--muted); font-size: .9rem; margin: 2px 0 10px; }
+
+.rows { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
+.row { display: grid; grid-template-columns: 44px minmax(0, 1.1fr) minmax(0, 2fr) minmax(0, 1.3fr); gap: 4px 16px; padding: 12px 16px 12px 8px; border-top: 1px solid var(--line); align-items: start; }
+.row:first-child { border-top: 0; }
+.row.is-ok { background: var(--accent-soft); }
+.row.is-bad { background: var(--warn-soft); }
+.check { display: flex; justify-content: center; padding-top: 2px; }
+.check input { width: 22px; height: 22px; accent-color: var(--accent); cursor: pointer; margin: 0; }
+.name { font-weight: 700; min-width: 0; }
+.tag { display: inline-block; font-weight: 500; font-size: .72rem; letter-spacing: .04em; color: var(--muted); background: var(--chip); border-radius: 4px; padding: 0 6px; margin-top: 4px; }
+.what { min-width: 0; }
+.current { color: var(--muted); font-size: .85rem; margin-top: 4px; overflow-wrap: anywhere; }
+.current.mono { font-family: var(--font-mono); font-size: .8rem; }
+.current details summary { cursor: pointer; color: var(--accent); }
+.link { font-size: .85rem; color: var(--accent); }
+.side { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.wrong { align-self: flex-start; font: inherit; font-size: .8rem; border: 1px solid var(--line); background: transparent; color: var(--muted); border-radius: 6px; padding: 2px 10px; cursor: pointer; }
+.wrong[aria-pressed="true"] { border-color: var(--warn); color: var(--warn); background: var(--surface); font-weight: 700; }
+.note { font: inherit; font-size: .85rem; width: 100%; box-sizing: border-box; border: 1px solid var(--line); border-radius: 6px; padding: 6px 8px; background: var(--surface); color: var(--fg); resize: vertical; min-height: 34px; }
+.saved { font-size: .75rem; color: var(--muted); min-height: 1em; }
+.empty { padding: 20px 16px; color: var(--muted); }
+
+@media (max-width: 760px) {
+  .row { grid-template-columns: 40px minmax(0, 1fr); }
+  .what, .side { grid-column: 2; }
+}
+@media (prefers-reduced-motion: no-preference) { .row { transition: background-color .2s; } }
+</style>
+
+<div class="wrap">
+  <h1>校園資料查證清單</h1>
+  <p class="lede">網站上還沒完全查證的內容都在這裡。確認正確就打勾；有錯就按「有誤」，並在備註寫正確資料。勾選會自動儲存，之後我會依照你的勾選和備註更新網站。</p>
+
+  <div class="bar">
+    <div class="meter">
+      <div class="meter-track" aria-hidden="true"><div class="meter-ok" id="m-ok" style="width:0"></div><div class="meter-bad" id="m-bad" style="width:0"></div></div>
+      <div class="meter-text" id="m-text">載入中…</div>
+    </div>
+    <div class="filters" role="group" aria-label="篩選">
+      <button type="button" id="f-all" data-f="all" aria-pressed="true">全部</button>
+      <button type="button" id="f-todo" data-f="todo" aria-pressed="false">未處理</button>
+      <button type="button" id="f-ok" data-f="ok" aria-pressed="false">已確認</button>
+      <button type="button" id="f-bad" data-f="bad" aria-pressed="false">有誤</button>
+    </div>
+  </div>
+
+  <div class="notice" id="notice">正在讀取清單…</div>
+  <div id="groups"></div>
+</div>
+
+<script>
+(() => {
+  const $ = (s) => document.querySelector(s);
+  const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+  let groups = [], checks = {}, filter = "all", db = null, readOnly = false, gotGroups = false, gotState = false;
+  const noteTimers = {}, pending = {};
+  let chain = Promise.resolve();
+
+  try { const f = localStorage.getItem("vc-filter"); if (f) filter = f; } catch (e) {}
+
+  function setNotice(text, warn) {
+    const n = $("#notice");
+    if (!text) { n.hidden = true; return; }
+    n.hidden = false; n.textContent = text; n.classList.toggle("warn", !!warn);
+  }
+
+  function stateOf(id) {
+    const c = checks[id] || {};
+    if (c.ok) return "ok";
+    if (c.wrong) return "bad";
+    return "todo";
+  }
+
+  // one write at a time to the shared state document
+  function save(id, patch) {
+    checks[id] = Object.assign({}, checks[id] || {}, patch);
+    render();
+    if (!db || readOnly) return;
+    const body = { checks: { [id]: Object.assign({}, checks[id], { at: new Date().toISOString() }) } };
+    chain = chain.then(() => db.doc("state/checks").update(body)).then(() => {
+      const s = document.getElementById("saved-" + id); if (s) s.textContent = "已儲存";
+    }).catch((e) => {
+      if (e && (e.code === "invalid_argument" || e.code === "not_granted")) { readOnly = true; setNotice("你沒有這份清單的編輯權限，勾選不會被儲存。", true); }
+      else if (e && e.code === "quota_exceeded") setNotice("儲存空間已滿，這次的變更沒有存到。", true);
+      else setNotice("剛才的變更沒有存到，請再試一次。", true);
+    });
+  }
+
+  function itemRow(it) {
+    const st = stateOf(it.id), c = checks[it.id] || {};
+    const row = el("div", "row" + (st === "ok" ? " is-ok" : st === "bad" ? " is-bad" : ""));
+
+    const ck = el("div", "check");
+    const box = el("input"); box.type = "checkbox"; box.id = "ok-" + it.id; box.checked = !!c.ok;
+    box.setAttribute("aria-label", "確認正確：" + it.name);
+    box.addEventListener("change", () => save(it.id, { ok: box.checked, wrong: box.checked ? false : !!c.wrong }));
+    ck.append(box);
+
+    const name = el("div", "name");
+    const lbl = el("label", null, it.name); lbl.htmlFor = box.id; name.append(lbl, document.createElement("br"), el("span", "tag", it.tag || ""));
+
+    const what = el("div", "what");
+    what.append(el("div", null, it.what || ""));
+    const cur = it.current || "";
+    const curBox = el("div", "current" + (it.id.startsWith("loc_") ? " mono" : ""));
+    if (cur.length > 90) {
+      const d = el("details"), s = el("summary", null, "目前資料");
+      d.append(s, el("div", null, cur)); curBox.append(d);
+    } else curBox.textContent = cur;
+    what.append(curBox);
+    if (it.link && /^https:\/\//.test(it.link)) {
+      const a = el("a", "link", (it.link_label || "來源") + " ↗"); a.href = it.link; a.target = "_blank"; a.rel = "noopener";
+      what.append(a);
+    }
+
+    const side = el("div", "side");
+    const wb = el("button", "wrong", "有誤"); wb.type = "button"; wb.setAttribute("aria-pressed", c.wrong ? "true" : "false");
+    wb.addEventListener("click", () => save(it.id, { wrong: !c.wrong, ok: !c.wrong ? false : !!c.ok }));
+    const note = el("textarea", "note"); note.id = "note-" + it.id; note.rows = 1;
+    note.placeholder = "備註（正確資料、補充說明）"; note.value = c.note || "";
+    note.setAttribute("aria-label", "備註：" + it.name);
+    const flush = () => { clearTimeout(noteTimers[it.id]); if ((checks[it.id] || {}).note !== note.value) { pending[it.id] = false; save(it.id, { note: note.value }); } };
+    note.addEventListener("input", () => { pending[it.id] = true; const s = document.getElementById("saved-" + it.id); if (s) s.textContent = "輸入中…"; clearTimeout(noteTimers[it.id]); noteTimers[it.id] = setTimeout(flush, 900); });
+    note.addEventListener("blur", flush);
+    const saved = el("div", "saved"); saved.id = "saved-" + it.id;
+    side.append(wb, note, saved);
+
+    row.append(ck, name, what, side);
+    return row;
+  }
+
+  function render() {
+    // keep focus and unsent text in a note while re-rendering
+    const active = document.activeElement, activeId = active && active.id, caret = active && active.selectionStart;
+    const drafts = {};
+    document.querySelectorAll(".note").forEach((n) => { if (pending[n.id.slice(5)]) drafts[n.id] = n.value; });
+
+    const all = groups.flatMap((g) => g.items || []);
+    const ok = all.filter((i) => stateOf(i.id) === "ok").length, bad = all.filter((i) => stateOf(i.id) === "bad").length;
+    const total = all.length || 1;
+    $("#m-ok").style.width = (ok / total * 100) + "%";
+    $("#m-bad").style.width = (bad / total * 100) + "%";
+    const t = $("#m-text"); t.textContent = "";
+    t.append("已確認 ", el("b", null, String(ok)), "　有誤 ", el("b", null, String(bad)), "　未處理 ", el("b", null, String(all.length - ok - bad)), "　／ 共 " + all.length + " 項");
+
+    document.querySelectorAll(".filters button").forEach((b) => b.setAttribute("aria-pressed", b.dataset.f === filter ? "true" : "false"));
+
+    const root = $("#groups"); root.textContent = "";
+    for (const g of groups) {
+      const items = (g.items || []).filter((i) => filter === "all" || stateOf(i.id) === filter);
+      const sec = el("section");
+      const head = el("div", "sec-head");
+      const done = (g.items || []).filter((i) => stateOf(i.id) !== "todo").length;
+      head.append(el("h2", null, g.title || ""), el("span", "sec-count", done + " / " + (g.items || []).length));
+      sec.append(head, el("p", "sec-intro", g.intro || ""));
+      const rows = el("div", "rows");
+      if (!items.length) rows.append(el("div", "empty", "這一區沒有符合篩選的項目。"));
+      items.forEach((it) => rows.append(itemRow(it)));
+      sec.append(rows);
+      root.append(sec);
+    }
+
+    for (const id in drafts) { const n = document.getElementById(id); if (n) n.value = drafts[id]; }
+    if (activeId) { const n = document.getElementById(activeId); if (n) { n.focus(); if (caret != null && n.setSelectionRange) try { n.setSelectionRange(caret, caret); } catch (e) {} } }
+  }
+
+  document.querySelectorAll(".filters button").forEach((b) => b.addEventListener("click", () => {
+    filter = b.dataset.f; try { localStorage.setItem("vc-filter", filter); } catch (e) {} render();
+  }));
+
+  render();
+
+  (async () => {
+    db = window.claude && window.claude.use ? await window.claude.use("db") : null;
+    if (!db) { setNotice("目前無法讀取清單。請在 claude.ai 登入後開啟這個頁面。", true); $("#m-text").textContent = "無法載入"; return; }
+    const timer = setTimeout(() => { if (!gotGroups) setNotice("清單還連不上，請稍候或重新整理。", true); }, 10000);
+    db.collection("groups").orderBy("order").onSnapshot((snap) => {
+      groups = snap.docs.map((d) => d.data());
+      if (!snap.metadata.fromCache) { gotGroups = true; clearTimeout(timer); }
+      if (gotGroups) setNotice(groups.length ? null : "清單目前是空的。", !groups.length);
+      render();
+    }, () => { clearTimeout(timer); setNotice("清單讀取失敗，請重新整理頁面。", true); });
+    db.doc("state/checks").onSnapshot((snap) => {
+      gotState = true;
+      if (snap.exists) checks = Object.assign({}, (snap.data() || {}).checks || {});
+      render();
+    }, () => setNotice("勾選紀錄讀取失敗，請重新整理頁面。", true));
+  })();
+})();
+</script>

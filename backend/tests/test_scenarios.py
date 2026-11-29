@@ -230,6 +230,24 @@ def test_general_affairs_knowledge():
     assert data.find_building("學生活動中心在哪")["id"] == "zhidao"
 
 
+def test_academic_affairs_knowledge():
+    data = get_data()
+    r = Retriever(data.documents)
+    top = lambda q: [h["doc"]["id"] for h in r.search(q)]
+    assert top("加退選什麼時候")[0] == "kb_course_selection"
+    assert top("選課是先搶先贏嗎")[0] == "kb_course_selection"
+    assert top("寒假什麼時候開始")[0] == "kb_academic_calendar"
+    assert top("學費可以用信用卡繳嗎")[0] == "kb_tuition_payment"
+    assert top("我想休學要怎麼辦")[0] == "kb_leave_of_absence"
+    assert top("畢業離校要跑哪些手續")[0] == "kb_graduation"
+    assert top("在學證明怎麼申請")[0] == "kb_transcript_certificate"
+    assert top("我想轉系")[0] == "kb_transfer_department"
+    assert top("校安中心電話幾號")[0] == "kb_emergency_contacts"
+    q = run_mock_agent(ChatRequest(message="休學要怎麼申請？"))
+    assert q.intent == "task_guide" and len(q.steps) == 4
+    assert any("第一銀行" in o["name"] for o in data.building_by_id["administration"]["offices"])
+
+
 def test_late_night_study_recommends_kshu():
     r = run_mock_agent(ChatRequest(message="考試週想熬夜讀書去哪？"))
     assert r.places[0].place_id == "place_kshu_center"

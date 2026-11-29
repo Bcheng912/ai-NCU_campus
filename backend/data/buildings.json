@@ -146,6 +146,16 @@
           "phone": null,
           "source": "https://claude.ai/artifact/2M7RokhwAqiWHpRAwmsQWC",
           "url": "https://ncu.edu.tw/epsc"
+        },
+        {
+          "name": "第一銀行",
+          "floor": "1F（出納組斜對面）",
+          "services": [
+            "銀行臨櫃業務"
+          ],
+          "hours": "週二、四、五 10:00–12:00",
+          "phone": "分機 57392",
+          "source": "https://www.ncu.edu.tw/p/412-1000-116.php?Lang=zh-tw"
         }
       ],
       "hours": null,
@@ -373,9 +383,9 @@
             "健康服務",
             "校園衛生"
           ],
-          "hours": null,
+          "hours": "08:00–12:00、13:00–17:00（午休仍有緊急醫療）",
           "phone": "03-4227151 分機 57270、03-2804814",
-          "source": "https://health.ncu.edu.tw/zh",
+          "source": "https://health.ncu.edu.tw/zh/page/service_hours",
           "url": "https://health.ncu.edu.tw/"
         },
         {
@@ -3249,7 +3259,18 @@
       "category": "地標",
       "description": "前門旁的觀景台，校內公車站「觀景台」在此。依校網，1 樓有第一銀行 ATM。",
       "photo": null,
-      "offices": [],
+      "offices": [
+        {
+          "name": "第一銀行 ATM",
+          "floor": "1F",
+          "services": [
+            "ATM 提款"
+          ],
+          "hours": null,
+          "phone": null,
+          "source": "https://www.ncu.edu.tw/p/412-1000-116.php?Lang=zh-tw"
+        }
+      ],
       "hours": null,
       "phone": null,
       "url": "https://www.oga.ncu.edu.tw/news/5f57f0b6/detail/b8a8724c-a920-4f7e-9fdf-3a6ebcb21d09",
