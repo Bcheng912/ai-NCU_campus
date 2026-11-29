@@ -35,7 +35,7 @@ export default function BuildingCard({ building, onClose }) {
 
       {building.photos?.[0] && (
         <figure className="mt-3">
-          <a href={building.photos[0].page} target="_blank" rel="noreferrer" title="在 Wikimedia Commons 開啟原圖">
+          <a href={building.photos[0].page} target="_blank" rel="noreferrer" title="開啟原圖頁面">
             <img
               src={building.photos[0].src}
               alt={`${building.name}外觀`}
@@ -54,7 +54,7 @@ export default function BuildingCard({ building, onClose }) {
             )}{' '}
             · 來源{' '}
             <a href={building.photos[0].page} target="_blank" rel="noreferrer" className="underline hover:text-slate-700">
-              Wikimedia Commons
+              {building.photos[0].source || 'Wikimedia Commons'}
             </a>
             （拍攝時間可能較早，現況以現場為準）
           </figcaption>

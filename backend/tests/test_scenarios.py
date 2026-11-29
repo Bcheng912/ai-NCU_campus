@@ -138,7 +138,8 @@ def test_building_code_lookup():
     assert len(with_photos) >= 20
     for b in with_photos:
         ph = b["photos"][0]
-        assert ph["src"].startswith("https://") and ph["page"].startswith("https://commons.wikimedia.org/")
+        assert ph["src"].startswith("https://") and ph["source"] in ("Wikimedia Commons", "Flickr")
+        assert ph["page"].startswith(("https://commons.wikimedia.org/", "https://www.flickr.com/"))
         assert ph["artist"] and ph["license"].startswith("CC")
     adm = client.get("/api/buildings/administration").json()
     assert next(o for o in adm["offices"] if o["name"] == "總務處文書組")["url"].startswith("https://www.oga.ncu.edu.tw/")

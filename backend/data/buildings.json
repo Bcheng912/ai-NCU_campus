@@ -204,7 +204,8 @@
           "title": "Library of National Central University.jpg",
           "artist": "Mnb at Chinese Wikipedia",
           "license": "CC BY-SA 3.0",
-          "license_url": "http://creativecommons.org/licenses/by-sa/3.0/"
+          "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+          "source": "Wikimedia Commons"
         },
         {
           "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/%E4%B8%AD%E5%A4%A7%E5%9C%96%E6%9B%B8%E9%A4%A8%E7%BE%A4.jpg/960px-%E4%B8%AD%E5%A4%A7%E5%9C%96%E6%9B%B8%E9%A4%A8%E7%BE%A4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -212,7 +213,8 @@
           "title": "中大圖書館群.jpg",
           "artist": "張立坤",
           "license": "CC BY-SA 4.0",
-          "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "Wikimedia Commons"
         }
       ]
     },
@@ -481,7 +483,8 @@
           "title": "NCU Liberal Arts Building 1.JPG",
           "artist": "SSR2000",
           "license": "CC BY-SA 3.0",
-          "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "source": "Wikimedia Commons"
         }
       ]
     },
@@ -569,7 +572,8 @@
           "title": "NCU Liberal Arts Building II.JPG",
           "artist": "SSR2000",
           "license": "CC BY-SA 3.0",
-          "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "source": "Wikimedia Commons"
         }
       ]
     },
@@ -624,7 +628,8 @@
           "title": "NCU Engineering Building 1.jpg",
           "artist": "SSR2000",
           "license": "CC BY-SA 3.0",
-          "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "source": "Wikimedia Commons"
         }
       ]
     },
@@ -725,7 +730,8 @@
           "title": "NCU Engineering Building 2.JPG",
           "artist": "SSR2000",
           "license": "CC BY-SA 3.0",
-          "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "source": "Wikimedia Commons"
         }
       ]
     },
@@ -762,6 +768,17 @@
           "location": "系辦 E2-301（機械館）",
           "source": "https://www.me.ncu.edu.tw/%e8%81%af%e7%b5%a1%e6%88%91%e5%80%91/",
           "basis": "official"
+        }
+      ],
+      "photos": [
+        {
+          "src": "https://live.staticflickr.com/3139/3071540080_104305f4db_b.jpg",
+          "page": "https://www.flickr.com/photos/13322960@N00/3071540080",
+          "title": "中央大學機械館",
+          "artist": "Kaba",
+          "license": "CC BY-NC-SA 2.0",
+          "license_url": "https://creativecommons.org/licenses/by-nc-sa/2.0/",
+          "source": "Flickr"
         }
       ]
     },
@@ -916,7 +933,8 @@
           "title": "NCU Engineering Building 5.JPG",
           "artist": "SSR2000",
           "license": "CC BY-SA 3.0",
-          "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "source": "Wikimedia Commons"
         }
       ]
     },
@@ -1012,7 +1030,8 @@
           "title": "中大客家學院大樓.jpg",
           "artist": "張立坤",
           "license": "CC BY-SA 4.0",
-          "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "Wikimedia Commons"
         },
         {
           "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/NCU_Hakka_College_Building.JPG/960px-NCU_Hakka_College_Building.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -1020,7 +1039,8 @@
           "title": "NCU Hakka College Building.JPG",
           "artist": "SSR2000",
           "license": "CC BY-SA 3.0",
-          "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "source": "Wikimedia Commons"
         }
       ]
     },
@@ -1128,7 +1148,8 @@
           "title": "NCU Zhi Xi Hall.JPG",
           "artist": "SSR2000",
           "license": "CC BY-SA 3.0",
-          "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "source": "Wikimedia Commons"
         }
       ]
     },
@@ -1244,7 +1265,8 @@
           "title": "NCU Management Building 2.jpg",
           "artist": "SSR2000",
           "license": "CC BY-SA 3.0",
-          "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "source": "Wikimedia Commons"
         }
       ]
     },
@@ -1289,7 +1311,8 @@
           "title": "國鼎光電大樓.jpg",
           "artist": "Zlk199011",
           "license": "CC BY-SA 4.0",
-          "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "Wikimedia Commons"
         },
         {
           "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Kuo-Ting_Optoelectronics_Building.JPG/960px-Kuo-Ting_Optoelectronics_Building.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -1297,7 +1320,8 @@
           "title": "Kuo-Ting Optoelectronics Building.JPG",
           "artist": "SSR2000",
           "license": "CC BY-SA 3.0",
-          "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "source": "Wikimedia Commons"
         }
       ]
     },
@@ -1343,7 +1367,8 @@
           "title": "NCU Kwoh-Ting Library.JPG",
           "artist": "SSR2000",
           "license": "CC BY-SA 3.0",
-          "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "source": "Wikimedia Commons"
         }
       ]
     },
@@ -1489,7 +1514,8 @@
           "title": "NCU Humanities and Social Science Building.JPG",
           "artist": "SSR2000",
           "license": "CC BY-SA 3.0",
-          "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "source": "Wikimedia Commons"
         }
       ]
     },
@@ -1542,7 +1568,8 @@
           "title": "NCU Hong Jing Hall.JPG",
           "artist": "SSR2000",
           "license": "CC BY-SA 3.0",
-          "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "source": "Wikimedia Commons"
         }
       ]
     },
@@ -1604,7 +1631,8 @@
           "title": "NCU General Education Building (Language Center).JPG",
           "artist": "SSR2000",
           "license": "CC BY-SA 3.0",
-          "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "source": "Wikimedia Commons"
         }
       ]
     },
@@ -1638,7 +1666,8 @@
           "title": "Building of Center for Space and Remote Sensing Research National Central University.JPG",
           "artist": "SSR2000",
           "license": "CC BY-SA 3.0",
-          "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "source": "Wikimedia Commons"
         }
       ]
     },
@@ -1712,7 +1741,8 @@
           "title": "NCU Science Building II.JPG",
           "artist": "SSR2000",
           "license": "CC BY-SA 3.0",
-          "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "source": "Wikimedia Commons"
         }
       ]
     },
@@ -1747,7 +1777,8 @@
           "title": "NCU Science Building III.JPG",
           "artist": "SSR2000",
           "license": "CC BY-SA 3.0",
-          "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "source": "Wikimedia Commons"
         }
       ]
     },
@@ -1820,7 +1851,8 @@
           "title": "健雄館.jpg",
           "artist": "張立坤",
           "license": "CC BY-SA 4.0",
-          "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "Wikimedia Commons"
         },
         {
           "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/NCU_Science_Building_IV_Observatory.JPG/960px-NCU_Science_Building_IV_Observatory.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -1828,7 +1860,8 @@
           "title": "NCU Science Building IV Observatory.JPG",
           "artist": "SSR2000",
           "license": "CC BY-SA 3.0",
-          "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "source": "Wikimedia Commons"
         }
       ]
     },
@@ -1874,7 +1907,8 @@
           "title": "NCU Science Building V.JPG",
           "artist": "SSR2000",
           "license": "CC BY-SA 3.0",
-          "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "source": "Wikimedia Commons"
         }
       ]
     },
@@ -2658,7 +2692,8 @@
           "title": "中大湖.jpg",
           "artist": "張立坤",
           "license": "CC BY-SA 4.0",
-          "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "Wikimedia Commons"
         }
       ]
     },
@@ -2806,7 +2841,8 @@
           "title": "NCU Science Building I.JPG",
           "artist": "SSR2000",
           "license": "CC BY-SA 3.0",
-          "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "source": "Wikimedia Commons"
         },
         {
           "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/NCU_College_of_Earth_Science.JPG/960px-NCU_College_of_Earth_Science.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -2814,7 +2850,8 @@
           "title": "NCU College of Earth Science.JPG",
           "artist": "SSR2000",
           "license": "CC BY-SA 3.0",
-          "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "source": "Wikimedia Commons"
         }
       ]
     },
@@ -3155,7 +3192,18 @@
       "faq": [],
       "data_status": "partial",
       "verified_at": "2026-11-28",
-      "departments": []
+      "departments": [],
+      "photos": [
+        {
+          "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/%E4%B8%AD%E5%A4%AE%E5%A4%A7%E5%AD%B8_%E6%A0%A1%E9%96%80_-_panoramio.jpg/960px-%E4%B8%AD%E5%A4%AE%E5%A4%A7%E5%AD%B8_%E6%A0%A1%E9%96%80_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "page": "https://commons.wikimedia.org/wiki/File:%E4%B8%AD%E5%A4%AE%E5%A4%A7%E5%AD%B8_%E6%A0%A1%E9%96%80_-_panoramio.jpg",
+          "title": "中央大學 校門 - panoramio.jpg",
+          "artist": "Foxy Who \\(^∀^)/",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "source": "Wikimedia Commons"
+        }
+      ]
     },
     {
       "id": "track_field",
@@ -3234,7 +3282,18 @@
       "faq": [],
       "data_status": "partial",
       "verified_at": "2026-11-28",
-      "departments": []
+      "departments": [],
+      "photos": [
+        {
+          "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/%E4%B8%AD%E5%A4%A7%E5%9C%A8%E5%8F%B0%E5%BB%BA%E6%A0%A1%E7%B4%80%E5%BF%B5%E7%A2%91.jpg/960px-%E4%B8%AD%E5%A4%A7%E5%9C%A8%E5%8F%B0%E5%BB%BA%E6%A0%A1%E7%B4%80%E5%BF%B5%E7%A2%91.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "page": "https://commons.wikimedia.org/wiki/File:%E4%B8%AD%E5%A4%A7%E5%9C%A8%E5%8F%B0%E5%BB%BA%E6%A0%A1%E7%B4%80%E5%BF%B5%E7%A2%91.jpg",
+          "title": "中大在台建校紀念碑.jpg",
+          "artist": "張立坤",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "Wikimedia Commons"
+        }
+      ]
     },
     {
       "id": "taiji_statue",
@@ -3284,7 +3343,18 @@
       "faq": [],
       "data_status": "partial",
       "verified_at": "2026-11-28",
-      "departments": []
+      "departments": [],
+      "photos": [
+        {
+          "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Hundred-Flower_Stream_Path_in_National_Central_University%2C_Taiwan.JPG/960px-Hundred-Flower_Stream_Path_in_National_Central_University%2C_Taiwan.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "page": "https://commons.wikimedia.org/wiki/File:Hundred-Flower_Stream_Path_in_National_Central_University,_Taiwan.JPG",
+          "title": "Hundred-Flower Stream Path in National Central University, Taiwan.JPG",
+          "artist": "SSR2000",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "source": "Wikimedia Commons"
+        }
+      ]
     },
     {
       "id": "advanced_research_center",
@@ -3629,7 +3699,18 @@
       "faq": [],
       "data_status": "verified",
       "verified_at": "2026-11-28",
-      "departments": []
+      "departments": [],
+      "photos": [
+        {
+          "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/YouBike_station_in_National_Central_University_Library_01.jpg/960px-YouBike_station_in_National_Central_University_Library_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "page": "https://commons.wikimedia.org/wiki/File:YouBike_station_in_National_Central_University_Library_01.jpg",
+          "title": "YouBike station in National Central University Library 01.jpg",
+          "artist": "Samchtt",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "Wikimedia Commons"
+        }
+      ]
     },
     {
       "id": "yb_yireng",
