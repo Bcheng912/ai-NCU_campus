@@ -8,3 +8,5 @@ __pycache__/
 backend/.env
 *.pyc
 .claude/
+docs/link-fill-table.html
+docs/verification-checklist.html
